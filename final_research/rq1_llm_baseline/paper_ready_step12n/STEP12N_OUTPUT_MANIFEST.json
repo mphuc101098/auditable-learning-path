@@ -1,0 +1,43 @@
+{
+  "status": "CLOSED_HUMAN_VERIFY_REQUIRED",
+  "request_sha256": "89a9a53cbd064a2764cd665d8916e9539249b6db8a7de8377ba9323b98717ed5",
+  "generator_sha256": "8e2e5041d6eaa676d23004e57a4a183d58c7ed2f297cbf4cf1cc7267be695c32",
+  "new_llm_calls": 0,
+  "artifacts": {
+    "NUMERICAL_CONSISTENCY_AUDIT.json": "5aa5fc318ff1565d2cb27c80bb9c05f45baff6a8775bedb496537de3ed2c5572",
+    "RQ1_LLM_CLAIM_EVIDENCE_MATRIX.md": "df4474b194670e83f611aff6aab4dda0587ded82916401a7d078b53b6b9aad24",
+    "RQ1_LLM_CLOSURE.md": "8f46db6d4aeb3f386f9d8c5c0f2d00d5eaa5487b6ef420920083a12f895f3c84",
+    "RQ1_LLM_DISCUSSION_PAPER_READY.md": "5964c15720f679c1005ced90c1c6e1be370bfbda23ad2c5af58b7a02d2dbcb0d",
+    "RQ1_LLM_FINAL_OPERATIONAL_TABLE.csv": "214cf362b8dc36e5e5faf6c363372be9829b47ba515c876aa638c4a0bfb59b4c",
+    "RQ1_LLM_FINAL_OPERATIONAL_TABLE.md": "d2f076f311357560eb8ce130765e9e5400505ed1ed68586e265a51e91717da14",
+    "RQ1_LLM_FINAL_PREDICTIVE_TABLE.csv": "bbd3bfce3a6ad1c97ae15c0e02b6b20ad79726aecd4154174920d7f2fd7db247",
+    "RQ1_LLM_FINAL_PREDICTIVE_TABLE.md": "ce7e05b1df19941ad75726663d4e87e92c0d28aebe216ca63c4f269262dd5cf2",
+    "RQ1_LLM_PAIRED_METRIC_DIFFERENCES.png": "27b199a683ecd3680464ac626bcc7ea718aff9bac2e7aa661f0050b5dcc1e348",
+    "RQ1_LLM_RESULTS_PAPER_READY.md": "9c4da0a23cf1b840e833bf419f20fd1b27680237444cc896e6b36875d64e10b6",
+    "SOURCE_SHA256.json": "d5dea105c603b88d72661443bbe3f77d69b277ba4714f1cb071f0a1b493941dc",
+    "STATISTICAL_REPORTING_NOTES.md": "b3ec9b39b15992c3c735d5977033d5e4a7070863a2e0e69c8a851cc56ef5a655",
+    "STEP_12N_OFFLINE_CLAIM_CLOSURE_REPORT.md": "75a7140c61994827c8da0223542126527e686c5259e910db6cc506a350739411",
+    "VERIFICATION.md": "42637c1bfa75b70b1091889517c3264c16165ba5237d452d1e96c657139ee88d",
+    "NEXT_REQUEST_DRAFT.md": "529f82852c124d504eabc0a60eda588fc76c04ff089299432c4ba109c8ec5d3f"
+  },
+  "source_snapshot_sha256": "d5dea105c603b88d72661443bbe3f77d69b277ba4714f1cb071f0a1b493941dc",
+  "root_next_request_draft_sha256": "babc3789a865e7c755349eb1428421d052c382019bc67b4f3f2ddee7116f3022",
+  "reporting_test_sha256": "c78416e00231dd5d58510c5beb35794c097f2eb26eee75da52abca589d0aab7e",
+  "verification": {
+    "status": "PASS",
+    "tests_passed": 70,
+    "tests_failed": 0,
+    "python_compile": "PASS",
+    "predictive_rows": 10,
+    "operational_rows": 3,
+    "figure_visual_check": "PASS",
+    "figure_dimensions": [
+      2430,
+      1800
+    ],
+    "unresolved_placeholders": 0,
+    "new_llm_calls": 0,
+    "bootstrap_rerun": false,
+    "human_verify_required": true
+  }
+}

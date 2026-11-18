@@ -1,0 +1,13 @@
+{
+  "lane": "RQ1",
+  "protocolVersion": "1.0.0",
+  "freezeSha256": "cb40b63afff75080a8ed0a1edc49ff246e19cf5306383dc94558c7e1d21eeb25",
+  "status": "COMPLETE",
+  "startedAt": "2026-08-27T02:14:34.004892Z",
+  "policy": "one-shot; FAILED and COMPLETE attempts cannot be rerun",
+  "finishedAt": "2026-08-27T02:16:00.442995Z",
+  "details": {
+    "runManifestSha256": "1f6d98f81965bd03fb6d3fecf13f6d5953f370429e25ca4167241c7d65ae85e0",
+    "finalRunDirectory": ".\\final_research\\rq1\\final_run"
+  }
+}

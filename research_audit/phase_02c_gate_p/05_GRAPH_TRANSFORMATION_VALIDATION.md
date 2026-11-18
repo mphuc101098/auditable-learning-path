@@ -1,0 +1,5 @@
+# P4 Graph transformation validation
+
+Every archived record was checked for its treatment/index, source/derived hash, child seed, exact accepted operation sequence and count, complete accepted/rejected candidate history, node identity, edge uniqueness, DAG status, topological ordering, direct edge additions/removals, reachability additions/removals, and duplicate annotation. The source graph remains SHA-256 `baa46bb6dd54ac09a28dd5ea82d4745da86167a8433969bcc6d53b3a371b7769`; all 34 source edge-validity statuses remain `pending_review`.
+
+`simulation_v2.gate_p_independent_audit` independently parsed 100 record wrappers, rebuilt candidate permutations and edit decisions without calling `transform()`, and rechecked graph closure/cycles, record/log/provenance checksums and the `COMPLETE` marker. It verified 60 rejected candidates with their reasons, 100 operation logs and 100 provenance sidecars. Zero failures and zero duplicate derived hashes were observed. Structural conformity is computational only and does not resolve D03 expert validity.

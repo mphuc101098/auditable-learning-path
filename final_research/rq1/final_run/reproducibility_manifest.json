@@ -1,0 +1,175 @@
+{
+  "mode": "final",
+  "protocol_version": "1.0.0",
+  "dataset_sha256": "0f5314ef183a7fe480f9d6f577c6a1261c48f7215827ba6388b2b0fcdb944502",
+  "data_accessed_splits": [
+    "train",
+    "validation",
+    "test"
+  ],
+  "rows_loaded": {
+    "train": 237291,
+    "validation": 52789,
+    "test": 47921
+  },
+  "test_rows_loaded": 47921,
+  "selection_data": [
+    "train",
+    "validation"
+  ],
+  "final_test_used_for_tuning": false,
+  "pfa_selected_c": 1.0,
+  "bkt_selected_lambda": 10.0,
+  "bkt_selected_minimum_interactions": 20,
+  "configuration": {
+    "pfa": {
+      "c_values": [
+        1.0
+      ],
+      "maxiter": 1000,
+      "ftol": 1e-09,
+      "tie_tolerance": 1e-06,
+      "optimizer": "L-BFGS-B",
+      "selected_c": 1.0
+    },
+    "bkt": {
+      "shrinkage_values": [
+        10.0
+      ],
+      "minimum_interactions": [
+        20
+      ],
+      "starts": [
+        {
+          "l0": 0.2,
+          "learn": 0.05,
+          "guess": 0.2,
+          "slip": 0.1
+        },
+        {
+          "l0": 0.5,
+          "learn": 0.1,
+          "guess": 0.2,
+          "slip": 0.1
+        },
+        {
+          "l0": 0.8,
+          "learn": 0.05,
+          "guess": 0.1,
+          "slip": 0.2
+        },
+        {
+          "l0": 0.3,
+          "learn": 0.2,
+          "guess": 0.3,
+          "slip": 0.05
+        },
+        {
+          "l0": 0.7,
+          "learn": 0.15,
+          "guess": 0.05,
+          "slip": 0.3
+        }
+      ],
+      "maxiter": 2000,
+      "ftol": 1e-09,
+      "tie_tolerance": 1e-06,
+      "bound_tolerance": 1e-06,
+      "optimizer": "SLSQP",
+      "parameter_bounds": {
+        "l0": [
+          0.01,
+          0.99
+        ],
+        "learn": [
+          0.001,
+          0.3
+        ],
+        "guess": [
+          0.01,
+          0.4
+        ],
+        "slip": [
+          0.01,
+          0.4
+        ]
+      },
+      "guess_plus_slip_max": 0.95,
+      "selected_lambda": 10.0,
+      "selected_minimum_interactions": 20
+    }
+  },
+  "execution_contract": {
+    "split": {
+      "definition": "learner-disjoint 70/15/15 after sorting unique learner IDs",
+      "seed": 20260818
+    },
+    "metrics": {
+      "primary": [
+        "auc",
+        "log_loss",
+        "brier"
+      ],
+      "secondary": [
+        "rmse",
+        "accuracy"
+      ],
+      "scopes": [
+        "overall_interaction",
+        "macro_learner",
+        "macro_skill"
+      ]
+    },
+    "bootstrap": {
+      "replicates": 1000,
+      "seed": 20260818,
+      "unit": "learner",
+      "interval": "percentile_95"
+    },
+    "pairedComparisons": [
+      {
+        "name": "bkt_fitted_vs_skill_prior",
+        "modelA": "bkt_probability",
+        "modelB": "skill_prior"
+      },
+      {
+        "name": "bkt_fitted_vs_pfa",
+        "modelA": "bkt_probability",
+        "modelB": "pfa_probability"
+      },
+      {
+        "name": "pfa_vs_skill_prior",
+        "modelA": "pfa_probability",
+        "modelB": "skill_prior"
+      }
+    ],
+    "holmRule": "three comparisons adjusted separately within each primary metric"
+  },
+  "implementation_sha256": {
+    "orchestrator": "32ae77d8c8a714a5f27bdb6e5a4fab2dac5290ebacbbbece610f2620fa18cbab",
+    "training": "7177e280c16a0b136411768fba1b03997567c89a13bc751197f3dc0bcc482df0",
+    "methods": "8582e9b3581181d1570e9a59ee0a2e4bccc803774ee1ed851d86bc233d3b9af0",
+    "evaluation": "a3c0d30d27f5e58d0c76d4759745d471b0777afab99fb7144ad83597921b0459",
+    "normative_protocol": "f9318103a27412d09765fa559c1d68a572fe0b8f20e79e7956beb2e28c036448"
+  },
+  "runtime": {
+    "python": "3.12.10",
+    "numpy": "2.3.5",
+    "pandas": "3.0.5",
+    "scipy": "1.16.3"
+  },
+  "artifact_sha256": {
+    "bkt_fit_diagnostics.json": "25a546815231439a3bea3493e1415b762c59fc058a033def475a9e3e33a80c46",
+    "bkt_fit_diagnostics.md": "80204532c012ae34d2cdc5f3c47e4cdec7b26fd48e514f241812c3e2992d6814",
+    "bkt_parameters.csv": "4a57794808f3b63d8b95d11ff359a3ad3f6611db89ebf304292f153496432407",
+    "bootstrap_ci.csv": "f99666275ecd854429cebf17841fa9f813bda0dc0b53564dd50e505de94cee35",
+    "model_metrics.csv": "a6f983fd526ec7b46216ad503fdbb2ec8c304dc4b930dfaf52dbcfe808910c10",
+    "paired_comparisons.csv": "7f19ebacbe3db60ed0d05bf84753d85b8f8ff6b60835a53c525e01a0d466fba7",
+    "pfa_fit_diagnostics.json": "0005a368cd4cc2e1af19aaf2b2cac9f94226913e4d27cc99f577fb935d8fdc47",
+    "pfa_fit_diagnostics.md": "9a0c7017aab674c06fcc0f762216b9464a489d42bf8e7a69f768ce7f80de9d3b",
+    "pfa_model.json": "cb103e67250d2f7dcdc5b7145f08959baddd6eae5b47159b55511911bbaa8da3",
+    "result_summary.md": "983a38773b826a1df0f06c5c9db43087dcd3b242b0250d0b963c1d7e910b33ca",
+    "test_predictions.csv.gz": "bbb427a34d477ce023b9305ee5a1bdc72a728c44a0c860a4f1621aa726f8138f",
+    "validation_model_selection.csv": "5c29cd52b53cd4882901f8fefbf40e96a939c1feac79728cd66efeb74890dc0b"
+  }
+}

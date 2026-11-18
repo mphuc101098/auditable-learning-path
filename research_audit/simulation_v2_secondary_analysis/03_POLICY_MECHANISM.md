@@ -1,0 +1,21 @@
+# Trace-backed policy mechanism
+
+This is a read-only, post-hoc mechanism description of the ten focused core cells; each cell has 1,600 learners and seven policies. All 800 constituent checkpoints were checked against the completion inventory. Full policy-by-cell counts, signs, and readiness values are in `CORE_TRACE_MECHANISM.csv`; within-budget and cross-budget paths are in `WITHIN_BUDGET_PREFIX_OVERLAP.csv` and `CROSS_BUDGET_PREFIX.csv`. The outcome remains gain on the **original true-weak set**, not gain only on concepts selected for study.
+
+## Available actions and path extension
+
+The estimated weak set averages 13.4044 concepts per learner in each focused cell. Across these common paired profiles, 10.3125% have fewer than five estimated weak concepts, 21.4375% have five to nine, and 68.25% have at least ten. Each policy executes the same *number* of actions for a given learner: 4.7394 on average at b5, 8.5963 at b10. About 0.6875% have no executed action. This equality of counts isolates ordering/content rather than action quantity as the between-policy difference within a cell. There are 1,501 available primary outcomes and 99 protocol-defined empty-baseline-true-weak missing outcomes per policy/cell. Estimated weak-set emptiness and baseline true-weak emptiness are different events.
+
+For every matched learner-policy pair in these cells, the b5 executed path is exactly the initial prefix of the b10 path (100%). This follows the frozen policy path generation and was verified from archived traces, not assumed. Enlarging budget does not revise the first five decisions; it appends subsequent concepts where available. Within the A0 profiles, the B3/P executed-set pooled Jaccard overlap increases from 0.381 at b5 to 0.643 at b10; B1/B3 increases from 0.304 to 0.563. The same path-overlap values recur across the focused environments because their decision policies see the same observation/decision Graph, whereas the transition environments differ. Only 6.94% of B3/P b5 paths are identical in exact order (6.06% at b10), so greater *set* overlap does not imply identical order.
+
+The smaller policy differences at b10 are consistent with more of the same estimated weak concepts eventually receiving actions, but this is not a causal decomposition. Outcome trajectories remain affected by order, parent readiness, nonlinear transitions and disturbances. All policy paths share the same weak-set membership by contract; they differ in sequencing and what subset is reached under a limited budget.
+
+## Parent readiness, gain and unfavorable outcomes
+
+In B-strong exact at b5, the mean environment-parent latent readiness at executed steps with at least one parent is approximately 0.498 for B1, 0.511 for B3 and 0.511 for P. At b10 it is 0.478, 0.493 and 0.490. These are step-weighted trace summaries, not paired estimates of a mediated effect. The `CORE_TRACE_MECHANISM.csv` also reports each policy's available-outcome mean, mean of per-learner `primary/actual_actions` where defined, negative/zero counts and parent-step denominator. The mean true-weak primary gain generally increases with budget, but the per-action quotient need not increase. For example, A0 B1 rises from about 0.01884 at b5 to 0.03006 at b10 while its mean per-action quotient falls from about 0.00396 to 0.00365. These quotients are descriptive, not an efficiency estimand with uncertainty.
+
+Adverse and null outcomes were retained. In B-strong exact b5, negative primary counts are 29 for B1 and 13 each for B3/P, among 1,501 available per policy; zero counts are 51, 72 and 56 respectively. The full 98-cell source records 8,103 negative and 33,196 zero available outcomes across all seven policies, not just the favorable focused cells. A negative outcome is possible because the frozen transition includes disturbances; it must not be silently recoded.
+
+## Mechanistic boundary
+
+The traces show what was selected and what happened under the simulator, including hidden parent state. They do not identify a unique causal mediator such as readiness versus selected-concept overlap, and the simulator's hidden mastery is not a measured student construct. The Graph's pedagogical validity remains pending. A controlled mediation/ablation study or observed learner validation would be needed for stronger mechanism claims.

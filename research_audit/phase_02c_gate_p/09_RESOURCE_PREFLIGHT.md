@@ -1,0 +1,5 @@
+# P1/P2 resource preflight
+
+Output/archive path: `./research_audit/phase_02c_gate_p/` on the . filesystem. Free space at final measurement: 112,401,817,600 bytes (104.68 GiB), above the frozen 8 GiB threshold. Host RAM: 16,701,700 KiB installed, 3,161,320 KiB free at measurement. CPU: Intel Core i5-8400, six logical processors. Output path was writable; atomic write and checksum/reload were exercised by archive fixtures and actual Graph records. The local snapshot ZIP is an archival copy on the same volume, not an off-volume backup.
+
+Frozen planning figures, **not observed results**: 98 cells; 1,124 condition-Graph expansion rows; 156,800 learner-condition records; 1,097,600 policy outcomes; up to 10,976,000 learning actions. The 7,840 planned replication checkpoints would hold 20 learners each under a future streaming execution. No timing pilot or experimental workload was run, so compute duration and study-scale archive throughput remain estimates/untested. Re-run the 8 GiB disk check and establish an off-volume backup immediately before separately authorized Gate E execution.

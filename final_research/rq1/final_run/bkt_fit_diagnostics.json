@@ -1,0 +1,2054 @@
+{
+  "selected_lambda": 10.0,
+  "selected_minimum_interactions": 20,
+  "validation_log_loss": 0.5642865534210756,
+  "pooled": {
+    "skill_id": null,
+    "shrinkage_lambda": 0.0,
+    "success": true,
+    "accepted": true,
+    "objective": 140210.5007088062,
+    "iterations": 13,
+    "message": "Optimization terminated successfully",
+    "bound_hit": false,
+    "hessian_finite": true,
+    "selected_start": 1,
+    "parameters": {
+      "l0": 0.7379517323542797,
+      "learn": 0.056714112500645356,
+      "guess": 0.24504230434184196,
+      "slip": 0.22074079083172718
+    }
+  },
+  "skill_fits": [
+    {
+      "skill_id": 1,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 1518.526440524088,
+      "iterations": 19,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 4,
+      "parameters": {
+        "l0": 0.7731932104560216,
+        "learn": 0.08596417072176964,
+        "guess": 0.35832334968561896,
+        "slip": 0.16629935956411024
+      }
+    },
+    {
+      "skill_id": 2,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 2649.9649695434377,
+      "iterations": 15,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 4,
+      "parameters": {
+        "l0": 0.61123526059649,
+        "learn": 0.05139608921047302,
+        "guess": 0.11997238262668744,
+        "slip": 0.29705817820861014
+      }
+    },
+    {
+      "skill_id": 4,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 727.9705881097871,
+      "iterations": 14,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 0,
+      "parameters": {
+        "l0": 0.7948037701959831,
+        "learn": 0.09987602039808698,
+        "guess": 0.21047821570676215,
+        "slip": 0.22593541258051034
+      }
+    },
+    {
+      "skill_id": 5,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 881.2866672370186,
+      "iterations": 14,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 2,
+      "parameters": {
+        "l0": 0.7296402121857273,
+        "learn": 0.07254437863017821,
+        "guess": 0.2509660264256336,
+        "slip": 0.33936523631964344
+      }
+    },
+    {
+      "skill_id": 8,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 464.05558672321456,
+      "iterations": 15,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 2,
+      "parameters": {
+        "l0": 0.8449424900879322,
+        "learn": 0.12507672329677588,
+        "guess": 0.2840451860162586,
+        "slip": 0.0871350449663598
+      }
+    },
+    {
+      "skill_id": 9,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 1555.32893868373,
+      "iterations": 14,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 0,
+      "parameters": {
+        "l0": 0.6806747796096473,
+        "learn": 0.09846956817726474,
+        "guess": 0.32798891206811875,
+        "slip": 0.206296369925428
+      }
+    },
+    {
+      "skill_id": 10,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 2574.943141631341,
+      "iterations": 21,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 0,
+      "parameters": {
+        "l0": 0.8209033988788981,
+        "learn": 0.07869269682643182,
+        "guess": 0.1968905101625579,
+        "slip": 0.19213823452451628
+      }
+    },
+    {
+      "skill_id": 11,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 2468.43511650018,
+      "iterations": 16,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 3,
+      "parameters": {
+        "l0": 0.8218450989363875,
+        "learn": 0.12983080014677623,
+        "guess": 0.1546423523832085,
+        "slip": 0.24963583574845039
+      }
+    },
+    {
+      "skill_id": 12,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 1328.824735201843,
+      "iterations": 16,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 0,
+      "parameters": {
+        "l0": 0.688513465294658,
+        "learn": 0.08359080409322671,
+        "guess": 0.13195616950471298,
+        "slip": 0.32885679895342784
+      }
+    },
+    {
+      "skill_id": 13,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 2462.3903797539524,
+      "iterations": 14,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 4,
+      "parameters": {
+        "l0": 0.5976242334819724,
+        "learn": 0.07334255702845874,
+        "guess": 0.31694604008746424,
+        "slip": 0.1779798502474297
+      }
+    },
+    {
+      "skill_id": 14,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 451.3124571279259,
+      "iterations": 17,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 4,
+      "parameters": {
+        "l0": 0.8965075029745038,
+        "learn": 0.07158415842407521,
+        "guess": 0.21552793882643664,
+        "slip": 0.07817856877927769
+      }
+    },
+    {
+      "skill_id": 15,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 1498.8175014243654,
+      "iterations": 15,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 1,
+      "parameters": {
+        "l0": 0.7361861454656304,
+        "learn": 0.128672666911061,
+        "guess": 0.36336534143415256,
+        "slip": 0.15121649183115668
+      }
+    },
+    {
+      "skill_id": 16,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 2271.041926092617,
+      "iterations": 16,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 1,
+      "parameters": {
+        "l0": 0.6794457074966002,
+        "learn": 0.022920216749256605,
+        "guess": 0.34902858365594563,
+        "slip": 0.3809655818321105
+      }
+    },
+    {
+      "skill_id": 17,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 3538.7834706223834,
+      "iterations": 17,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 1,
+      "parameters": {
+        "l0": 0.6463563865496766,
+        "learn": 0.025515656112559362,
+        "guess": 0.27505541086563307,
+        "slip": 0.39308896773556296
+      }
+    },
+    {
+      "skill_id": 18,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 2638.3742828189247,
+      "iterations": 18,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 1,
+      "parameters": {
+        "l0": 0.8611444773866204,
+        "learn": 0.06561680315236931,
+        "guess": 0.11640783089308947,
+        "slip": 0.18307796346486474
+      }
+    },
+    {
+      "skill_id": 21,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 475.59377870654515,
+      "iterations": 15,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 0,
+      "parameters": {
+        "l0": 0.7358278373601187,
+        "learn": 0.09182158813827378,
+        "guess": 0.1910862004911051,
+        "slip": 0.2599323637020322
+      }
+    },
+    {
+      "skill_id": 22,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 353.76333759180403,
+      "iterations": 16,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 3,
+      "parameters": {
+        "l0": 0.7928172508224157,
+        "learn": 0.07446803380885261,
+        "guess": 0.20210476709804076,
+        "slip": 0.23465989441541077
+      }
+    },
+    {
+      "skill_id": 24,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 144.33092976157658,
+      "iterations": 23,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 0,
+      "parameters": {
+        "l0": 0.8939219157782178,
+        "learn": 0.06054909982097071,
+        "guess": 0.37325095428723964,
+        "slip": 0.09871073728041606
+      }
+    },
+    {
+      "skill_id": 25,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 586.9262601711397,
+      "iterations": 13,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 4,
+      "parameters": {
+        "l0": 0.8076374294995284,
+        "learn": 0.08775734551974843,
+        "guess": 0.1845456055603768,
+        "slip": 0.167960147431606
+      }
+    },
+    {
+      "skill_id": 26,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 85.73054545626458,
+      "iterations": 17,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 4,
+      "parameters": {
+        "l0": 0.8277391261239871,
+        "learn": 0.05726055738803939,
+        "guess": 0.28085650467339324,
+        "slip": 0.15153396006403994
+      }
+    },
+    {
+      "skill_id": 27,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 3009.044590143339,
+      "iterations": 26,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 0,
+      "parameters": {
+        "l0": 0.7233812449272641,
+        "learn": 0.033970348089939637,
+        "guess": 0.369136488914209,
+        "slip": 0.2951531918506018
+      }
+    },
+    {
+      "skill_id": 32,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 56.67922245713703,
+      "iterations": 20,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 0,
+      "parameters": {
+        "l0": 0.8885681285731236,
+        "learn": 0.05696136876295199,
+        "guess": 0.3085980000187183,
+        "slip": 0.08658245929596872
+      }
+    },
+    {
+      "skill_id": 34,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 746.7822627877625,
+      "iterations": 15,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 0,
+      "parameters": {
+        "l0": 0.7186603296071001,
+        "learn": 0.07432066928162913,
+        "guess": 0.26286017567133324,
+        "slip": 0.3398123025617027
+      }
+    },
+    {
+      "skill_id": 35,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 523.8198892338668,
+      "iterations": 13,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 3,
+      "parameters": {
+        "l0": 0.3673634778946928,
+        "learn": 0.2754566661127677,
+        "guess": 0.1436431494519811,
+        "slip": 0.21950501243950332
+      }
+    },
+    {
+      "skill_id": 37,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 1393.1319731414444,
+      "iterations": 16,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 3,
+      "parameters": {
+        "l0": 0.6801344623925473,
+        "learn": 0.05080810256645925,
+        "guess": 0.10459770774228884,
+        "slip": 0.3076405744689545
+      }
+    },
+    {
+      "skill_id": 39,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 509.53331718381884,
+      "iterations": 13,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 2,
+      "parameters": {
+        "l0": 0.8421062132573478,
+        "learn": 0.07660142304162354,
+        "guess": 0.2800926394338951,
+        "slip": 0.2525249121368992
+      }
+    },
+    {
+      "skill_id": 40,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 741.8075291787408,
+      "iterations": 15,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 4,
+      "parameters": {
+        "l0": 0.8448711004472231,
+        "learn": 0.06795836588053841,
+        "guess": 0.20931077831603703,
+        "slip": 0.2557046219792099
+      }
+    },
+    {
+      "skill_id": 42,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 276.2362488725297,
+      "iterations": 14,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 1,
+      "parameters": {
+        "l0": 0.817978697361952,
+        "learn": 0.06855154553984306,
+        "guess": 0.22586387622247206,
+        "slip": 0.2311551860913416
+      }
+    },
+    {
+      "skill_id": 46,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 2379.9239133808314,
+      "iterations": 15,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 1,
+      "parameters": {
+        "l0": 0.7067239327854448,
+        "learn": 0.08285430028240592,
+        "guess": 0.2913813261503499,
+        "slip": 0.24877341227101318
+      }
+    },
+    {
+      "skill_id": 47,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": false,
+      "objective": 8016.275224719996,
+      "iterations": 14,
+      "message": "Optimization terminated successfully",
+      "bound_hit": true,
+      "hessian_finite": true,
+      "selected_start": 1,
+      "parameters": {
+        "l0": 0.6289496538916428,
+        "learn": 0.019369011394996267,
+        "guess": 0.3999999999999998,
+        "slip": 0.19761227809933343
+      }
+    },
+    {
+      "skill_id": 48,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 1293.2720448638454,
+      "iterations": 13,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 4,
+      "parameters": {
+        "l0": 0.6793917320140196,
+        "learn": 0.06248068633399889,
+        "guess": 0.11639219391368329,
+        "slip": 0.29623762714394986
+      }
+    },
+    {
+      "skill_id": 49,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": false,
+      "objective": 2623.5447751335137,
+      "iterations": 15,
+      "message": "Optimization terminated successfully",
+      "bound_hit": true,
+      "hessian_finite": true,
+      "selected_start": 2,
+      "parameters": {
+        "l0": 0.7400275947087391,
+        "learn": 0.060336896974453595,
+        "guess": 0.39999999999999997,
+        "slip": 0.119204109199621
+      }
+    },
+    {
+      "skill_id": 50,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": false,
+      "objective": 2726.3035549902047,
+      "iterations": 15,
+      "message": "Optimization terminated successfully",
+      "bound_hit": true,
+      "hessian_finite": true,
+      "selected_start": 1,
+      "parameters": {
+        "l0": 0.7219091666528995,
+        "learn": 0.07025094333684868,
+        "guess": 0.4,
+        "slip": 0.09053359688110126
+      }
+    },
+    {
+      "skill_id": 51,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": false,
+      "objective": 1243.6276299008268,
+      "iterations": 16,
+      "message": "Optimization terminated successfully",
+      "bound_hit": true,
+      "hessian_finite": true,
+      "selected_start": 3,
+      "parameters": {
+        "l0": 0.8464250311196062,
+        "learn": 0.044907634389770155,
+        "guess": 0.4,
+        "slip": 0.1465370844917384
+      }
+    },
+    {
+      "skill_id": 53,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 615.8655843247026,
+      "iterations": 15,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 3,
+      "parameters": {
+        "l0": 0.723553457847099,
+        "learn": 0.06285890698584956,
+        "guess": 0.24744626958843952,
+        "slip": 0.19177106139135802
+      }
+    },
+    {
+      "skill_id": 54,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 383.898587236329,
+      "iterations": 13,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 1,
+      "parameters": {
+        "l0": 0.7518392101722574,
+        "learn": 0.11656442554826571,
+        "guess": 0.21517523818956863,
+        "slip": 0.19081029587072487
+      }
+    },
+    {
+      "skill_id": 58,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 1701.6479567088775,
+      "iterations": 13,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 2,
+      "parameters": {
+        "l0": 0.7025348180296099,
+        "learn": 0.13808314333723642,
+        "guess": 0.34008656565916645,
+        "slip": 0.13661556597431898
+      }
+    },
+    {
+      "skill_id": 61,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 1504.181656818386,
+      "iterations": 14,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 3,
+      "parameters": {
+        "l0": 0.7075984062415486,
+        "learn": 0.1406364320852347,
+        "guess": 0.16377506625034416,
+        "slip": 0.17266486205923362
+      }
+    },
+    {
+      "skill_id": 63,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 580.9615900623688,
+      "iterations": 12,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 2,
+      "parameters": {
+        "l0": 0.7550183868273295,
+        "learn": 0.09794345207541973,
+        "guess": 0.3238819069162658,
+        "slip": 0.15306977118264609
+      }
+    },
+    {
+      "skill_id": 64,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 180.67735631969296,
+      "iterations": 13,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 2,
+      "parameters": {
+        "l0": 0.8660343189592606,
+        "learn": 0.06177742694470336,
+        "guess": 0.26292611769246715,
+        "slip": 0.10703278424624799
+      }
+    },
+    {
+      "skill_id": 65,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 1393.7578469314585,
+      "iterations": 14,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 3,
+      "parameters": {
+        "l0": 0.6911288627912534,
+        "learn": 0.15105631896475966,
+        "guess": 0.17703641455013905,
+        "slip": 0.24906111613762458
+      }
+    },
+    {
+      "skill_id": 67,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 2272.052685173783,
+      "iterations": 13,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 1,
+      "parameters": {
+        "l0": 0.6466776875186927,
+        "learn": 0.10402763247254442,
+        "guess": 0.32036510807660656,
+        "slip": 0.20831465963866683
+      }
+    },
+    {
+      "skill_id": 69,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 55.37677168772718,
+      "iterations": 15,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 4,
+      "parameters": {
+        "l0": 0.6852205616235285,
+        "learn": 0.05625041652760356,
+        "guess": 0.20571211426757044,
+        "slip": 0.3126951462425187
+      }
+    },
+    {
+      "skill_id": 70,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 4058.7648358733277,
+      "iterations": 17,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 3,
+      "parameters": {
+        "l0": 0.6769528827290532,
+        "learn": 0.09215725071139343,
+        "guess": 0.09454239470508542,
+        "slip": 0.2814807477171572
+      }
+    },
+    {
+      "skill_id": 74,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 2943.6538540224456,
+      "iterations": 17,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 3,
+      "parameters": {
+        "l0": 0.8145371052081594,
+        "learn": 0.027198505705142786,
+        "guess": 0.09400487699458147,
+        "slip": 0.2273165521777437
+      }
+    },
+    {
+      "skill_id": 75,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 2035.0415021499628,
+      "iterations": 17,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 4,
+      "parameters": {
+        "l0": 0.7657071164303464,
+        "learn": 0.047056395865180574,
+        "guess": 0.33411337219487,
+        "slip": 0.1627517036415026
+      }
+    },
+    {
+      "skill_id": 76,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 1232.0188174661348,
+      "iterations": 15,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 1,
+      "parameters": {
+        "l0": 0.529274586067045,
+        "learn": 0.09255184904423364,
+        "guess": 0.07998298874561126,
+        "slip": 0.38434889127318406
+      }
+    },
+    {
+      "skill_id": 77,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 2912.0002803235056,
+      "iterations": 13,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 3,
+      "parameters": {
+        "l0": 0.4656632953364165,
+        "learn": 0.07348768178434897,
+        "guess": 0.1051875625365105,
+        "slip": 0.21284569711512377
+      }
+    },
+    {
+      "skill_id": 79,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 3879.651392337565,
+      "iterations": 15,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 2,
+      "parameters": {
+        "l0": 0.5755396411041269,
+        "learn": 0.05383902451531799,
+        "guess": 0.30500576705618626,
+        "slip": 0.20218929019365106
+      }
+    },
+    {
+      "skill_id": 80,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 114.76153982168748,
+      "iterations": 15,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 4,
+      "parameters": {
+        "l0": 0.7652392262720121,
+        "learn": 0.0680591316899266,
+        "guess": 0.29065344023056705,
+        "slip": 0.26897848598573887
+      }
+    },
+    {
+      "skill_id": 81,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 1472.281600262597,
+      "iterations": 15,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 1,
+      "parameters": {
+        "l0": 0.656880846320521,
+        "learn": 0.07478744290015386,
+        "guess": 0.19338621968894226,
+        "slip": 0.3434894314096042
+      }
+    },
+    {
+      "skill_id": 82,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 706.2607488111082,
+      "iterations": 14,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 3,
+      "parameters": {
+        "l0": 0.7415057241043589,
+        "learn": 0.09399577255077024,
+        "guess": 0.2845197518921865,
+        "slip": 0.14505009623159323
+      }
+    },
+    {
+      "skill_id": 83,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 1250.9450023714476,
+      "iterations": 11,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 1,
+      "parameters": {
+        "l0": 0.5218101366510538,
+        "learn": 0.13880980738476717,
+        "guess": 0.1791045684819535,
+        "slip": 0.23969410988521853
+      }
+    },
+    {
+      "skill_id": 84,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 247.20623621811748,
+      "iterations": 12,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 1,
+      "parameters": {
+        "l0": 0.7637270099545802,
+        "learn": 0.13697140438568592,
+        "guess": 0.2980153672659649,
+        "slip": 0.16361608085417856
+      }
+    },
+    {
+      "skill_id": 85,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 2395.4858966767433,
+      "iterations": 15,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 3,
+      "parameters": {
+        "l0": 0.6294206258887773,
+        "learn": 0.10823712197237219,
+        "guess": 0.39361969309453476,
+        "slip": 0.09607270042299317
+      }
+    },
+    {
+      "skill_id": 86,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 1113.683812622872,
+      "iterations": 15,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 3,
+      "parameters": {
+        "l0": 0.8160695795756314,
+        "learn": 0.13377418641664537,
+        "guess": 0.23729874858438954,
+        "slip": 0.1683805102057041
+      }
+    },
+    {
+      "skill_id": 91,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 315.60096320606334,
+      "iterations": 17,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 3,
+      "parameters": {
+        "l0": 0.7972102968776776,
+        "learn": 0.0729699893672788,
+        "guess": 0.33735951648285595,
+        "slip": 0.2763959106974755
+      }
+    },
+    {
+      "skill_id": 92,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 2852.0485878200247,
+      "iterations": 15,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 0,
+      "parameters": {
+        "l0": 0.6492153466979662,
+        "learn": 0.0234790619068528,
+        "guess": 0.10415629310195774,
+        "slip": 0.23305166496124569
+      }
+    },
+    {
+      "skill_id": 94,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 702.7536973174614,
+      "iterations": 16,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 4,
+      "parameters": {
+        "l0": 0.8231002663354068,
+        "learn": 0.05412939758575459,
+        "guess": 0.15987849044940514,
+        "slip": 0.28735381690168377
+      }
+    },
+    {
+      "skill_id": 96,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 347.5535206315211,
+      "iterations": 17,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 1,
+      "parameters": {
+        "l0": 0.8371359344415549,
+        "learn": 0.06962995625786177,
+        "guess": 0.24941115690378693,
+        "slip": 0.24464611652240387
+      }
+    },
+    {
+      "skill_id": 97,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 111.40921912251613,
+      "iterations": 15,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 0,
+      "parameters": {
+        "l0": 0.7262247615324553,
+        "learn": 0.05804511544474648,
+        "guess": 0.26389826263948096,
+        "slip": 0.33838357216691073
+      }
+    },
+    {
+      "skill_id": 99,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 111.7627673169826,
+      "iterations": 16,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 0,
+      "parameters": {
+        "l0": 0.7426039709374794,
+        "learn": 0.05961849579000153,
+        "guess": 0.27874202118397645,
+        "slip": 0.3329329658688222
+      }
+    },
+    {
+      "skill_id": 101,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 631.6936793679907,
+      "iterations": 11,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 2,
+      "parameters": {
+        "l0": 0.6686601104423701,
+        "learn": 0.12356252925768246,
+        "guess": 0.2858712745894526,
+        "slip": 0.24702065823446084
+      }
+    },
+    {
+      "skill_id": 104,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 44.99185116818808,
+      "iterations": 13,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 4,
+      "parameters": {
+        "l0": 0.6947296861670597,
+        "learn": 0.06076216377557411,
+        "guess": 0.2110844715666933,
+        "slip": 0.2605877130871776
+      }
+    },
+    {
+      "skill_id": 105,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 241.58983439197993,
+      "iterations": 12,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 1,
+      "parameters": {
+        "l0": 0.7454848373084406,
+        "learn": 0.06062277124889073,
+        "guess": 0.2372016935703225,
+        "slip": 0.19672143434140898
+      }
+    },
+    {
+      "skill_id": 110,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 145.67647303835247,
+      "iterations": 18,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 4,
+      "parameters": {
+        "l0": 0.8599485033325704,
+        "learn": 0.06351165993231168,
+        "guess": 0.38635076186650535,
+        "slip": 0.1499176578234249
+      }
+    },
+    {
+      "skill_id": 163,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 83.74240682574893,
+      "iterations": 16,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 0,
+      "parameters": {
+        "l0": 0.7340548685287885,
+        "learn": 0.057652548397619255,
+        "guess": 0.2586960515149373,
+        "slip": 0.2646491438629384
+      }
+    },
+    {
+      "skill_id": 165,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 31.857386612923094,
+      "iterations": 13,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 1,
+      "parameters": {
+        "l0": 0.6981630537337692,
+        "learn": 0.0558970062089012,
+        "guess": 0.2141352303583476,
+        "slip": 0.2414133810047836
+      }
+    },
+    {
+      "skill_id": 166,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 161.28754120937393,
+      "iterations": 17,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 3,
+      "parameters": {
+        "l0": 0.6476672551146154,
+        "learn": 0.055476106793765426,
+        "guess": 0.18065525168542398,
+        "slip": 0.33677995912515885
+      }
+    },
+    {
+      "skill_id": 173,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 33.02361521313623,
+      "iterations": 14,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 2,
+      "parameters": {
+        "l0": 0.7779198463665324,
+        "learn": 0.05861838724916233,
+        "guess": 0.2513725245465747,
+        "slip": 0.15916717165845354
+      }
+    },
+    {
+      "skill_id": 190,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 33.02361521313623,
+      "iterations": 14,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 2,
+      "parameters": {
+        "l0": 0.7779198463665324,
+        "learn": 0.05861838724916233,
+        "guess": 0.2513725245465747,
+        "slip": 0.15916717165845354
+      }
+    },
+    {
+      "skill_id": 193,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 33.02361521313623,
+      "iterations": 14,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 2,
+      "parameters": {
+        "l0": 0.7779198463665324,
+        "learn": 0.05861838724916233,
+        "guess": 0.2513725245465747,
+        "slip": 0.15916717165845354
+      }
+    },
+    {
+      "skill_id": 203,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 21.69354758168097,
+      "iterations": 16,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 0,
+      "parameters": {
+        "l0": 0.6579800529248929,
+        "learn": 0.05527826891727407,
+        "guess": 0.1981486903852548,
+        "slip": 0.2769762079508947
+      }
+    },
+    {
+      "skill_id": 204,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 44.22220039126208,
+      "iterations": 14,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 4,
+      "parameters": {
+        "l0": 0.6587273985085368,
+        "learn": 0.05333470204873523,
+        "guess": 0.19735127315795095,
+        "slip": 0.24395929661929072
+      }
+    },
+    {
+      "skill_id": 217,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 39.77382850143292,
+      "iterations": 15,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 4,
+      "parameters": {
+        "l0": 0.6708313353457177,
+        "learn": 0.05628171802000908,
+        "guess": 0.19656990358569765,
+        "slip": 0.2979299744760113
+      }
+    },
+    {
+      "skill_id": 221,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 33.02361521313623,
+      "iterations": 14,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 2,
+      "parameters": {
+        "l0": 0.7779198463665324,
+        "learn": 0.05861838724916233,
+        "guess": 0.2513725245465747,
+        "slip": 0.15916717165845354
+      }
+    },
+    {
+      "skill_id": 276,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 690.2481341231714,
+      "iterations": 14,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 2,
+      "parameters": {
+        "l0": 0.7819705116853658,
+        "learn": 0.08020249924442839,
+        "guess": 0.30120324654446995,
+        "slip": 0.11010233954717168
+      }
+    },
+    {
+      "skill_id": 277,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 5434.132875804807,
+      "iterations": 15,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 4,
+      "parameters": {
+        "l0": 0.7134397065062037,
+        "learn": 0.01822610642215013,
+        "guess": 0.35555195957481767,
+        "slip": 0.20683293442670694
+      }
+    },
+    {
+      "skill_id": 278,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 2131.429959226708,
+      "iterations": 14,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 1,
+      "parameters": {
+        "l0": 0.625436468565901,
+        "learn": 0.06712390724261352,
+        "guess": 0.1553659119915425,
+        "slip": 0.20785805361191728
+      }
+    },
+    {
+      "skill_id": 279,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 2360.6511206120135,
+      "iterations": 14,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 2,
+      "parameters": {
+        "l0": 0.8792187811997907,
+        "learn": 0.05984991850755713,
+        "guess": 0.21514586878178865,
+        "slip": 0.15372422586593512
+      }
+    },
+    {
+      "skill_id": 280,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 4322.409802935991,
+      "iterations": 16,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 3,
+      "parameters": {
+        "l0": 0.7501702073812019,
+        "learn": 0.08075659108345512,
+        "guess": 0.1169059703947318,
+        "slip": 0.20098614524379071
+      }
+    },
+    {
+      "skill_id": 290,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 221.74081962553817,
+      "iterations": 16,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 0,
+      "parameters": {
+        "l0": 0.6218856144017404,
+        "learn": 0.05862122684666542,
+        "guess": 0.16849906548682375,
+        "slip": 0.3763428871800466
+      }
+    },
+    {
+      "skill_id": 292,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": false,
+      "objective": 145.81186553700917,
+      "iterations": 13,
+      "message": "Optimization terminated successfully",
+      "bound_hit": true,
+      "hessian_finite": true,
+      "selected_start": 2,
+      "parameters": {
+        "l0": 0.34007429970701963,
+        "learn": 0.04877377667824397,
+        "guess": 0.10459963035118454,
+        "slip": 0.4
+      }
+    },
+    {
+      "skill_id": 293,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 219.5513752079884,
+      "iterations": 13,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 2,
+      "parameters": {
+        "l0": 0.729732784741876,
+        "learn": 0.062051167069379416,
+        "guess": 0.22207034673622897,
+        "slip": 0.3113589429466506
+      }
+    },
+    {
+      "skill_id": 294,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 808.6790914328258,
+      "iterations": 13,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 4,
+      "parameters": {
+        "l0": 0.7204664410582717,
+        "learn": 0.046208381339791084,
+        "guess": 0.16274653124960797,
+        "slip": 0.3178629355812305
+      }
+    },
+    {
+      "skill_id": 295,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 32.591212951003385,
+      "iterations": 15,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 4,
+      "parameters": {
+        "l0": 0.8147174997442952,
+        "learn": 0.057106448428127767,
+        "guess": 0.28034733656727656,
+        "slip": 0.13589442290015374
+      }
+    },
+    {
+      "skill_id": 296,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 148.90606199960013,
+      "iterations": 17,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 4,
+      "parameters": {
+        "l0": 0.8440081571839637,
+        "learn": 0.06652593610619968,
+        "guess": 0.3486061146517593,
+        "slip": 0.10836544269383343
+      }
+    },
+    {
+      "skill_id": 297,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 1208.9876958299244,
+      "iterations": 15,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 4,
+      "parameters": {
+        "l0": 0.7075161945785838,
+        "learn": 0.07593077188933849,
+        "guess": 0.3208410962176437,
+        "slip": 0.20921294698071566
+      }
+    },
+    {
+      "skill_id": 298,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 90.17164448550078,
+      "iterations": 18,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 1,
+      "parameters": {
+        "l0": 0.857173814264154,
+        "learn": 0.05974955803433961,
+        "guess": 0.30513147075276154,
+        "slip": 0.13404794938275733
+      }
+    },
+    {
+      "skill_id": 299,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": false,
+      "objective": 237.58034665421874,
+      "iterations": 14,
+      "message": "Optimization terminated successfully",
+      "bound_hit": true,
+      "hessian_finite": true,
+      "selected_start": 1,
+      "parameters": {
+        "l0": 0.5219179766496452,
+        "learn": 0.0579049900234192,
+        "guess": 0.17648543905357847,
+        "slip": 0.4
+      }
+    },
+    {
+      "skill_id": 301,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 686.4909383510989,
+      "iterations": 11,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 4,
+      "parameters": {
+        "l0": 0.6237199197160747,
+        "learn": 0.12945222756792749,
+        "guess": 0.16087955043241703,
+        "slip": 0.26548354465449364
+      }
+    },
+    {
+      "skill_id": 303,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 636.3221120728138,
+      "iterations": 15,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 4,
+      "parameters": {
+        "l0": 0.752684905619705,
+        "learn": 0.0754768297024115,
+        "guess": 0.25068841234704287,
+        "slip": 0.34597454343523326
+      }
+    },
+    {
+      "skill_id": 307,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 262.4264902909885,
+      "iterations": 19,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 1,
+      "parameters": {
+        "l0": 0.8948618233692618,
+        "learn": 0.05821613105281596,
+        "guess": 0.31635926499923817,
+        "slip": 0.11163762031376427
+      }
+    },
+    {
+      "skill_id": 308,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 820.580187289943,
+      "iterations": 14,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 2,
+      "parameters": {
+        "l0": 0.784803255537318,
+        "learn": 0.0602645078277357,
+        "guess": 0.3580320142614243,
+        "slip": 0.3206117365119459
+      }
+    },
+    {
+      "skill_id": 309,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 1320.0371079514846,
+      "iterations": 14,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 4,
+      "parameters": {
+        "l0": 0.7933195669784576,
+        "learn": 0.06657943076232037,
+        "guess": 0.14572524537435713,
+        "slip": 0.26462838342710004
+      }
+    },
+    {
+      "skill_id": 310,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 1854.9915612763705,
+      "iterations": 13,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 1,
+      "parameters": {
+        "l0": 0.6681233114371454,
+        "learn": 0.09819257740149678,
+        "guess": 0.23228178041723638,
+        "slip": 0.2690840599567579
+      }
+    },
+    {
+      "skill_id": 311,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 10193.657564653113,
+      "iterations": 15,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 2,
+      "parameters": {
+        "l0": 0.6138449423715407,
+        "learn": 0.030330430629949542,
+        "guess": 0.3532796213214347,
+        "slip": 0.2294915204256782
+      }
+    },
+    {
+      "skill_id": 312,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 3351.2390530481644,
+      "iterations": 14,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 2,
+      "parameters": {
+        "l0": 0.7872544052249854,
+        "learn": 0.16188278638214673,
+        "guess": 0.35979436930139114,
+        "slip": 0.22755136422755792
+      }
+    },
+    {
+      "skill_id": 314,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 134.2285027235611,
+      "iterations": 13,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 1,
+      "parameters": {
+        "l0": 0.7282908697102839,
+        "learn": 0.05374308536137876,
+        "guess": 0.3187605521968559,
+        "slip": 0.32512568083506566
+      }
+    },
+    {
+      "skill_id": 317,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 104.34019345408765,
+      "iterations": 14,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 1,
+      "parameters": {
+        "l0": 0.7824997677848695,
+        "learn": 0.058907031155274625,
+        "guess": 0.29832903761809976,
+        "slip": 0.19025535250633024
+      }
+    },
+    {
+      "skill_id": 322,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 507.6947562721439,
+      "iterations": 14,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 1,
+      "parameters": {
+        "l0": 0.7749349337267487,
+        "learn": 0.0703123889725131,
+        "guess": 0.18704996998838527,
+        "slip": 0.3316182358850679
+      }
+    },
+    {
+      "skill_id": 323,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 426.2094811559668,
+      "iterations": 18,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 1,
+      "parameters": {
+        "l0": 0.8548526586129089,
+        "learn": 0.06676395844339576,
+        "guess": 0.12482125379227738,
+        "slip": 0.12196113794413625
+      }
+    },
+    {
+      "skill_id": 325,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": false,
+      "objective": 2248.922209757133,
+      "iterations": 13,
+      "message": "Optimization terminated successfully",
+      "bound_hit": true,
+      "hessian_finite": true,
+      "selected_start": 2,
+      "parameters": {
+        "l0": 0.6247249064629817,
+        "learn": 0.0629577956476065,
+        "guess": 0.15216087296734537,
+        "slip": 0.39999999999999897
+      }
+    },
+    {
+      "skill_id": 333,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 47.22296605859358,
+      "iterations": 14,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 1,
+      "parameters": {
+        "l0": 0.7551545116460924,
+        "learn": 0.056919289920652795,
+        "guess": 0.24855760775755784,
+        "slip": 0.26002673758791556
+      }
+    },
+    {
+      "skill_id": 346,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 67.66193338311702,
+      "iterations": 15,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 3,
+      "parameters": {
+        "l0": 0.7128338478508405,
+        "learn": 0.05531579577806438,
+        "guess": 0.25315449831744935,
+        "slip": 0.2690784018821915
+      }
+    },
+    {
+      "skill_id": 350,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 93.08573393968348,
+      "iterations": 15,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 1,
+      "parameters": {
+        "l0": 0.6137094711591504,
+        "learn": 0.042852741565467804,
+        "guess": 0.12813392269962148,
+        "slip": 0.324349129175141
+      }
+    },
+    {
+      "skill_id": 356,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 15.927513620080095,
+      "iterations": 12,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 2,
+      "parameters": {
+        "l0": 0.663477941171064,
+        "learn": 0.05447781424882955,
+        "guess": 0.20286455084049965,
+        "slip": 0.26221884242389737
+      }
+    },
+    {
+      "skill_id": 362,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 28.723607015283587,
+      "iterations": 15,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 0,
+      "parameters": {
+        "l0": 0.7475043660074064,
+        "learn": 0.05885278624902122,
+        "guess": 0.25150162863601044,
+        "slip": 0.2191416012172487
+      }
+    },
+    {
+      "skill_id": 367,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 171.8500581759402,
+      "iterations": 13,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 2,
+      "parameters": {
+        "l0": 0.7169239653036807,
+        "learn": 0.06704068516699076,
+        "guess": 0.2741427337789805,
+        "slip": 0.35131694709144995
+      }
+    },
+    {
+      "skill_id": 368,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 763.1193800211922,
+      "iterations": 16,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 0,
+      "parameters": {
+        "l0": 0.6662726229511272,
+        "learn": 0.05202953560712836,
+        "guess": 0.307774080413806,
+        "slip": 0.15879261574570147
+      }
+    },
+    {
+      "skill_id": 375,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 880.4872880635986,
+      "iterations": 14,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 3,
+      "parameters": {
+        "l0": 0.73118102100075,
+        "learn": 0.0723363771585585,
+        "guess": 0.251615953985475,
+        "slip": 0.3390593983241816
+      }
+    },
+    {
+      "skill_id": 378,
+      "shrinkage_lambda": 10.0,
+      "success": true,
+      "accepted": true,
+      "objective": 157.87066282177568,
+      "iterations": 14,
+      "message": "Optimization terminated successfully",
+      "bound_hit": false,
+      "hessian_finite": true,
+      "selected_start": 2,
+      "parameters": {
+        "l0": 0.7353987547942368,
+        "learn": 0.05581606531028316,
+        "guess": 0.2774037313509229,
+        "slip": 0.2903171064435818
+      }
+    }
+  ],
+  "config_candidates": [
+    {
+      "shrinkage_lambda": 10.0,
+      "minimum_interactions": 20,
+      "validation_log_loss": 0.5642865534210756,
+      "fitted_skills": 105,
+      "fallback_skills": 18
+    }
+  ],
+  "fallback_counts": {
+    "below_minimum_interactions": 11,
+    "unreliable_fit": 7
+  }
+}

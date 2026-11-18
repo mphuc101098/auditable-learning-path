@@ -1,0 +1,26 @@
+{
+  "python": "3.12.10",
+  "torch": "2.5.1+cu118",
+  "cuda_runtime": "11.8",
+  "cuda_available": true,
+  "arch_list": [
+    "sm_37",
+    "sm_50",
+    "sm_60",
+    "sm_61",
+    "sm_70",
+    "sm_75",
+    "sm_80",
+    "sm_86",
+    "sm_90",
+    "compute_37"
+  ],
+  "official_index": "https://download.pytorch.org/whl/cu118",
+  "device": "NVIDIA GeForce GTX 1060 6GB",
+  "capability": [
+    6,
+    1
+  ],
+  "kernel_sum": 10416.0,
+  "status": "PASS"
+}

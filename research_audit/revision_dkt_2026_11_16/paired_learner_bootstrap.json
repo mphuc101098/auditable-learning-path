@@ -1,0 +1,36 @@
+{
+  "seed": 20260818,
+  "replicates": 1000,
+  "unit": "learner",
+  "interval": "percentile_95",
+  "equivalence_test": false,
+  "models": {
+    "dkt": {
+      "auc": {
+        "pooled_signed_gain": 0.0368818655519475,
+        "ci_low": 0.030730876894324168,
+        "ci_high": 0.042556171216675785,
+        "paired_learner_mean_gain": 0.028788561287121855,
+        "standardized_paired_learner_gain": 0.1838261575894059,
+        "defined_learners": 529
+      },
+      "log_loss": {
+        "pooled_signed_gain": 0.024830069419885303,
+        "ci_low": 0.020432015951600904,
+        "ci_high": 0.029055672297989117,
+        "paired_learner_mean_gain": 0.03012368503065486,
+        "standardized_paired_learner_gain": 0.3584581610736398,
+        "defined_learners": 625
+      },
+      "brier": {
+        "pooled_signed_gain": 0.010383767041984487,
+        "ci_low": 0.00863156631117333,
+        "ci_high": 0.012076818124182107,
+        "paired_learner_mean_gain": 0.013080965723917004,
+        "standardized_paired_learner_gain": 0.36119932059285326,
+        "defined_learners": 625
+      }
+    }
+  },
+  "wall_seconds": 33.277355909347534
+}

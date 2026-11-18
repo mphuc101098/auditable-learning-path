@@ -1,0 +1,21 @@
+﻿# Split and implementation audit
+- Read root AGENTS.md first. No manuscript edits are authorized or performed.
+- Frozen normalized CSV: research_plan/assistments/derived/candidate_kt_dataset.csv
+- CSV SHA256: 0f5314ef183a7fe480f9d6f577c6a1261c48f7215827ba6388b2b0fcdb944502
+- Split membership manifest: final_research/rq1/split_manifest.json
+- Manifest SHA256: 77610caccfb923401ba060fdf383412810c47b9f8fddf5097a88ac1c45bcb319
+- Preprocessing: research_plan/assistments/analyze_dataset.py
+- Preprocessing SHA256: f74783e995b505a3ff419df3722d07e5a9a8db50d3864dfca5bbdea056f45b2a
+- Exact match to final_research/rq1/data_validation.json and RQ1_PROTOCOL_FREEZE.md; no preprocessing rerun, no split generation.
+- Frozen split: 237291/52789/47921 rows, 2914/624/625 learners; runtime assertions verify membership, not only counts.
+- Section 4.2 and rq1_evaluation.py: pooled and unweighted macro learner/skill metrics. binary_metrics clips probabilities to [1e-7,1-1e-7]; accuracy >=.5; undefined single-class group AUC omitted only from AUC average.
+- rq1_training.py predict_bkt_frame: learner-skill state, ordered by event_sequence_index then interaction_order; use exact frozen fitted parameter rows. Recomputing predictions is distinct from refitting model parameters.
+- Initial broad count-search inadvertently returned historical BKT scores. Disclosed in PREREG before training; strict historical-score blinding was therefore not achieved. No deep-model test score was available then.
+- DKT event adapter: averaged one-hot responses within previous event; all current-event skill predictions share a pre-event hidden state. First event uses zero input, included in scoring. Training vocabulary only plus unknown bucket. Hidden state carried across 100-event chunks; gradient detached there. Padding occurs only after each learner's final event, so cannot affect scored future states.
+- Setup verification was first attempted while pip installation was still running and failed with missing torch. Training must wait for completed install and successful verification.
+## Extension outcome and budget accounting
+- GKT native smoke forward/backward passed (a source docstring SyntaxWarning caused PowerShell to label stderr as NativeCommandError; it was not an autodiff failure). Then the event-synchronous adapter was benchmarked on train only. 7383 rows / 69.109375 CPU seconds implies 66635.6469 CPU seconds for the fixed 30-epoch cap, excluding validation. Stopped, no GKT test inference.
+- AKT adapter train-only current/future-label perturbation check passed with zero prediction change. During the still-incomplete first epoch, total process CPU reached 692.453125 seconds. To avoid unnecessary work, used a rigorous conservative lower bound: startup can consume at most 6 logical CPUs times (wall from process start to causality-QA completion plus 1 second cushion) = 46.9983588 CPU seconds. Thus first epoch already consumed at least 645.4547662 CPU seconds. Its 30-epoch CPU projection is at least 19363.642986 seconds (5.379h), excluding validation. Stopped the owned process immediately; no AKT test inference. This operational early-stop refines the originally planned end-of-first-epoch projection guard; it does not use model scores.
+- These are projections for the prespecified maximum-epoch run, not a claim that an early-stopped or smaller optimized model necessarily requires that much time. No smaller configuration was tried after the stop.
+- All original/adapter source, seeds, configuration plans, causal check, runtime observations and hashes remain reviewable. No downloaded pyKT package initializer was imported and no extra pyKT dependencies were installed.
+- Known provenance limitation: detailed extension configurations were fixed after DKT test results were available, but before any extension test inference (none occurred). No test-directed tuning was done.

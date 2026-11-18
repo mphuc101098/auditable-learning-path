@@ -1,0 +1,9 @@
+{
+  "cpu_seconds_observed": 69.109375,
+  "wall_seconds_observed": 35.3335337638855,
+  "rows_observed": 7383,
+  "rows_full_train": 237291,
+  "projected_max30_cpu_seconds": 66635.64690420561,
+  "includes_validation": false,
+  "method": "train-only 10 learner batches; target-row throughput extrapolation"
+}

@@ -1,0 +1,94 @@
+{
+  "manifestVersion": "1.0.0",
+  "lane": "RQ2",
+  "createdAt": "2026-08-27",
+  "revalidatedAt": "2026-08-29",
+  "classification": "SYNTHETIC",
+  "classificationConfidence": "HIGH",
+  "finalGateStatus": "CLOSED",
+  "cohort": {
+    "learnerCount": 100,
+    "conceptualAttemptCount": 100,
+    "responseCount": 15000,
+    "questionsPerLearner": 150,
+    "learnerIdRange": "STU_001..STU_100",
+    "learnerIdentitySemantics": "stable synthetic persona identifiers",
+    "realTimestampsAvailable": false,
+    "platformAttemptIdsAvailable": false,
+    "interactionOrderSource": "fixed question_position 1..150",
+    "durationSource": "simulated"
+  },
+  "artifacts": {
+    "responseMatrix": {
+      "path": "artifacts/local",
+      "sha256": "492362f51a7bf8cb67678b8f94c8c61bce2e2d7813d619bf6bf2a2338c0030c7",
+      "rows": 100
+    },
+    "interactions": {
+      "path": "artifacts/local",
+      "sha256": "7bec4fa22620c3eecae9f2b8772f0835e15440f988e24d5d5d02ed048dcd8613",
+      "rows": 15000
+    },
+    "learnerSummary": {
+      "path": "artifacts/local",
+      "sha256": "f298ec3d1e1fc8f1936b830405bd01634d386d57e71bb390974ebf675c33b289",
+      "rows": 100
+    },
+    "sourceReadme": {
+      "path": "artifacts/local",
+      "sha256": "1c85117085d747e29b071fbf5687b3b5228ced5d1ba111a7698639f0d9ca7a76"
+    },
+    "generator": {
+      "path": "artifacts/local",
+      "sha256": "57cf5b0f70f7a0ed5b6ec70f93dbccfa83233209f7766ee30838b2c03be1f08f"
+    },
+    "simulator": {
+      "path": "artifacts/local",
+      "sha256": "5f4dfd77df54f298134ddcbf9fcfc8db281269e1b32ebc28a62c32543d92d44d"
+    }
+  },
+  "instrumentBinding": {
+    "version": "1.0.0",
+    "contentAndOptionOrderPath": "artifacts/local",
+    "contentAndOptionOrderSha256": "bcb4f5e012dcf95c2a88d99a97acea073cbc882b3f6dbd9923f6ecf539859f0b",
+    "answerKeySource": "artifacts/local",
+    "administeredSnapshotPath": "final_research/rq2/historical_pack_1_administered_snapshot.json",
+    "administeredSnapshotSha256": "6f7cb1401337e8378339a6063f807a913f53799660de79939da293531806900d",
+    "previouslyRegisteredReorderedPackSha256": "42f336443b35954097a9319c427c0074195675258c9b24ca88a17fe3dd0d1292",
+    "previousBindingStatus": "NOT_EXACT_OPTION_ORDER; DO_NOT_USE FOR RESPONSE LABEL BINDING"
+  },
+  "consistencyChecks": {
+    "matrixVsInteractionsSelectionMismatches": 0,
+    "matrixVsInteractionsLearnerScoreMismatches": 0,
+    "generatorBitwiseReproduction": false,
+    "generatorLimitation": "unseeded build_personas fatigue draw before learner-specific seed",
+    "registeredFingerprintsRevalidated": true
+  },
+  "sourceSystemEvidence": {
+    "moodleExportFound": false,
+    "googleFormExportFound": false,
+    "realAttemptLogFound": false,
+    "collectionManifestFound": false,
+    "repositoryHistorySourceFound": false
+  },
+  "allowedClaims": [
+    "controlled algorithmic comparison",
+    "structural behavior",
+    "ablation",
+    "sensitivity",
+    "traceability",
+    "expert path-quality judgment"
+  ],
+  "forbiddenClaims": [
+    "real learner effectiveness",
+    "real-world personalization improvement",
+    "causal learning improvement",
+    "authentic observational learner evidence"
+  ],
+  "nextGateRequirements": [
+    "historical instrument human review and freeze",
+    "graph human review and freeze",
+    "pre-adjudication agreement and adjudication",
+    "RQ2 synthetic-lane protocol freeze"
+  ]
+}

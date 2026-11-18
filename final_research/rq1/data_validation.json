@@ -1,0 +1,59 @@
+{
+  "stage": "A2",
+  "status": "VERIFIED_EXISTING_EVIDENCE",
+  "source": {
+    "path": "artifacts/local",
+    "encoding": "latin1",
+    "sha256": "f22e3fb7872c1784ce93b0f9ebabbe0cbcac4f896fd8b4a11667b9715d77dbdc",
+    "rows": 525534,
+    "columns": 30
+  },
+  "normalized": {
+    "rows": 338001,
+    "candidate_sha256": "0f5314ef183a7fe480f9d6f577c6a1261c48f7215827ba6388b2b0fcdb944502",
+    "learners": 4163,
+    "skills": 123,
+    "correctness_rate": 0.65325842231236,
+    "learner_skill_pairs": 41982,
+    "learner_skill_length": {
+      "min": 1.0,
+      "max": 290.0,
+      "mean": 8.051093325711019,
+      "median": 5.0,
+      "q1": 2.0,
+      "q3": 10.0,
+      "p90": 18.0,
+      "p95": 26.0
+    },
+    "learner_skill_threshold_counts": {
+      "ge_2": 33381,
+      "ge_3": 28215,
+      "ge_5": 22133,
+      "ge_10": 11389
+    },
+    "usable_skills_for_kt": 93,
+    "split_learners": {
+      "train": 2914,
+      "validation": 624,
+      "test": 625
+    },
+    "path": "research_plan/assistments/derived/candidate_kt_dataset.csv",
+    "sha256": "0f5314ef183a7fe480f9d6f577c6a1261c48f7215827ba6388b2b0fcdb944502",
+    "interactions_by_split": {
+      "train": 237291,
+      "validation": 52789,
+      "test": 47921
+    }
+  },
+  "preprocessing": {
+    "path": "research_plan/assistments/analyze_dataset.py",
+    "sha256": "f74783e995b505a3ff419df3722d07e5a9a8db50d3864dfca5bbdea056f45b2a",
+    "stepsEvidence": "docs/reports/assistments/tables/preprocessing_steps.csv",
+    "duplicateEvidence": "docs/reports/assistments/tables/duplicate_audit.csv"
+  },
+  "provenance": {
+    "profile": "docs/reports/assistments/dataset_profile.json",
+    "audit_reexecuted": false,
+    "materialization": "Copied verified counts and fingerprints; only current artifact fingerprints and split membership were checked."
+  }
+}

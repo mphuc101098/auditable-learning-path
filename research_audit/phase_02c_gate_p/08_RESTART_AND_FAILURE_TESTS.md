@@ -1,0 +1,5 @@
+# P5 restart and failure tests
+
+The isolated venv ran 42 unittest cases: the 32 prior Gate V fixture tests plus 10 Gate P fixture tests, all passing. Gate P tests use only small manually constructed graphs, IDs and payloads in OS temporary directories. They cover interrupted temporary writes, incomplete completion, missing records, corrupted payload checksum, duplicate/mismatched record ID, partial restart, verified-result overwrite rejection, changed seed/binding rejection, failed-draw replacement rejection and preservation of failure cause. Separate tests cover Graph record serialization/replay and independent cycle detection. The future chunk archive passed fixture tests for partial restart, completion, overwrite, seed change, corruption and failed chunk preservation.
+
+No test silently changed an expected result to make a defect pass. Tests do not instantiate V2 learner profiles or calculate research outcomes. `python -m compileall -q simulation_v2` passes. Experimental restart remains untested because Gate E execution is prohibited.

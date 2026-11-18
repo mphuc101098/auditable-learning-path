@@ -1,0 +1,5 @@
+{
+  "status": "PASS",
+  "train_only": true,
+  "max_current_or_past_prediction_change_after_current_and_future_label_flip": 0.0
+}

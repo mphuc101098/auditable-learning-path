@@ -1,0 +1,13 @@
+contrast,interaction,equal_ten_cell_mean
+B3-B1,discriminationxnoise,0.00012123447145316219
+B3-B1,etaxdiscrimination,-0.0006932363892299792
+B3-B1,etaxdiscriminationxnoise,-1.3192455039605807e-07
+B3-B1,etaxnoise,4.976932347457383e-06
+P-B3,discriminationxnoise,6.395558291549295e-05
+P-B3,etaxdiscrimination,0.00030778593713612167
+P-B3,etaxdiscriminationxnoise,6.498792277192634e-07
+P-B3,etaxnoise,-2.0818520504487215e-06
+P-G-M,discriminationxnoise,0.00012128036751278808
+P-G-M,etaxdiscrimination,-0.00021013612305056245
+P-G-M,etaxdiscriminationxnoise,-4.1793045637053985e-07
+P-G-M,etaxnoise,-6.814604157606468e-08

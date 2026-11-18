@@ -1,0 +1,18 @@
+﻿{
+    "includes_validation":  false,
+    "qa_completed":  "2026-11-16T00:34:18.8524127+07:00",
+    "reason":  "Conservative lower bound from incomplete first epoch already projects above 3h CPU for fixed 30-epoch cap",
+    "startup_cpu_upper_bound_seconds":  46.9983588,
+    "projected_max30_cpu_seconds":  19363.642986,
+    "logical_processors":  6,
+    "process_start":  "2026-11-16T00:34:12.0193529+07:00",
+    "first_epoch_complete":  false,
+    "status":  "stopped_projection",
+    "startup_wall_seconds_with_1s_cushion":  7.8330598,
+    "projection_is_lower_bound":  true,
+    "process_cpu_seconds":  692.453125,
+    "seed":  20260818,
+    "first_epoch_cpu_lower_bound_seconds":  645.4547662,
+    "test_evaluations":  0,
+    "observed_at":  "2026-11-16T00:40:14.4950832+07:00"
+}

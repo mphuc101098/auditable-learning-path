@@ -1,0 +1,1 @@
+{"operations":[{"accepted":true,"edge":["C14","C16"],"operation":"delete","reason":"accepted"},{"accepted":true,"edge":["C02","C10"],"operation":"add","reason":"accepted"},{"accepted":true,"edge":["C21","C22"],"operation":"reverse","reason":"accepted"}],"record_id":"PARTIAL_LOW3-13","record_payload_sha256":"fd84b5fd231b236f7b28b52d9abcff9f5d4a1c4141a954e0a44dc90d1cb637d6"}

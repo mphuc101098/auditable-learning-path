@@ -1,0 +1,27 @@
+{
+  "stage": "A4",
+  "status": "VERIFIED_EXISTING_EVIDENCE",
+  "dataset_sha256": "0f5314ef183a7fe480f9d6f577c6a1261c48f7215827ba6388b2b0fcdb944502",
+  "preprocessor_sha256": "f74783e995b505a3ff419df3722d07e5a9a8db50d3864dfca5bbdea056f45b2a",
+  "history_fields": [
+    "prior_successes",
+    "prior_failures",
+    "prior_opportunities"
+  ],
+  "current_response_in_features": false,
+  "verified_invariants": [
+    "first learner-skill interaction has zero prior history",
+    "prior_successes + prior_failures equals prior_opportunities",
+    "history is calculated after stable ordering and before current-label use",
+    "learner partitions are disjoint",
+    "prediction-before-update is covered by RQ1 method tests"
+  ],
+  "evidence": [
+    "research_plan/assistments/analyze_dataset.py",
+    "docs/reports/assistments/preprocessing_report.md",
+    "research_plan/final_experiments/test_rq1_methods.py",
+    "research_plan/final_experiments/test_rq1_training.py"
+  ],
+  "audit_reexecuted": false,
+  "scope": "Materialized from completed preprocessing assertions and focused regression tests; no raw-data audit was rerun."
+}

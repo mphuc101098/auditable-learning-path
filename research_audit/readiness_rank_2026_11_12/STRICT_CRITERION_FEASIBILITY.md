@@ -1,0 +1,22 @@
+# Strict all-family improvement: feasibility and next gate
+
+Recorded 2026-11-12 (Asia/Bangkok), after the owner reaffirmed the original selection rule: an improved policy must have a positive equal-ten-cell mean **and** nonnegative A0, B-weak and B-strong family means. This note does not relax that rule or authorize outcome-driven retuning.
+
+## Evidence in hand
+
+1. The frozen positive-PDS weight experiment selected alpha zero among five values under the rule. Alpha zero is exactly G-M; the fixed alpha .35 was negative on independent held-out synthetic data. Source: `../pds_weight_extension_2026_11_11/RESULT_AND_12_REVIEW_ITEMS.md`.
+2. A distinct, predescribed negative-PDS readiness ranking was replayed on the **old validation split only**. Every positive beta increased the overall mean, but every one had a negative A0 family mean. No positive beta was selected, and no new held-out split was sampled. Source: `DEVELOPMENT_PROTOCOL.md`, `DEVELOPMENT_RESULT.json`, `DEVELOPMENT_ANALYSIS.md`.
+3. A read-only archive audit verified the same 20 pre-action learner vectors across all ten focused cells at each of 80 matched coordinates. Thus the synthetic environment family is not encoded in the pre-action baseline, response history or learner parameters available to this policy. Source: `PREACTION_IDENTITY_AUDIT.json`, frozen `simulation_v2/learner.py` and `simulation_v2/preexecution_producer.py`. This does **not** prove that every conceivable universal policy must fail; it does reject an unsupported claim that the current policy can infer the family from those inputs.
+4. The verified-real historical Web Development lane has 52 raw learners, 49 complete attempts and structural/path evidence, but it is not an intervention/post-test dataset. It cannot calibrate the latent transition multiplier or identify the effect of assigning a path. Sources: `../research_consolidation_alignment/RESEARCH_CLAIM_EVIDENCE_MATRIX.md`, `../../final_research/rq2/reports/STEP_05_FINAL_RQ2_ABLATION_REPORT.md`, `../../final_research/rq2/real_cohort/INTERACTION_NORMALIZATION_REPORT.md`. The Graph's D03 expert content validity also remains pending.
+5. Structured inspection found **0 filled rating rows out of 35** in each reviewer Graph CSV under `../../final_research/rq2/review/forms/`, and **0 out of 34** in the D03 edge form. Even a completed `confidence_1_to_5` judgment about an edge's validity would not by itself estimate the simulator's causal prerequisite-strength multiplier. These files therefore cannot be substituted for a pre-decision strength measure without a separately validated mapping.
+
+## Scientific gate
+
+The current experiment **does not meet** the owner's criterion. Do not run a held-out evaluation for a candidate that failed the prespecified validation gate merely to seek a favorable result. Do not use the hidden A0/B-weak/B-strong simulator label as a policy input and call the resulting conditional score deployable. Do not rerun with new seeds until a positive result appears or amend the frozen 98-cell study.
+
+The next eligible experiment requires one of the following to be defined **before** outcome inspection, while preserving the strict all-family criterion:
+
+- An independently available, pre-decision course-level measure of prerequisite strength (for example an expert-adjudicated edge-strength assessment or prior authorized longitudinal intervention evidence), with its availability to the policy documented. A context-sensitive rank can then be evaluated against G-M on a newly seeded validation split and one untouched held-out split. The source of that measure must not be the simulator's hidden family label.
+- A new universal pre-action policy with a mechanistic rationale for improving A0 as well as both prerequisite families, fixed candidate family and training/validation/test separation. Its development may use old validation data, but it cannot call that same data independent confirmation. It must use only inputs genuinely available to the policy, retain all adverse cases, and satisfy the all-family gate on fresh validation before one-shot held-out evaluation.
+
+Neither prerequisite-strength annotations nor real intervention outcomes are presently established in the inspected authoritative records. Until such an input or a justified universal candidate is specified, the correct status is **STRICT_IMPROVEMENT_NOT_DEMONSTRATED / HELDOUT_UNTOUCHED**. The research goal remains open; this is not an impossibility theorem or a revised success criterion.

@@ -1,0 +1,13 @@
+{
+  "PREREG.md": "3984591922908ef01b5445b7668c63f40f1a140d4c6331e0b7377cf30eba85c2",
+  "gpu_budget.json": "cd1cef512adea1002a2ecec214bd309c53b4bbe0148586526d2533ecf8e0a7a5",
+  "gpu_environment.json": "5ef3ca7cec9c01a36d4e5975003a1a13b2194e4889a8494a18a3c18cac0054c0",
+  "verify_cuda.py": "ce28af180a97bd740bc5803a05928da4647835c435d60e4027a4673373649ceb",
+  "check_dkt_gpu.py": "cefda8bdccd6664232a2b3a653cbd4af5a4455fc403cad8acd8ced75470e5a7a",
+  "dkt_gpu_parity.json": "d716f30aa2a116bc3eec5ae2cdbc5e9b867a97f49819684600ec273afa0f5d3f",
+  "dkt_gpu_parity_epoch1.pt": "50cc5b303a2f3c5fbbba64f2bb95d1439a784b1f49dfb7d8728687d9d44ed350",
+  "dkt_gpu_parity_console.log": "895459db7605b93c145f97ac242211ea49f84604dc4bb59f266f04b43dd374ba",
+  "requirements_cuda.lock.txt": "c3ee15ed601f61ebd6c57ae6738bc118c4576fb3cf7cb561d7383321185b713e",
+  "RESULTS_GPU.json": "ad5de76f9da83da7fbc9b237a313e8b7d0eac7bd2fcb55e3034f106cceb2d4cd",
+  "REPORT_GPU_VI.md": "f849536eef1e2967f96c9aeceb6ae4ff04dbed639e95845b95935caaa2cebaf4"
+}

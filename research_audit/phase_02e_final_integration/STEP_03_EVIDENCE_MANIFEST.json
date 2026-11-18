@@ -1,0 +1,40 @@
+{
+  "schema_version": "step03-producer-fixture-evidence-v1",
+  "date": "2026-10-17",
+  "status": "STEP_03_READY_FOR_INDEPENDENT_REVIEW",
+  "gate_e": "GATE_E_NOT_AUTHORIZED",
+  "scientific_execution": "SIMULATION_V2_NOT_EXECUTED",
+  "scope": "fixed manually constructed fixtures and one-concept controlled RNG only",
+  "reviewed_inputs": {
+    "step02_independent_verification_sha256": "9973433b6716b3cad14013ee804c0f10092fe719d4bca6cca3b41ebada73a0f4",
+    "gate_p_independent_audit_sha256": "b9ecc3512dc43f2f95687f1c0d099786e51225564d0acd80ead8dd069ae05dde",
+    "step02_review_zip_sha256": "9d845f0121e811ad8880e89f80817453996bbf32d86a0ce9ce1f3427c65ff791"
+  },
+  "integrity": {
+    "gate_f_verified": 39,
+    "gate_v_verified": 16,
+    "gate_p_source_verified": 9,
+    "graph_records_verified": 100,
+    "mismatches": 0,
+    "original_graph_sha256": "baa46bb6dd54ac09a28dd5ea82d4745da86167a8433969bcc6d53b3a371b7769",
+    "execute_study_guard": "PermissionError confirmed"
+  },
+  "verification": {
+    "prior_fixture_tests": 90,
+    "new_fixture_tests": 6,
+    "passed": 96,
+    "failed": 0,
+    "skipped": 0,
+    "clean_extract_passed": 96,
+    "clean_extract_inventory_entries": 232,
+    "clean_extract_inventory_mismatches": 0,
+    "compileall": "PASS",
+    "test_log_sha256": "33d8e4e99e6ddfd5f2ebe465e2eca0ec3f1a48ee825841b6c409c7fa312db390"
+  },
+  "new_source_sha256": {
+    "simulation_v2/preexecution_producer.py": "793f9e5b2133a3ec7798690a2580dd814537583c1ad3a8bb865116ce90353983",
+    "simulation_v2/tests/test_preexecution_producer.py": "ca729d1d30f3f3fbac4f746cad730031d3530969b472e79b65edfd8e76348ed1"
+  },
+  "package": "Simulation_V2_Step03_Review.zip",
+  "package_sha256": "EXTERNAL_TO_PACKAGE_TO_AVOID_SELF_REFERENCE"
+}

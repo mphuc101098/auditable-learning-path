@@ -1,0 +1,14 @@
+{
+  "finish_time": "2026-11-16T01:12:46.490447+00:00",
+  "models": {
+    "akt": {
+      "status": "completed",
+      "test_evaluations": 1
+    },
+    "gkt": {
+      "status": "stopped_by_projection",
+      "test_evaluations": 0
+    }
+  },
+  "all_training_children_exited": true
+}

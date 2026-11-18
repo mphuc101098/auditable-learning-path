@@ -1,0 +1,23 @@
+{
+  "status": "INFERENCE_ACCOUNTED",
+  "updated_at": "2026-09-04T21:07:14.711304+00:00",
+  "current_model": null,
+  "current_case_id": null,
+  "external_logical_dispatches": 10000,
+  "maximum_logical_dispatches": 10000,
+  "category_counts": {
+    "claude-sonnet-4-6": {
+      "CLIENT_TIMEOUT_AFTER_DISPATCH": 2,
+      "PROVIDER_HTTP_ERROR": 8,
+      "VALID_PROBABILITY": 4990
+    },
+    "gemini-3.7-flash": {
+      "CREDENTIAL_ERROR": 300,
+      "PROVIDER_HTTP_ERROR": 11,
+      "RATE_LIMIT_ERROR": 2125,
+      "VALID_PROBABILITY": 2564
+    }
+  },
+  "arm_stops": {},
+  "retries": 0
+}

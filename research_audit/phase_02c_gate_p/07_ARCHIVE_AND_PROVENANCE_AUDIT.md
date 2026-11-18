@@ -1,0 +1,7 @@
+# P2/P5 archive and provenance
+
+`simulation_v2/gate_p_archive.py` provides a write-once, checksummed Graph record archive with immutable source/seed/runtime binding, append-only failure provenance and a separate explicit completion marker. A partial archive is never reported complete. Restart reads and checks every committed record; existing verified records and failed prescribed IDs cannot be overwritten. Each Graph record embeds the complete operation history, and `graph_operation_logs/` preserves a separately checked copy. `graph_provenance/` binds each record checksum to source Graph SHA, frozen protocol SHA, independently reviewed Gate V manifest/source SHA, RNG engine/version, seed, treatment/index, Graph hashes, duplicate status and runtime versions. `checksums/graph_provenance.json` binds all 100 sidecars.
+
+For a future execution, `simulation_v2/gate_p_chunk_archive.py` provides the same write-once/checksum/failure/complete contract for stream-sized chunks. `study_archive_plan.json` contains **only IDs and counts**: 98 planned cells, 1,124 condition-Graph rows and 7,840 planned 20-learner replication checkpoints. It is `PLANNED_NOT_EXECUTED`; no chunk payload, learner or outcome data was created and the interface is not connected to `execute_study()`.
+
+The 305-entry local Graph snapshot ZIP was independently read and matched entry-by-entry. An off-volume backup was not configured; this remains a Gate E operations requirement. The fixture tests establish archive mechanics, not full-scale throughput or a completed study restart.

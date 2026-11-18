@@ -1,0 +1,88 @@
+{
+  "manifestVersion": "1.2.0",
+  "status": "WAITING_FOR_HUMAN_ADJUDICATION",
+  "createdAt": "2026-08-27",
+  "agreementRunAt": "2026-08-29",
+  "boundInputs": {
+    "historicalInstrument": {
+      "path": "final_research/rq2/historical_pack_1_administered_snapshot.json",
+      "sha256": "6f7cb1401337e8378339a6063f807a913f53799660de79939da293531806900d",
+      "items": 150
+    },
+    "graph": {
+      "path": "graph_validation/knowledge_graph_vFinal_candidate.json",
+      "sha256": "7ac83d1bc625705dd8b9de5e5294dc666cad156897abfbe021ab17c6a928cf1b",
+      "concepts": 28,
+      "prerequisites": 32,
+      "supports": 3
+    }
+  },
+  "blankForms": {
+    "historical_pack_reviewer_1.csv": "79274b75b8c35072e5577de6a579f5127c8fb6d71998f91fcdc55415f06565de",
+    "historical_pack_reviewer_2.csv": "79274b75b8c35072e5577de6a579f5127c8fb6d71998f91fcdc55415f06565de",
+    "graph_reviewer_1.csv": "da4c2ccd4da990df905bc61a41a283d08d2a664bc5268e9544e0226e0981ea17",
+    "graph_reviewer_2.csv": "da4c2ccd4da990df905bc61a41a283d08d2a664bc5268e9544e0226e0981ea17"
+  },
+  "rawReturns": {
+    "historical_pack_reviewer_1.csv": "1ebe3ffe834b5b56d3b0de3973a1257eac5d60b896acad4810d1eb655132bfd8",
+    "graph_reviewer_1.csv": "7311bfefb24770a234143f881fce79b907cc88af8e41a4b53d9b8c9209d38bfa",
+    "historical_pack_reviewer_2.csv": "e9a2b3fc42affbf35e051baed81dea07c8b3c3d74634ed5fbc60ccecd66a1462",
+    "graph_reviewer_2.csv": "f54c25c74c100c79a16327138daee86fd0706968d5ee54188f6e8cdde32a0c32"
+  },
+  "analysisInputs": {
+    "historical_pack_reviewer_2.csv": {
+      "sha256": "e9a2b3fc42affbf35e051baed81dea07c8b3c3d74634ed5fbc60ccecd66a1462",
+      "transformation": "none"
+    },
+    "graph_reviewer_2.csv": {
+      "sha256": "bfac96b5eccacf674dd9db46b27b76e593ec2a1a7c455286bf6d741534d260cb",
+      "transformation": "review_date normalized from 8/29/2026 to 2026-08-29"
+    }
+  },
+  "agreementOutputs": {
+    "results/pre_adjudication_agreement.md": "dc3878c62667dc4edecf7d0c371d349ef17a62c51b1b8ff9a5e8b090c1d392bd",
+    "results/adjudication_decisions.csv": "9ab0021407188115c99e31b14488909642b15bedc0d7b84fc30a494d9790987f",
+    "results/adjudication_context.csv": "83538686aa5be003ac425d947d2f1fddde837fa4118f4d986f19a88bd3e61de0",
+    "results/RQ2_ADJUDICATION_PACKAGE.zip": "ec7ca6c54f96fcd21b75ed8e73399d30d88b0034b2c525ca0f37776b77b440dd"
+  },
+  "agreementSummary": {
+    "missingPairs": 0,
+    "disagreements": 91,
+    "questionDisagreements": 88,
+    "graphDisagreements": 3
+  },
+  "focusedHumanGate": {
+    "difficultyStatus": "NOT_USED_IN_FINAL_METHOD",
+    "difficultyDisagreementsExcluded": 81,
+    "uniqueQuestionCases": 7,
+    "uniqueGraphCases": 3,
+    "outputs": {
+      "disagreement_table.csv": "820fa185b4250f6a31a45cd9440a08ed643afe8a8c14f910da9768b7f72f97a9",
+      "DISAGREEMENT_SUMMARY.md": "95c161cf17e2b217dc2d98ae35713ded4c49a74ed8da43b1614ecbcfc21f125a",
+      "adjudication_decisions.csv": "a4826f420b40ce7992a6b995c46892e9bb71fcb40ed62f96edc7b88c3badf6bc",
+      "HUMAN_ADJUDICATION_GUIDE.md": "9b9ba97147b6b5407739d8a7ad1b3b2be83c2d2e11a2eda74552eeef5b9fc604",
+      "RQ2_FOCUSED_ADJUDICATION_PACKAGE.zip": "89b2042f1bb1103dda1c7be8ea3d668cfe5313f88c9347515bb4e828265e3d75"
+    }
+  },
+  "difficultyAudit": {
+    "status": "NOT_USED_IN_FINAL_METHOD",
+    "sha256": "ad4f34e081932208734850ad8eb03f86b6669d13d415f19034d21226cc1eaedb"
+  },
+  "provenance": {
+    "classification": "SYNTHETIC",
+    "auditSha256": "9616e0571a3a98d07b836e41d9e8f32ed598f7da16beacc59a5a9f83fb820183",
+    "cohortManifestSha256": "fab7858f16ad667aebc0c5928177ff1fb2cc2ce7f733ccb1c55d5c748a0ebcc2"
+  },
+  "rawReturnPolicy": "Preserve four completed returns separately and never alter ratings after agreement analysis.",
+  "humanJudgmentStatus": {
+    "historicalInstrumentReviewer1": "RECEIVED_VALIDATED",
+    "historicalInstrumentReviewer2": "RECEIVED_VALIDATED",
+    "graphReviewer1": "RECEIVED_VALIDATED",
+    "graphReviewer2": "RECEIVED_VALIDATED",
+    "preAdjudicationAgreement": "COMPLETE",
+    "focusedDisagreementExtraction": "COMPLETE",
+    "adjudication": "PENDING"
+  },
+  "gateStatus": "CLOSED_WAITING_FOR_HUMAN_ADJUDICATION",
+  "finalRq2Authorized": false
+}

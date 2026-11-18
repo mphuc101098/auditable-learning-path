@@ -1,0 +1,11 @@
+{
+  "split_seed": 20260818,
+  "fit_seconds": 133.15372443199158,
+  "pfa_selected_c": 1.0,
+  "pfa_validation_log_loss": 0.5812614245332013,
+  "bkt_selected_lambda": 10.0,
+  "bkt_selected_minimum_interactions": 20,
+  "bkt_validation_log_loss": 0.5642865534210756,
+  "bkt_per_skill_fits": 105,
+  "bkt_pooled_fallback_skills": 18
+}

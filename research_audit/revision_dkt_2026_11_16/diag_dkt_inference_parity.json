@@ -1,0 +1,12 @@
+{
+  "purpose": "diagnostic: inference parity of frozen CPU-trained DKT weights, validation only",
+  "torch_version": "2.5.1+cu118",
+  "n_validation_rows": 52789,
+  "validation_log_loss_original_cpu_run": 0.5411865344392196,
+  "validation_log_loss_cpu_this_env": 0.5411865387398047,
+  "validation_log_loss_cuda": 0.5411865384771496,
+  "max_abs_probability_difference_cpu_vs_cuda": 5.364418029785156e-07,
+  "mean_abs_probability_difference_cpu_vs_cuda": 2.455304969440807e-08,
+  "test_evaluations": 0,
+  "registered_gate_status_unchanged": "FAIL at 1e-5 (see dkt_gpu_parity.json)"
+}

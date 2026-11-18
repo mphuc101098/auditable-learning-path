@@ -1,0 +1,85 @@
+{
+  "version": "step12m-c-heldout-balanced-v1.0.0",
+  "status": "FROZEN_BEFORE_FIRST_EXTERNAL_CALL",
+  "created_at": "2026-09-04T12:16:06.331259+00:00",
+  "official_request_sha256": "7b2ef26dad9933a3e765c67c2400a51af79292e41c60c6bfcbef3cbfcba80dfd",
+  "implementation_sha256": "14e844248e5c30218aaa9ee56590b09ad158fa3a17e2986bfd4ac9f6be25b804",
+  "source_hashes": {
+    "dataset_sha256": "0f5314ef183a7fe480f9d6f577c6a1261c48f7215827ba6388b2b0fcdb944502",
+    "final_run_manifest_sha256": "1f6d98f81965bd03fb6d3fecf13f6d5953f370429e25ca4167241c7d65ae85e0",
+    "split_manifest_sha256": "77610caccfb923401ba060fdf383412810c47b9f8fddf5097a88ac1c45bcb319",
+    "subset_csv_sha256": "2431e64e737d1f151edf755f95e1d7021b6aa1b9a307bedb61c4dbe4b891ae46",
+    "subset_freeze_sha256": "8e01b6d806f20c24106ac294c43161a9ef83a11daa9b556763e305f9fbebfb85",
+    "parser_implementation_sha256": "cc10c0255b0b6c7c1269b329c30d2a9d5e78dfca06ec85016b7235d53f9c9759",
+    "official_request_sha256": "7b2ef26dad9933a3e765c67c2400a51af79292e41c60c6bfcbef3cbfcba80dfd"
+  },
+  "subset": {
+    "size": 5000,
+    "represented_learners": 604,
+    "zero_eligible_learners": 21,
+    "canonical_sha256": "b7519e382cd29f453fd23d66414d053d9ba5c663b8f19e8140b8daf6a707d1fa",
+    "file_sha256": "2431e64e737d1f151edf755f95e1d7021b6aa1b9a307bedb61c4dbe4b891ae46",
+    "case_manifest_sha256": "a8be5bf2df4a8ad5c13fca88c7549da5dde829679642f2ba09ea989b824b5a18"
+  },
+  "models": [
+    "claude-sonnet-4-6",
+    "gemini-3.7-flash"
+  ],
+  "primary_model": "claude-sonnet-4-6",
+  "supplementary_model": "gemini-3.7-flash",
+  "transport": {
+    "endpoint": "https://api.shopaikey.com/v1/chat/completions",
+    "credential_variable": "GEMINI_API_KEY",
+    "credential_value_exported": false,
+    "timeout_seconds": 180,
+    "concurrency": 1,
+    "max_tokens": 2048,
+    "temperature": 0,
+    "top_p": 1,
+    "stream": false
+  },
+  "parser": {
+    "version": "Parser V2",
+    "spec_sha256": "6f6b354b130682400ad6bf84c854b9854808d619424b48d213f1eb6b9417bb06",
+    "implementation_sha256": "cc10c0255b0b6c7c1269b329c30d2a9d5e78dfca06ec85016b7235d53f9c9759",
+    "semantic_repair": false
+  },
+  "outbound_allowlist": [
+    "relative sequence order",
+    "opaque skill_id",
+    "strictly historical binary outcome",
+    "target_skill_id"
+  ],
+  "one_shot": {
+    "maximum_dispatches_per_model_case": 1,
+    "maximum_logical_dispatches": 10000,
+    "schema_retries": 0,
+    "transport_retries": 0,
+    "imputation": false,
+    "replacement": false,
+    "identity_arm_stop_streak": 3
+  },
+  "analysis": {
+    "metrics": [
+      "auc",
+      "log_loss",
+      "brier",
+      "rmse",
+      "accuracy"
+    ],
+    "bootstrap_replicates": 1000,
+    "bootstrap_seed": 20260818,
+    "bootstrap_unit": "represented held-out learner",
+    "primary_holm_family": [
+      "auc",
+      "log_loss",
+      "brier",
+      "rmse",
+      "accuracy"
+    ],
+    "primary_coverage_threshold": 0.95,
+    "positive_difference_means": "LLM better"
+  },
+  "estimand": "The supplementary direct-LLM held-out analysis applies to the 604 held-out learners with at least one target satisfying the frozen Direct-LLM eligibility rule. Twenty-one held-out learners had no eligible target because all available TEST targets lacked prior interaction history and therefore could not enter the direct-LLM task without changing the frozen semantics.",
+  "protocol_sha256": "de19ae3cee4a1443a5080ff12942a7a2fdec22fe476c65cf0034ed5f2bd8fd34"
+}

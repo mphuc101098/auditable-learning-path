@@ -1,0 +1,9 @@
+# P1 pinned runtime verification
+
+An isolated venv at `.tmp/gate_p_venv` was created from Python 3.12.10 and installed `simulation_v2/requirements.txt` without changing the global installation. It reports NumPy 2.4.6, SciPy 1.18.0, NumPy `PCG64`, and `sha256-json-v1+numpy-PCG64`. `python -m unittest discover -s simulation_v2/tests -q` passed 42 tests on this venv. The reviewed Gate V scientific files are byte-identical to the reviewer-bound source ZIP. This is local pinned-runtime verification, not cross-machine bitwise proof.
+
+Host: Microsoft Windows 10 Pro build 19045, AMD64, Intel Core i5-8400 (6 cores/6 logical processors). Python executable: `.tmp/gate_p_venv/Scripts/python.exe`; Git HEAD at preflight: `0ce6f0600f73ef0d0fd353176b6c38fd8f9d67d9`. This worktree also contains unrelated uncommitted files; the SHA binding, not Git HEAD alone, identifies the implementation used. Relevant environment variable presence only: `PYTHONPATH=false`, `VIRTUAL_ENV=false` in the parent shell, `PYTHONHASHSEED=false`; no secret values were recorded.
+
+Dependency lock: `simulation_v2/requirements.txt` SHA-256 `38881b5beca7e843c663e74ccc68f9626fd04f69c3d1d510998ef6fd229039c6`. Installed distribution metadata fingerprints: NumPy METADATA `b082c52ccbe3b880bae177c35171b52ed6c947f3ad71e3762f2723f60a411de0`, RECORD `ea95ef84b0bd2c980df19bdb70649c589e2275ab25260bbb88675cb0478f032f`; SciPy METADATA `763cde904cd382a6194247f5aeac2bc03475759e676147608d5bc65c22a006a6`, RECORD `61107cec4e3c47006ac4d28012680573adeef02d32a6472084dd96092543f579`. These bind this local installation; they are not a platform-independent wheel lock.
+
+All Gate P implementation hashes appear in `13_PREEXECUTION_MANIFEST.json`. The venv is an execution environment, not part of the frozen protocol or the Graph archive snapshot.

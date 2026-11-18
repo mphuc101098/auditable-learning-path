@@ -1,0 +1,131 @@
+{
+  "audited_expected_hash_count": 41,
+  "authorization": {
+    "expert_analysis_authorized": false,
+    "expert_distribution_authorized": false,
+    "expert_ratings_collected": false,
+    "human_verify_required": true,
+    "rq2_closed": false
+  },
+  "blinding": {
+    "actual_mapping_exposed_publicly": false,
+    "key_sha256": "dc3fc7983aa211b45a42d58aab39f2eb4c4b3d87925a93311edd5a2fbfd41b06",
+    "maximum_imbalance_per_method": 1,
+    "method_label_balance": {
+      "B1": {
+        "Path A": 4,
+        "Path B": 3,
+        "Path C": 3
+      },
+      "B3": {
+        "Path A": 3,
+        "Path B": 4,
+        "Path C": 3
+      },
+      "P": {
+        "Path A": 3,
+        "Path B": 3,
+        "Path C": 4
+      }
+    },
+    "private_key_path": "private/BLINDING_KEY.json",
+    "seed": "20260901-EXPERT-BLIND"
+  },
+  "case_count": 10,
+  "distribution_zip": {
+    "member_count": 12,
+    "path": "distribution/RQ2_SYNTHETIC_V2_EXPERT_REVIEW_PACKAGE.zip",
+    "sha256": "0bded23c828e054a370b56b498c876a162a30a47a5b75ed20dea365bec36958b"
+  },
+  "evidence_class": "CONTROLLED_SYNTHETIC_ALGORITHMIC_EVIDENCE",
+  "expert_count": 2,
+  "expert_form_hashes": {
+    "expert_forms/EXP-01_attestation.csv": "b1b377b71f3fc99f03b94c5cc947eb0c45d5dc91acb3d9200c5fe21133604f78",
+    "expert_forms/EXP-01_case_preferences.csv": "821691a9cdee15bdab6589418548f30a59eb2d760e5b918b7748c78ac39647e4",
+    "expert_forms/EXP-01_path_ratings.csv": "dfcd96f1a4de0c6be6c72228a47579d98b5f54f38bf6fdb418ab941be0eb1a92",
+    "expert_forms/EXP-02_attestation.csv": "f9ea0bfee89760326a3df06f5ed7d4642e4b2c123cb9f6cd2d1884d8c25d4fa7",
+    "expert_forms/EXP-02_case_preferences.csv": "2e0627a34fb204045783c44667ac7d85f65c2345134e49e75b02d586bda06a8d",
+    "expert_forms/EXP-02_path_ratings.csv": "698df55a790c9d35e50e7041969ca8f82f074e1a987b68634215ebf1f958cbde"
+  },
+  "fabricated_rating_count": 0,
+  "form_row_counts": {
+    "EXP-01_attestation.csv": 1,
+    "EXP-01_case_preferences.csv": 10,
+    "EXP-01_path_ratings.csv": 30,
+    "EXP-02_attestation.csv": 1,
+    "EXP-02_case_preferences.csv": 10,
+    "EXP-02_path_ratings.csv": 30
+  },
+  "git_revision": "0ce6f0600f73ef0d0fd353176b6c38fd8f9d67d9",
+  "implementation": {
+    "contract_test": {
+      "path": "research_plan/final_experiments/test_rq2_expert_review_package.py",
+      "sha256": "8f5a747126536f2429d2ea7614473d4d5fba2f72270d1c229a16dac8e7c93767"
+    },
+    "generator": {
+      "path": "research_plan/final_experiments/rq2_expert_review_package.py",
+      "sha256": "555718bb9beb0aeeca210c92ed4c4d984671570761c1d7b8e72743bc0b395139"
+    }
+  },
+  "leakage_scan": {
+    "blinding_key_findings": [],
+    "blinding_key_leakage_count": 0,
+    "method_identity_findings": [],
+    "method_identity_leakage_count": 0,
+    "scanned_file_count": 12,
+    "unblinded_method_token_count": 0
+  },
+  "package_version": "rq2-synthetic-v2-expert-review-1.0.0",
+  "paths_per_case": 3,
+  "public_package_file_hashes": {
+    "CONCEPT_GLOSSARY.md": "84013b6c9d6a0643adfd6adcbbade06e8fea809e606a3acfcf404a0bcf33557b",
+    "DOMAIN_REFERENCE.md": "25707995c8a39989ad7e7965b6570c057f5daed702fd5069096a3160d088c049",
+    "EXPERT_CASES_BLINDED.json": "ab280038faf9d35a9e62fe1884ed9dfb915985c037bf3b6fd2d7e6db0a3d6ed5",
+    "EXPERT_RATING_RUBRIC.md": "c63d6876359478a1b4e6d80cbe9e6374337aa13e350d8b550771a88e8de0fa66",
+    "EXPERT_REVIEW_INSTRUCTIONS.md": "9df2803677b35941e7ea42ef67fceac3a04caa4e1f705645d1e7896a4815b8e3",
+    "EXPERT_REVIEW_PACKAGE.md": "c598b5a359894b692e2a0d62355fcb483bc104b6ce51d02a31c8e7940a071172",
+    "expert_forms/EXP-01_attestation.csv": "b1b377b71f3fc99f03b94c5cc947eb0c45d5dc91acb3d9200c5fe21133604f78",
+    "expert_forms/EXP-01_case_preferences.csv": "821691a9cdee15bdab6589418548f30a59eb2d760e5b918b7748c78ac39647e4",
+    "expert_forms/EXP-01_path_ratings.csv": "dfcd96f1a4de0c6be6c72228a47579d98b5f54f38bf6fdb418ab941be0eb1a92",
+    "expert_forms/EXP-02_attestation.csv": "f9ea0bfee89760326a3df06f5ed7d4642e4b2c123cb9f6cd2d1884d8c25d4fa7",
+    "expert_forms/EXP-02_case_preferences.csv": "2e0627a34fb204045783c44667ac7d85f65c2345134e49e75b02d586bda06a8d",
+    "expert_forms/EXP-02_path_ratings.csv": "698df55a790c9d35e50e7041969ca8f82f074e1a987b68634215ebf1f958cbde"
+  },
+  "request": {
+    "path": "artifacts/local",
+    "sha256": "bfc9ce91f2bb0b556ac43ed8ad9e3fc7e2efbd642539b41def4e2db441e9c8cb"
+  },
+  "selected_case_freeze_hash": "cf1d3c1673f82385a66c4e448a552e7da9f7de424f048bf1737360c3659e2bbe",
+  "source_artifact_hashes_after": {
+    "STEP_07A_RQ2_PATH_SEMANTICS_AND_METRIC_AUDIT_REPORT.md": "892e03cc32a32e28c168b7fc602fa127a96f2b9be344cc9d2def55e57b39e30a",
+    "final_research/rq2/adjudicated/knowledge_graph_adjudicated.json": "baa46bb6dd54ac09a28dd5ea82d4745da86167a8433969bcc6d53b3a371b7769",
+    "final_research/rq2_synthetic_v2/audit/RQ2_METRIC_DICTIONARY.md": "e6eeb2296a58aeb51c1795be84e303a65b4b413d9b88bddf975cc454a6a43669",
+    "final_research/rq2_synthetic_v2/audit/RQ2_PATH_SEMANTICS_AUDIT.md": "c33661d67ac1d7dcf80d6f8114439a2c3dd3149c675041c13e7af63722eb900c",
+    "final_research/rq2_synthetic_v2/audit/SOURCE_ARTIFACT_HASH_AUDIT.json": "024dce5b93be79b34124e56510842a2606af135e3cfc5f621da58eb64c25e3fb",
+    "final_research/rq2_synthetic_v2/execution/SELECTED_CASES_FREEZE.json": "cf1d3c1673f82385a66c4e448a552e7da9f7de424f048bf1737360c3659e2bbe",
+    "final_research/rq2_synthetic_v2/execution/baseline_metrics.csv": "8a799dd46d28a12064c32060c6e2403593d8235f5d7923aaec257c6d02ba30b1",
+    "final_research/rq2_synthetic_v2/execution/learner_states.jsonl": "3dd53fec2de8239c570185b32c88cce77e089920dbea9b5bd49f8d81a3478148",
+    "final_research/rq2_synthetic_v2/execution/path_traces.jsonl": "56e1a1e49fd89ca3aa26dec8655b9a7378ccdc1bec654df4a29eacc24bf86d7e",
+    "final_research/rq2_synthetic_v2/execution/student_paths.jsonl": "2b48c7576e4e23c3c6f684fcce2196ae15e0785dc29ba120d449287b198dd316"
+  },
+  "source_artifact_hashes_before": {
+    "STEP_07A_RQ2_PATH_SEMANTICS_AND_METRIC_AUDIT_REPORT.md": "892e03cc32a32e28c168b7fc602fa127a96f2b9be344cc9d2def55e57b39e30a",
+    "final_research/rq2/adjudicated/knowledge_graph_adjudicated.json": "baa46bb6dd54ac09a28dd5ea82d4745da86167a8433969bcc6d53b3a371b7769",
+    "final_research/rq2_synthetic_v2/audit/RQ2_METRIC_DICTIONARY.md": "e6eeb2296a58aeb51c1795be84e303a65b4b413d9b88bddf975cc454a6a43669",
+    "final_research/rq2_synthetic_v2/audit/RQ2_PATH_SEMANTICS_AUDIT.md": "c33661d67ac1d7dcf80d6f8114439a2c3dd3149c675041c13e7af63722eb900c",
+    "final_research/rq2_synthetic_v2/audit/SOURCE_ARTIFACT_HASH_AUDIT.json": "024dce5b93be79b34124e56510842a2606af135e3cfc5f621da58eb64c25e3fb",
+    "final_research/rq2_synthetic_v2/execution/SELECTED_CASES_FREEZE.json": "cf1d3c1673f82385a66c4e448a552e7da9f7de424f048bf1737360c3659e2bbe",
+    "final_research/rq2_synthetic_v2/execution/baseline_metrics.csv": "8a799dd46d28a12064c32060c6e2403593d8235f5d7923aaec257c6d02ba30b1",
+    "final_research/rq2_synthetic_v2/execution/learner_states.jsonl": "3dd53fec2de8239c570185b32c88cce77e089920dbea9b5bd49f8d81a3478148",
+    "final_research/rq2_synthetic_v2/execution/path_traces.jsonl": "56e1a1e49fd89ca3aa26dec8655b9a7378ccdc1bec654df4a29eacc24bf86d7e",
+    "final_research/rq2_synthetic_v2/execution/student_paths.jsonl": "2b48c7576e4e23c3c6f684fcce2196ae15e0785dc29ba120d449287b198dd316"
+  },
+  "source_artifacts_unchanged": true,
+  "status": "WAITING_HUMAN",
+  "step07a_audit_report": {
+    "outcome": "VALID_BUT_METRIC_LABELS_MISLEADING",
+    "path": "STEP_07A_RQ2_PATH_SEMANTICS_AND_METRIC_AUDIT_REPORT.md",
+    "sha256": "892e03cc32a32e28c168b7fc602fa127a96f2b9be344cc9d2def55e57b39e30a"
+  },
+  "total_candidate_paths": 30
+}

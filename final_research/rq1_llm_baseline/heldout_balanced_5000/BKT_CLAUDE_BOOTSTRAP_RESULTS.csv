@@ -1,0 +1,6 @@
+model,metric,difference,ci_low,ci_high,replicates,finite_replicates,seed,resampling_unit,raw_p,difference_direction,holm_family_size,holm_adjusted_p
+claude-sonnet-4-6,auc,0.005027635775261663,-0.005188925271716885,0.016305718646439465,1000,1000,20260818,learner,0.338,positive_favors_llm,5,0.54
+claude-sonnet-4-6,log_loss,-0.18484246635780988,-0.23080221397791453,-0.14083517582246335,1000,1000,20260818,learner,0.0,positive_favors_llm,5,0.0
+claude-sonnet-4-6,brier,-0.01123919287989672,-0.01665184231307147,-0.006156206048612803,1000,1000,20260818,learner,0.0,positive_favors_llm,5,0.0
+claude-sonnet-4-6,rmse,-0.012409634999564156,-0.01835120159902489,-0.006814769667145317,1000,1000,20260818,learner,0.0,positive_favors_llm,5,0.0
+claude-sonnet-4-6,accuracy,-0.006412825651302523,-0.01795626498008737,0.00484284652411723,1000,1000,20260818,learner,0.27,positive_favors_llm,5,0.54

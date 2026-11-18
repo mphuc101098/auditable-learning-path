@@ -1,0 +1,17 @@
+{
+  "schema": "reviewer12-hier-bootstrap-provenance-v1",
+  "analysis_sha256": "762b937e239d9fe6450b9d0879633fb9fbd1d5a840ea0262cad21fd44f445904",
+  "complete_sha256": "e98963a3f1901b2082661461c04aa7e6e6e45239159f5c6167f4b476dfc1345e",
+  "source_sha256": "7bbad93c195add31df16f67400384812e95d505c1329f9d54dbcf53680ce111a",
+  "seed": 20261115,
+  "draws": 4000,
+  "resampling": "joint E80 replication and G20 graph+nested replication across all profiles, policies and budgets",
+  "interval_status": "unadjusted descriptive percentile; not H01-H16",
+  "artifacts_sha256": {
+    "bootstrap_plan.npz": "189f0d26045591282c970db60d088bba48fa3725dbc97389b0b70039daf3ce6d",
+    "bootstrap_draws.npz": "2feb1753093a357d3d8a659566ec93d5bf41ca75056898502d1ec8946e74e19c",
+    "BOOTSTRAP_CELL_CI.csv": "5c891e064a31fcd4595ae7fdc3d74a4070c154c7379a1c30c1d7b2b50ebc01ee",
+    "BOOTSTRAP_PROFILE_CI.csv": "a8f15b587d4994b5d02a2078f2802f89845e1c907ba76e43d7ba0f324c5a5b63",
+    "BOOTSTRAP_INTERACTION_CI.csv": "a3296d6e2cc1e756fe944fdbb1c96402803a9c85752fc76a2abb1cd7289e27c2"
+  }
+}

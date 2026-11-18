@@ -1,0 +1,9 @@
+# Review package scope
+
+The small ZIP at the project root contains this folder, the current `simulation_v2/` source and tests, the separately frozen `research_audit/pds_weight_extension_2026_11_11/archive.py` helper used by this extension, the frozen 98-cell manifest, and the original Graph JSON. It is intended for source inspection, fixture replay and review of the derived CSVs. Full preflight also requires the separately reviewed Gate V and Gate F history in the original project checkout; this small package is not a standalone replacement for those source-bound records.
+
+It does **not** contain the multi-gigabyte . research checkpoint archive or either . backup version. Those remain at the exact paths in `FACTORIAL_EXTENSION_RESULT.md`. The package also does not contain the historical 7,840-checkpoint V2 archive or the prior PDS extension archives. Consequently the ZIP alone cannot independently recompute the new 270 rows from raw checkpoints; an external reviewer needs read-only access to the completed archive and both backup versions, or a separately approved transfer/copy with byte-for-byte SHA256 verification. No public hosting or data release has been authorized.
+
+The V2 package also contains the later bootstrap source, tests, saved 4,000-draw resampling plan and draw cube, three interval tables, provenance JSON, local replay program, and the 4 MB bound completed `analysis.json` plus three matched completion markers. An external reviewer can reproduce the archived bootstrap arithmetic directly from the ZIP after extraction, without the raw checkpoint archive. The ZIP remains source-and-derived-results only, not a full raw-checkpoint transfer, so it does not independently prove every raw checkpoint trace.
+
+The terminal's full stdout stream was not saved to a file. `RUN_EVIDENCE.md` accurately distinguishes the observed command outcomes from the durable checkpoint/receipt/marker evidence.

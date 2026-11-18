@@ -1,0 +1,15 @@
+{
+  "selected_c": 1.0,
+  "validation_log_loss": 0.5812683802948551,
+  "candidates": [
+    {
+      "c": 1.0,
+      "optimizer_success": true,
+      "optimizer_status": 0,
+      "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 848,
+      "objective": 141473.22066283185,
+      "validation_log_loss": 0.5812683802948551
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "version": "step12m-c-heldout-balanced-execution-v1.0.0",
+  "status": "COMPLETE_HELDOUT_BALANCED_5000",
+  "finished_at": "2026-09-04T21:10:36.343491+00:00",
+  "protocol_sha256": "de19ae3cee4a1443a5080ff12942a7a2fdec22fe476c65cf0034ed5f2bd8fd34",
+  "subset_sha256": "b7519e382cd29f453fd23d66414d053d9ba5c663b8f19e8140b8daf6a707d1fa",
+  "subset_size": 5000,
+  "represented_learners": 604,
+  "zero_eligible_learners": 21,
+  "models": [
+    "claude-sonnet-4-6",
+    "gemini-3.7-flash"
+  ],
+  "primary_model": "claude-sonnet-4-6",
+  "supplementary_model": "gemini-3.7-flash",
+  "external_logical_dispatches": 10000,
+  "interactions_outside_subset_sent": 0,
+  "retries": 0,
+  "imputation": false,
+  "resampling": false,
+  "parser_changed": false,
+  "accuracy_driven_tuning": false,
+  "full_test_llm_run_executed": false,
+  "original_rq1_unchanged": true,
+  "arm_stops": {},
+  "operational": {
+    "claude-sonnet-4-6": {
+      "model": "claude-sonnet-4-6",
+      "frozen_cases": 5000,
+      "attempted": 5000,
+      "valid": 4990,
+      "first_shot_reliability": 0.998,
+      "failure_counts": {
+        "CLIENT_TIMEOUT_AFTER_DISPATCH": 2,
+        "PROVIDER_HTTP_ERROR": 8
+      },
+      "confirmed_http_responses": 4998,
+      "input_tokens": "NOT_AVAILABLE",
+      "output_tokens": "NOT_AVAILABLE",
+      "total_tokens": "NOT_AVAILABLE",
+      "thought_reasoning_tokens": "NOT_AVAILABLE",
+      "latency_min_ms": 1281.326,
+      "latency_median_ms": 2149.6945,
+      "latency_mean_ms": 3949.8928606,
+      "latency_p90_ms": 5171.9684000000025,
+      "latency_p95_ms": 8848.338049999998,
+      "latency_max_ms": 185281.453,
+      "cost": "NOT_COMPUTED"
+    },
+    "gemini-3.7-flash": {
+      "model": "gemini-3.7-flash",
+      "frozen_cases": 5000,
+      "attempted": 5000,
+      "valid": 2564,
+      "first_shot_reliability": 0.5128,
+      "failure_counts": {
+        "CREDENTIAL_ERROR": 300,
+        "PROVIDER_HTTP_ERROR": 11,
+        "RATE_LIMIT_ERROR": 2125
+      },
+      "confirmed_http_responses": 5000,
+      "input_tokens": "NOT_AVAILABLE",
+      "output_tokens": "NOT_AVAILABLE",
+      "total_tokens": "NOT_AVAILABLE",
+      "thought_reasoning_tokens": "NOT_AVAILABLE",
+      "latency_min_ms": 202.369,
+      "latency_median_ms": 1994.096,
+      "latency_mean_ms": 2379.2287834,
+      "latency_p90_ms": 3688.0438000000004,
+      "latency_p95_ms": 4660.5338,
+      "latency_max_ms": 125339.444,
+      "cost": "NOT_COMPUTED"
+    }
+  },
+  "common_valid_rows": 2555,
+  "common_valid_learners": 604,
+  "estimand_scope_warning": true,
+  "human_verify_required": true
+}

@@ -1,0 +1,80 @@
+{
+  "status": "CANDIDATE_NOT_FROZEN",
+  "candidateVersion": "3.0.0-candidate.1",
+  "candidateSha256": "87f83fcd7705ffa9e8bbde9a57e33108aa997c1f793468a0c5a09524f572bf36",
+  "sourceVersion": "2.0.0",
+  "sourceSha256": "93ba7c329f256f1399a8e412e2370963f75f59edf347ab3408aea35843f9f237",
+  "cohortInstrumentVersion": "1.0.0",
+  "cohortInstrumentSha256": "42f336443b35954097a9319c427c0074195675258c9b24ca88a17fe3dd0d1292",
+  "matrixSha256": "492362f51a7bf8cb67678b8f94c8c61bce2e2d7813d619bf6bf2a2338c0030c7",
+  "answerDistributionV2": {
+    "A": 78,
+    "B": 55,
+    "C": 13,
+    "D": 4
+  },
+  "answerDistributionV3": {
+    "A": 38,
+    "B": 38,
+    "C": 37,
+    "D": 37
+  },
+  "mappingChanges": 0,
+  "difficultyChanges": 0,
+  "flaggedContentRevisions": [
+    "Q003",
+    "Q011",
+    "Q052",
+    "Q060",
+    "Q065",
+    "Q076",
+    "Q102",
+    "Q119",
+    "Q126",
+    "Q136",
+    "Q143",
+    "Q150"
+  ],
+  "moodleShuffleRequiredByCandidate": true,
+  "moodleRuntimeShuffleVerified": false,
+  "historicalBias": {
+    "students": 100,
+    "responses": 15000,
+    "cohort_pack_version": "1.0.0",
+    "cohort_pack_score_mismatches": 0,
+    "v2_score_mismatches": 100,
+    "correct_position_distribution": {
+      "A": 34,
+      "B": 38,
+      "C": 35,
+      "D": 43
+    },
+    "selected_position_distribution": {
+      "A": 3610,
+      "B": 3754,
+      "C": 3684,
+      "D": 3952
+    },
+    "accuracy_by_correct_position": {
+      "A": 0.57,
+      "B": 0.5739473684210527,
+      "C": 0.5842857142857143,
+      "D": 0.5776744186046512
+    },
+    "item_mean_accuracy_by_position": {
+      "A": 0.57,
+      "B": 0.5739473684210527,
+      "C": 0.5842857142857143,
+      "D": 0.5776744186046512
+    },
+    "item_level_permutation_statistic": 0.003864853878883281,
+    "item_level_permutation_p_value": 0.7976202379762024,
+    "permutations": 10000
+  },
+  "freezeBlockers": [
+    "two independent expert reviews are incomplete",
+    "Moodle answer-option shuffle is not implemented/verified by the current publisher",
+    "graph candidate is not frozen",
+    "experimental protocol is not frozen"
+  ]
+}

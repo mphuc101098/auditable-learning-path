@@ -1,0 +1,20 @@
+{
+  "protocol": "one full epoch; original seed, model, batching, dropout, optimizer; train/validation only",
+  "torch_version": "2.5.1+cu118",
+  "tolerance_absolute": 1e-05,
+  "train_log_loss": 0.626466401189017,
+  "validation_log_loss": 0.5910513498123756,
+  "reference_epoch1": {
+    "epoch": 1,
+    "train_log_loss": 0.6265078606899134,
+    "validation_log_loss": 0.5915572998814526,
+    "wall_seconds": 24.32787275314331,
+    "cpu_seconds": 47.578125
+  },
+  "train_absolute_difference": 4.145950089640138e-05,
+  "validation_absolute_difference": 0.0005059500690769436,
+  "wall_seconds": 6.1176464557647705,
+  "peak_allocated_bytes": 92469248,
+  "test_evaluations": 0,
+  "status": "FAIL"
+}

@@ -1,0 +1,7 @@
+# P1 RNG reproducibility audit
+
+`simulation_v2/rng.py` uses canonical UTF-8 JSON with sorted keys, compact separators, no NaN, SHA-256 first 16 bytes interpreted big-endian, domain-separated child seeds, and NumPy PCG64. The frozen seven-domain set matches `PARAMETER_AND_SEED_MANIFEST.json`. Graph generation used only `graph_transform(treatment, draw_index)` with master seed `20261014`. Learner/response, policy, transition and statistical-bootstrap streams were not consumed for research data.
+
+Pinned-runtime vectors: `Streams(7).child_seed("response_uniform",1,2,3,"A",0) = 194099301508336960049282611287518509150`; `Streams(7).child_seed("statistical_bootstrap","paired","E80") = 26031764558494321846930563650647997680`; `Streams(20261014).child_seed("graph_transform","MISSING6",1) = 303437984183511185803462972523559799245`; `Streams(20261014).child_seed("statistical_bootstrap","paired","E80") = 336571421419121102590003166178405412697`. The latter analysis seed was derived only; no study bootstrap sample was drawn. Canonical example: `{"b":2,"a":1}` serializes as `{"a":1,"b":2}`. Invalid legacy domains `response` and `analysis_bootstrap` remain rejected.
+
+The complete 100 Graph child-seed bindings are in the archived record payloads and `13_PREEXECUTION_MANIFEST.json`. Separate-process replay matched all candidate decisions. No cross-machine bitwise equivalence is claimed; the independent Gate V reviewer used Python/NumPy/SciPy versions different from this pinned runtime.

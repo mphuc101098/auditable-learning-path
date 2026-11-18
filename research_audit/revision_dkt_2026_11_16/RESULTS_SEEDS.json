@@ -1,0 +1,498 @@
+{
+  "protocol": "PREREG_SEEDS.md",
+  "post_hoc": true,
+  "budget": {
+    "launch_time": "2026-11-16T01:30:25.161991+00:00",
+    "deadline": "2026-11-16T03:30:25.161991+00:00",
+    "deadline_unix": 1794799825.161991
+  },
+  "runs": [
+    {
+      "model": "dkt",
+      "seed": 20260819,
+      "status": "completed",
+      "test_evaluations": 1,
+      "attempts": [
+        {
+          "attempt": 1,
+          "exit_code": 0,
+          "test_evaluations": 1
+        }
+      ],
+      "pid": 21512,
+      "epochs": 18,
+      "selection": {
+        "epoch": 13,
+        "validation_log_loss": 0.5401901525824364,
+        "seed": 20260819
+      },
+      "metrics": {
+        "auc": 0.7385867639057939,
+        "log_loss": 0.5665416244955874,
+        "brier": 0.19161814438869826,
+        "rmse": 0.43774209803113323,
+        "accuracy": 0.7125686024916008
+      },
+      "bkt_not_dominated": false
+    },
+    {
+      "model": "dkt",
+      "seed": 20260820,
+      "status": "completed",
+      "test_evaluations": 1,
+      "attempts": [
+        {
+          "attempt": 1,
+          "exit_code": 0,
+          "test_evaluations": 1
+        }
+      ],
+      "pid": 23036,
+      "epochs": 16,
+      "selection": {
+        "epoch": 11,
+        "validation_log_loss": 0.540973718203183,
+        "seed": 20260820
+      },
+      "metrics": {
+        "auc": 0.7346226212411476,
+        "log_loss": 0.5703214229077491,
+        "brier": 0.19328919891216406,
+        "rmse": 0.4396466750837132,
+        "accuracy": 0.7063500344316688
+      },
+      "bkt_not_dominated": false
+    },
+    {
+      "model": "dkt",
+      "seed": 20260821,
+      "status": "completed",
+      "test_evaluations": 1,
+      "attempts": [
+        {
+          "attempt": 1,
+          "exit_code": 0,
+          "test_evaluations": 1
+        }
+      ],
+      "pid": 20492,
+      "epochs": 18,
+      "selection": {
+        "epoch": 13,
+        "validation_log_loss": 0.5411950830600174,
+        "seed": 20260821
+      },
+      "metrics": {
+        "auc": 0.7379327010463026,
+        "log_loss": 0.5689082861995847,
+        "brier": 0.19260216481326958,
+        "rmse": 0.43886463153604616,
+        "accuracy": 0.7081029193881597
+      },
+      "bkt_not_dominated": false
+    },
+    {
+      "model": "dkt",
+      "seed": 20260822,
+      "status": "completed",
+      "test_evaluations": 1,
+      "attempts": [
+        {
+          "attempt": 1,
+          "exit_code": 0,
+          "test_evaluations": 1
+        }
+      ],
+      "pid": 12576,
+      "epochs": 13,
+      "selection": {
+        "epoch": 8,
+        "validation_log_loss": 0.5426186542258608,
+        "seed": 20260822
+      },
+      "metrics": {
+        "auc": 0.7355456027294424,
+        "log_loss": 0.5699287111940824,
+        "brier": 0.19315282914889403,
+        "rmse": 0.4394915575399532,
+        "accuracy": 0.7086663466956031
+      },
+      "bkt_not_dominated": false
+    },
+    {
+      "model": "dkt",
+      "seed": 20260823,
+      "status": "completed",
+      "test_evaluations": 1,
+      "attempts": [
+        {
+          "attempt": 1,
+          "exit_code": 0,
+          "test_evaluations": 1
+        }
+      ],
+      "pid": 7460,
+      "epochs": 16,
+      "selection": {
+        "epoch": 11,
+        "validation_log_loss": 0.5406381899164604,
+        "seed": 20260823
+      },
+      "metrics": {
+        "auc": 0.7392286561898749,
+        "log_loss": 0.5666916254017663,
+        "brier": 0.19179225342298958,
+        "rmse": 0.43794092458114664,
+        "accuracy": 0.7098349366665971
+      },
+      "bkt_not_dominated": false
+    },
+    {
+      "model": "akt",
+      "seed": 20260819,
+      "status": "completed",
+      "test_evaluations": 1,
+      "attempts": [
+        {
+          "attempt": 1,
+          "exit_code": 0,
+          "test_evaluations": 1
+        }
+      ],
+      "pid": 14952,
+      "epochs": 16,
+      "selection": {
+        "epoch": 11,
+        "validation_log_loss": 0.5349936041250659,
+        "seed": 20260819
+      },
+      "metrics": {
+        "auc": 0.7450362847344424,
+        "log_loss": 0.562291736981519,
+        "brier": 0.18988836061332692,
+        "rmse": 0.4357618163783134,
+        "accuracy": 0.7142171490578243
+      },
+      "bkt_not_dominated": false
+    },
+    {
+      "model": "akt",
+      "seed": 20260820,
+      "status": "completed",
+      "test_evaluations": 1,
+      "attempts": [
+        {
+          "attempt": 1,
+          "exit_code": 0,
+          "test_evaluations": 1
+        }
+      ],
+      "pid": 20044,
+      "epochs": 17,
+      "selection": {
+        "epoch": 12,
+        "validation_log_loss": 0.536344382605014,
+        "seed": 20260820
+      },
+      "metrics": {
+        "auc": 0.743458323257639,
+        "log_loss": 0.5624495589725526,
+        "brier": 0.1903840255137716,
+        "rmse": 0.436330179467077,
+        "accuracy": 0.7108574528912168
+      },
+      "bkt_not_dominated": false
+    },
+    {
+      "model": "akt",
+      "seed": 20260821,
+      "status": "completed",
+      "test_evaluations": 1,
+      "attempts": [
+        {
+          "attempt": 1,
+          "exit_code": 0,
+          "test_evaluations": 1
+        }
+      ],
+      "pid": 16472,
+      "epochs": 20,
+      "selection": {
+        "epoch": 15,
+        "validation_log_loss": 0.5355473306782941,
+        "seed": 20260821
+      },
+      "metrics": {
+        "auc": 0.7432439045258475,
+        "log_loss": 0.5638281152465596,
+        "brier": 0.1906870228397307,
+        "rmse": 0.4366772524871552,
+        "accuracy": 0.7110869973498049
+      },
+      "bkt_not_dominated": false
+    },
+    {
+      "model": "akt",
+      "seed": 20260822,
+      "status": "completed",
+      "test_evaluations": 1,
+      "attempts": [
+        {
+          "attempt": 1,
+          "exit_code": 0,
+          "test_evaluations": 1
+        }
+      ],
+      "pid": 7008,
+      "epochs": 26,
+      "selection": {
+        "epoch": 21,
+        "validation_log_loss": 0.5339747625196779,
+        "seed": 20260822
+      },
+      "metrics": {
+        "auc": 0.7480489008592356,
+        "log_loss": 0.5613046871119011,
+        "brier": 0.18942963320769202,
+        "rmse": 0.43523514702708926,
+        "accuracy": 0.7149057824335886
+      },
+      "bkt_not_dominated": false
+    },
+    {
+      "model": "akt",
+      "seed": 20260823,
+      "status": "completed",
+      "test_evaluations": 1,
+      "attempts": [
+        {
+          "attempt": 1,
+          "exit_code": 0,
+          "test_evaluations": 1
+        }
+      ],
+      "pid": 7256,
+      "epochs": 17,
+      "selection": {
+        "epoch": 12,
+        "validation_log_loss": 0.5344966968192657,
+        "seed": 20260823
+      },
+      "metrics": {
+        "auc": 0.7452606919720905,
+        "log_loss": 0.5624446830060535,
+        "brier": 0.1900286520828333,
+        "rmse": 0.43592275930815233,
+        "accuracy": 0.7127564115940819
+      },
+      "bkt_not_dominated": false
+    }
+  ],
+  "bkt": {
+    "auc": 0.7003427713619529,
+    "log_loss": 0.5921081979346846,
+    "brier": 0.20257847983997138,
+    "rmse": 0.4500871913751505,
+    "accuracy": 0.6932033972579871
+  },
+  "summary": {
+    "dkt": {
+      "n": 5,
+      "metrics": {
+        "auc": {
+          "mean": 0.7371832690225123,
+          "sample_std": 0.00199711810227618,
+          "minimum": 0.7346226212411476,
+          "maximum": 0.7392286561898749
+        },
+        "log_loss": {
+          "mean": 0.568478334039754,
+          "sample_std": 0.0017768371436624414,
+          "minimum": 0.5665416244955874,
+          "maximum": 0.5703214229077491
+        },
+        "brier": {
+          "mean": 0.1924909181372031,
+          "sample_std": 0.000764463963338377,
+          "minimum": 0.19161814438869826,
+          "maximum": 0.19328919891216406
+        },
+        "rmse": {
+          "mean": 0.43873717735439843,
+          "sample_std": 0.0008713095734162137,
+          "minimum": 0.43774209803113323,
+          "maximum": 0.4396466750837132
+        },
+        "accuracy": {
+          "mean": 0.709104567934726,
+          "sample_std": 0.0023084500417184343,
+          "minimum": 0.7063500344316688,
+          "maximum": 0.7125686024916008
+        }
+      }
+    },
+    "akt": {
+      "n": 5,
+      "metrics": {
+        "auc": {
+          "mean": 0.7450096210698509,
+          "sample_std": 0.001925178498416675,
+          "minimum": 0.7432439045258475,
+          "maximum": 0.7480489008592356
+        },
+        "log_loss": {
+          "mean": 0.5624637562637173,
+          "sample_std": 0.0008993153949584202,
+          "minimum": 0.5613046871119011,
+          "maximum": 0.5638281152465596
+        },
+        "brier": {
+          "mean": 0.19008353885147092,
+          "sample_std": 0.0004804125444055669,
+          "minimum": 0.18942963320769202,
+          "maximum": 0.1906870228397307
+        },
+        "rmse": {
+          "mean": 0.43598543093355746,
+          "sample_std": 0.0005509822491785393,
+          "minimum": 0.43523514702708926,
+          "maximum": 0.4366772524871552
+        },
+        "accuracy": {
+          "mean": 0.7127647586653033,
+          "sample_std": 0.0018128836593873418,
+          "minimum": 0.7108574528912168,
+          "maximum": 0.7149057824335886
+        }
+      }
+    }
+  },
+  "seed_20260818": {
+    "BKT": {
+      "n_interactions": 47921,
+      "group_count": 1,
+      "defined_auc_groups": 1,
+      "auc": 0.7003427713619529,
+      "log_loss": 0.5921081979346846,
+      "brier": 0.20257847983997138,
+      "rmse": 0.4500871913751505,
+      "accuracy": 0.6932033972579871
+    },
+    "DKT": {
+      "n_interactions": 47921,
+      "group_count": 1,
+      "defined_auc_groups": 1,
+      "auc": 0.7372246369139004,
+      "log_loss": 0.5672781285147993,
+      "brier": 0.1921947127979869,
+      "rmse": 0.43840017426774236,
+      "accuracy": 0.7090002295444586
+    },
+    "AKT": {
+      "n_interactions": 47921,
+      "group_count": 1,
+      "defined_auc_groups": 1,
+      "auc": 0.7489329792992877,
+      "log_loss": 0.5594473540991016,
+      "brier": 0.18875354274126713,
+      "rmse": 0.4344577571424719,
+      "accuracy": 0.7144675611944659
+    }
+  },
+  "differences": [
+    {
+      "seed": 20260819,
+      "dkt_minus_bkt": {
+        "auc": 0.03824399254384103,
+        "log_loss": -0.025566573439097184
+      },
+      "akt_minus_bkt": {
+        "auc": 0.0446935133724895,
+        "log_loss": -0.02981646095316559
+      },
+      "akt_minus_dkt": {
+        "auc": 0.0064495208286484695,
+        "log_loss": -0.004249887514068407
+      }
+    },
+    {
+      "seed": 20260820,
+      "dkt_minus_bkt": {
+        "auc": 0.034279849879194746,
+        "log_loss": -0.02178677502693549
+      },
+      "akt_minus_bkt": {
+        "auc": 0.043115551895686166,
+        "log_loss": -0.029658638962132056
+      },
+      "akt_minus_dkt": {
+        "auc": 0.00883570201649142,
+        "log_loss": -0.007871863935196566
+      }
+    },
+    {
+      "seed": 20260821,
+      "dkt_minus_bkt": {
+        "auc": 0.03758992968434971,
+        "log_loss": -0.023199911735099943
+      },
+      "akt_minus_bkt": {
+        "auc": 0.042901133163894656,
+        "log_loss": -0.028280082688124986
+      },
+      "akt_minus_dkt": {
+        "auc": 0.005311203479544946,
+        "log_loss": -0.005080170953025043
+      }
+    },
+    {
+      "seed": 20260822,
+      "dkt_minus_bkt": {
+        "auc": 0.03520283136748947,
+        "log_loss": -0.022179486740602217
+      },
+      "akt_minus_bkt": {
+        "auc": 0.0477061294972827,
+        "log_loss": -0.030803510822783542
+      },
+      "akt_minus_dkt": {
+        "auc": 0.012503298129793228,
+        "log_loss": -0.008624024082181325
+      }
+    },
+    {
+      "seed": 20260823,
+      "dkt_minus_bkt": {
+        "auc": 0.03888588482792199,
+        "log_loss": -0.02541657253291829
+      },
+      "akt_minus_bkt": {
+        "auc": 0.04491792061013766,
+        "log_loss": -0.029663514928631063
+      },
+      "akt_minus_dkt": {
+        "auc": 0.006032035782215672,
+        "log_loss": -0.004246942395712772
+      }
+    }
+  ],
+  "descriptive_rules": {
+    "dkt_above_bkt": {
+      "winning_seeds": 5,
+      "required": 5,
+      "seed_stable": true
+    },
+    "akt_above_bkt": {
+      "winning_seeds": 5,
+      "required": 5,
+      "seed_stable": true
+    },
+    "akt_above_dkt": {
+      "winning_seeds": 5,
+      "required": 4,
+      "seed_stable": true
+    }
+  },
+  "significance_test": false,
+  "ensemble": false
+}

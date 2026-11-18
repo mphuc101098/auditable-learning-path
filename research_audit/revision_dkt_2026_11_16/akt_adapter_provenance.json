@@ -1,0 +1,15 @@
+{
+  "original_sha256": "bba6eef192264035020e723ee5169865718b8fbec6f4373073ce0514a55f4ce9",
+  "patched_sha256": "415bfa00eaf5dcc803c8b20d52aa3554a06f689d86dfb0a2c5f5ce459facae8b",
+  "installed_path": "artifacts//revision_dkt_2026_11_16//venv//Lib//site-packages//revision_models//akt_event.py",
+  "replacements": [
+    {
+      "old": "src_mask = (torch.from_numpy(nopeek_mask) == 0).to(device)",
+      "new": "src_mask = (torch.from_numpy(nopeek_mask) == 0).to(device)\n        events = EVENT_INDEX\n        src_mask = ((events[:, None, :] <= events[:, :, None]) if mask == 1 else (events[:, None, :] < events[:, :, None])).unsqueeze(1)"
+    },
+    {
+      "old": "scores = F.softmax(scores, dim=-1)",
+      "new": "scores = F.softmax(scores, dim=-1) * mask.to(scores.dtype)"
+    }
+  ]
+}

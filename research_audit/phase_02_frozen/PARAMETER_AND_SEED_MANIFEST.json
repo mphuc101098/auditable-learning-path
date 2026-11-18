@@ -1,0 +1,203 @@
+{
+  "schemaVersion": "simulation-v2-gate-f-1",
+  "status": "FROZEN_DESIGN_NOT_EXECUTED",
+  "authority": [
+    "source_snapshot/phase_02a_revision/01_REVISED_SIMULATOR_SPEC.md",
+    "source_snapshot/phase_02a_revision/02_GRAPH_VARIANT_DESIGN.md",
+    "source_snapshot/phase_02a_revision/04_REVISED_STATISTICAL_PLAN.md",
+    "source_snapshot/phase_02a_revision/06_REVISED_PROTOCOL_FREEZE_CANDIDATE.md",
+    "source_snapshot/phase_02a_revision/FINAL_GATE_F_CHECKLIST.md"
+  ],
+  "parameters": {
+    "concept_count": 28,
+    "hard_prerequisite_edges": 29,
+    "support_edges": 5,
+    "concept_difficulty_normal_sd": 0.5,
+    "concept_learnability_uniform": [
+      0.8,
+      1.2
+    ],
+    "learner_ability_normal_sd": 0.7,
+    "learner_concept_deviation_normal_sd": 0.35,
+    "learner_rate_width_baseline": 0.2,
+    "learner_rate_width_sensitivity": [
+      0.05,
+      0.4
+    ],
+    "item_difficulty_normal_sd": 0.35,
+    "responses_per_concept": 6,
+    "response_discrimination_baseline": 1.2,
+    "response_discrimination_sensitivity": [
+      0.7,
+      1.8
+    ],
+    "bkt": {
+      "L0": 0.3,
+      "T": 0.09,
+      "G": 0.2,
+      "S": 0.1
+    },
+    "weak_threshold": 0.5,
+    "eta_baseline": 0.09,
+    "eta_sensitivity": [
+      0.04,
+      0.16
+    ],
+    "transition_noise_sd": 0.01,
+    "B_gamma_weak": 0.25,
+    "B_gamma_strong": 2.5,
+    "C_readiness_floor": 0.25,
+    "C_readiness_weight": 0.75,
+    "C_transfer_tau": 0.15,
+    "C_gap_exponent": 2,
+    "priority_pds_weight": 0.35,
+    "budgets": [
+      5,
+      10
+    ],
+    "graph_mismatch_treatments": {
+      "MISSING6": {
+        "delete": 6,
+        "add": 0,
+        "reverse": 0
+      },
+      "EXTRA6": {
+        "delete": 0,
+        "add": 6,
+        "reverse": 0
+      },
+      "REVERSE6": {
+        "delete": 0,
+        "add": 0,
+        "reverse": 6
+      },
+      "PARTIAL_LOW3": {
+        "delete": 1,
+        "add": 1,
+        "reverse": 1
+      },
+      "PARTIAL_HIGH9": {
+        "delete": 3,
+        "add": 3,
+        "reverse": 3
+      }
+    },
+    "graph_draws_per_mismatch_treatment": 20,
+    "learner_replications_exact": 80,
+    "learner_replications_per_graph_draw": 4,
+    "learners_per_replication": 20,
+    "bootstrap_draws": 4000,
+    "confirmatory_alpha": 0.05,
+    "holm_family_size": 16,
+    "bonferroni_individual_two_sided_error": 0.003125,
+    "free_disk_preflight_gb": 8
+  },
+  "randomization": {
+    "master_seed": 20261014,
+    "derivation": "SHA256 domain-separated child seeds; exact canonical serialization and RNG engine/version must be bound before outcomes",
+    "domains": [
+      "graph_transform",
+      "concept_and_learner",
+      "item_difficulty",
+      "response_uniform",
+      "policy_random",
+      "transition",
+      "statistical_bootstrap"
+    ],
+    "graph_key": [
+      "master_seed",
+      "treatment",
+      "variant_index"
+    ],
+    "learner_key": [
+      "master_seed",
+      "graph_index",
+      "replication_index",
+      "learner_index"
+    ],
+    "response_key": [
+      "master_seed",
+      "graph_index",
+      "replication_index",
+      "learner_index",
+      "concept_index",
+      "item_index"
+    ],
+    "transition_key": [
+      "master_seed",
+      "graph_index",
+      "replication_index",
+      "learner_index",
+      "step",
+      "studied_concept",
+      "affected_concept"
+    ],
+    "analysis_seed": "SEPARATE_DOMAIN_DERIVED_FROM_MASTER_SEED_EXACT_CHILD_VALUE_NOT_AVAILABLE",
+    "analysis_seed_binding_gate": "PRE_EXECUTION_MANIFEST",
+    "baseline_and_response_omit": [
+      "policy",
+      "graph_treatment",
+      "environment_family"
+    ],
+    "graph_seed_reused_for_learners": false,
+    "exact_rng_engine_version": "NOT_AVAILABLE",
+    "canonical_seed_serialization": "NOT_AVAILABLE",
+    "derived_child_seed_map": "NOT_AVAILABLE"
+  },
+  "planned_output_schema": {
+    "learner": [
+      "cellId",
+      "graphDrawId",
+      "replicationId",
+      "learnerId",
+      "policy",
+      "budgetRequested",
+      "actualActions",
+      "trueWeakCount",
+      "estimatedWeakCount",
+      "weakOverlapCount",
+      "emptyPath",
+      "primaryOutcomeAvailability",
+      "primaryOutcomeReason",
+      "baselineStateHash",
+      "responseHistoryHash",
+      "policyPath",
+      "outcome"
+    ],
+    "failure": [
+      "stage",
+      "cellId",
+      "graphDrawId",
+      "replicationId",
+      "rowId",
+      "cause",
+      "status",
+      "partialArtifacts",
+      "reviewedDisposition"
+    ],
+    "confirmatory": [
+      "hypothesisId",
+      "signedEffect",
+      "rawP",
+      "holmQ",
+      "tStatistic",
+      "df",
+      "descriptiveBootstrapCI95",
+      "bonferroniTInterval",
+      "sampleUnitCount",
+      "status"
+    ],
+    "graphDraw": [
+      "treatment",
+      "drawIndex",
+      "seed",
+      "operationLog",
+      "graphHash",
+      "edgeCount",
+      "dagCheck",
+      "directDistance",
+      "transitiveDistance",
+      "duplicateHashMultiplicity"
+    ]
+  }
+}

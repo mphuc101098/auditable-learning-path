@@ -1,0 +1,135 @@
+{
+  "status": "stopped_dkt_gpu_reproduction_failed",
+  "finish_time": "2026-11-16T01:24:06.156052+07:00",
+  "environment": {
+    "python": "3.12.10",
+    "torch": "2.5.1+cu118",
+    "cuda_runtime": "11.8",
+    "cuda_available": true,
+    "arch_list": [
+      "sm_37",
+      "sm_50",
+      "sm_60",
+      "sm_61",
+      "sm_70",
+      "sm_75",
+      "sm_80",
+      "sm_86",
+      "sm_90",
+      "compute_37"
+    ],
+    "official_index": "https://download.pytorch.org/whl/cu118",
+    "device": "NVIDIA GeForce GTX 1060 6GB",
+    "capability": [
+      6,
+      1
+    ],
+    "kernel_sum": 10416.0,
+    "status": "PASS"
+  },
+  "budget": {
+    "start_time": "2026-11-16T01:14:41+07:00",
+    "deadline_epoch": 1794780881.0,
+    "budget_seconds": 14400,
+    "elapsed_wall_seconds": 565.1560521125793,
+    "reached": false
+  },
+  "prereg_amendment": {
+    "file": "PREREG.md",
+    "date": "2026-11-16",
+    "before_any_GPU_model_run": true,
+    "reason": "local GPU continuation after CPU runtime projections exceeded 3 hours",
+    "batch_changes": null
+  },
+  "gpu_check": {
+    "protocol": "one full epoch; original seed, model, batching, dropout, optimizer; train/validation only",
+    "torch_version": "2.5.1+cu118",
+    "tolerance_absolute": 1e-05,
+    "train_log_loss": 0.626466401189017,
+    "validation_log_loss": 0.5910513498123756,
+    "reference_epoch1": {
+      "epoch": 1,
+      "train_log_loss": 0.6265078606899134,
+      "validation_log_loss": 0.5915572998814526,
+      "wall_seconds": 24.32787275314331,
+      "cpu_seconds": 47.578125
+    },
+    "train_absolute_difference": 4.145950089640138e-05,
+    "validation_absolute_difference": 0.0005059500690769436,
+    "wall_seconds": 6.1176464557647705,
+    "peak_allocated_bytes": 92469248,
+    "test_evaluations": 0,
+    "status": "FAIL"
+  },
+  "models": {
+    "DKT_GPU": {
+      "status": "one_epoch_train_validation_reproduction_check_failed",
+      "epochs": 1,
+      "training_validation_wall_seconds": 6.1176464557647705,
+      "peak_allocated_bytes": 92469248,
+      "pooled_test": null,
+      "test_evaluations": 0
+    },
+    "AKT": {
+      "status": "not_run",
+      "reason": "Stopped at required DKT reproduction gate",
+      "epochs": 0,
+      "pooled_test": null,
+      "test_evaluations": 0
+    },
+    "GKT": {
+      "status": "not_run",
+      "reason": "DKT reproduction failed; AKT not run",
+      "epochs": 0,
+      "pooled_test": null,
+      "test_evaluations": 0,
+      "GPU_projection_seconds": null
+    }
+  },
+  "historical_pooled_test": {
+    "DKT": {
+      "n_interactions": 47921,
+      "group_count": 1,
+      "defined_auc_groups": 1,
+      "auc": 0.7372246369139004,
+      "log_loss": 0.5672781285147993,
+      "brier": 0.1921947127979869,
+      "rmse": 0.43840017426774236,
+      "accuracy": 0.7090002295444586
+    },
+    "BKT": {
+      "n_interactions": 47921,
+      "group_count": 1,
+      "defined_auc_groups": 1,
+      "auc": 0.7003427713619529,
+      "log_loss": 0.5921081979346846,
+      "brier": 0.20257847983997138,
+      "rmse": 0.4500871913751505,
+      "accuracy": 0.6932033972579871
+    }
+  },
+  "historical_source": "RESULTS.json; copied existing metrics only; no new test computation",
+  "metric_definitions": {
+    "pooled": "all test interactions, including cold starts; predict before response, simultaneous co-tags cannot expose each other",
+    "probability_clipping": [
+      1e-07,
+      0.9999999
+    ],
+    "auc": "ROC AUC",
+    "log_loss": "mean negative Bernoulli log likelihood",
+    "brier": "mean squared probability error",
+    "rmse": "sqrt(Brier)",
+    "accuracy": "threshold >=0.5",
+    "macro": "unweighted learner/skill; undefined group AUC excluded from AUC only"
+  },
+  "decision": "No new model test metrics or comparison decision: reproduction gate failed.",
+  "limitations": [
+    "Same seed does not ensure identical CPU/CUDA dropout masks.",
+    "CPU reference used torch 2.15.0+cpu; supported official GPU wheel uses 2.5.1+cu118.",
+    "Observed discrepancy does not identify its cause; no tolerance relaxation or further tuning."
+  ],
+  "new_test_evaluations_total": 0,
+  "paid_services": false,
+  "language_model_API_calls": false,
+  "manuscript_edits": false
+}

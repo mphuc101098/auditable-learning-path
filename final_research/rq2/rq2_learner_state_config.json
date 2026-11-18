@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "1.0.0",
+  "estimator": "fixed_bkt",
+  "estimatorVersion": "bkt-graph-v1",
+  "parameters": {
+    "initialMastery": 0.3,
+    "learn": 0.09,
+    "guess": 0.2,
+    "slip": 0.1
+  },
+  "statusThresholds": {
+    "developing": 0.5,
+    "strong": 0.8
+  },
+  "ordering": [
+    "event_time",
+    "raw_event_no",
+    "question_position",
+    "item_id"
+  ],
+  "mappingVersion": "historical-pack-1.0.0-adjudicated-step02",
+  "expectedConceptIds": [
+    "C01", "C02", "C03", "C04", "C05", "C06", "C07",
+    "C08", "C09", "C10", "C11", "C12", "C13", "C14",
+    "C15", "C16", "C17", "C18", "C19", "C20", "C21",
+    "C22", "C23", "C24", "C25", "C26", "C27", "C28"
+  ],
+  "expectedLearnerCount": 49,
+  "expectedResponseCountPerLearner": 148,
+  "excludedItemIds": ["Q017", "Q026"],
+  "requiredRemaps": {
+    "Q005": "C21",
+    "Q125": "C25"
+  },
+  "missingConceptPolicy": "error",
+  "roundingDecimals": 12,
+  "sourceResponseSha256": "6d4112ff699a2f7341559b0d58a4df6f3d42a3942c1dddcfce7df3a9c4f8621e",
+  "instrumentSha256": "708377c1b3fcd48b2c2296184b17f2fff772310ea621741007d7c6c8eb25b865",
+  "graphSha256": "baa46bb6dd54ac09a28dd5ea82d4745da86167a8433969bcc6d53b3a371b7769",
+  "interactionSemantics": "ordered post-assessment diagnostic evidence; not longitudinal learning progression",
+  "selectionRationale": "Unique current EIS fixed-BKT configuration; frozen before final RQ2 path outcomes and not selected by outcome quality"
+}

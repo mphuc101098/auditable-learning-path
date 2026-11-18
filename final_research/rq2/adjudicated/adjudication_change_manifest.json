@@ -1,0 +1,226 @@
+{
+  "downstreamEvidenceImpact": {
+    "affectedItemResponseCounts": {
+      "Q005": 100,
+      "Q017": 100,
+      "Q026": 100,
+      "Q125": 100
+    },
+    "changedConceptEvidenceCounts": [
+      {
+        "after": 400,
+        "before": 500,
+        "conceptId": "C01",
+        "delta": -100
+      },
+      {
+        "after": 400,
+        "before": 500,
+        "conceptId": "C04",
+        "delta": -100
+      },
+      {
+        "after": 400,
+        "before": 500,
+        "conceptId": "C06",
+        "delta": -100
+      },
+      {
+        "after": 600,
+        "before": 500,
+        "conceptId": "C21",
+        "delta": 100
+      },
+      {
+        "after": 300,
+        "before": 400,
+        "conceptId": "C24",
+        "delta": -100
+      },
+      {
+        "after": 600,
+        "before": 500,
+        "conceptId": "C25",
+        "delta": 100
+      }
+    ],
+    "excludedInteractionCount": 200,
+    "finalScoringInteractionCount": 14800,
+    "sourceInteractionCount": 15000
+  },
+  "excludedItemIds": [
+    "Q017",
+    "Q026"
+  ],
+  "finalRq2Authorized": false,
+  "graphChanges": [
+    {
+      "appliedChange": "Converted prerequisite to supports and set hard_constraint=false.",
+      "edgeId": "P015",
+      "humanDecision": "ACCEPT_REVIEWER_2",
+      "researchAction": "REVISE"
+    },
+    {
+      "appliedChange": "Removed the hard prerequisite edge from the candidate graph.",
+      "edgeId": "P016",
+      "humanDecision": "ACCEPT_REVIEWER_2",
+      "researchAction": "REMOVE"
+    },
+    {
+      "appliedChange": "Converted prerequisite to supports and set hard_constraint=false.",
+      "edgeId": "P027",
+      "humanDecision": "ACCEPT_REVIEWER_2",
+      "researchAction": "REVISE"
+    }
+  ],
+  "graphValidation": {
+    "changedEdgeIds": [
+      "P015",
+      "P016",
+      "P027"
+    ],
+    "conceptCount": 28,
+    "dag": true,
+    "edgeCount": 34,
+    "prerequisiteCount": 29,
+    "runtimeSemanticsMatchSerializedGraph": true,
+    "status": "PASS",
+    "supportsCount": 5,
+    "supportsHardLogicIsolation": true
+  },
+  "humanAdjudication": {
+    "path": "final_research\\rq2\\review\\received\\adjudication\\adjudication_decisions_completed.csv",
+    "sha256": "8f7c21f6fba4fbbbcf51b1b2a3c4882e18cfd49a25467ac85d3ce6296a77acbd"
+  },
+  "inputFreezeAuthorized": false,
+  "instrumentValidation": {
+    "excludedItemIds": [
+      "Q017",
+      "Q026"
+    ],
+    "historicalFieldsPreserved": true,
+    "itemCount": 150,
+    "remappedItemIds": [
+      "Q005",
+      "Q125"
+    ],
+    "status": "PASS",
+    "unchangedAdjudicatedItemIds": [
+      "Q059",
+      "Q061",
+      "Q062"
+    ],
+    "usableScoringItemCount": 148
+  },
+  "manifestVersion": "1.0.0",
+  "newGraph": {
+    "path": "final_research\\rq2\\adjudicated\\knowledge_graph_adjudicated.json",
+    "sha256": "baa46bb6dd54ac09a28dd5ea82d4745da86167a8433969bcc6d53b3a371b7769"
+  },
+  "newInstrument": {
+    "path": "final_research\\rq2\\adjudicated\\historical_pack_1_adjudicated.json",
+    "sha256": "708377c1b3fcd48b2c2296184b17f2fff772310ea621741007d7c6c8eb25b865"
+  },
+  "officialApproval": {
+    "path": "final_research\\rq2\\review\\received\\adjudication\\STEP_02_OFFICIAL_REQUEST.md",
+    "sha256": "5a8068bf44c8a16cbd5928f92e0248f33dbedda66f8a02b222f129da2d889702"
+  },
+  "provenance": {
+    "classificationConfidence": "HIGH",
+    "datasetFingerprint": "492362f51a7bf8cb67678b8f94c8c61bce2e2d7813d619bf6bf2a2338c0030c7",
+    "fingerprintMismatches": [],
+    "fingerprintsMatch": true,
+    "instrumentBinding": {
+      "administeredSnapshotPath": "final_research/rq2/historical_pack_1_administered_snapshot.json",
+      "administeredSnapshotSha256": "6f7cb1401337e8378339a6063f807a913f53799660de79939da293531806900d",
+      "answerKeySource": "artifacts/local",
+      "contentAndOptionOrderPath": "artifacts/local",
+      "contentAndOptionOrderSha256": "bcb4f5e012dcf95c2a88d99a97acea073cbc882b3f6dbd9923f6ecf539859f0b",
+      "previousBindingStatus": "NOT_EXACT_OPTION_ORDER; DO_NOT_USE FOR RESPONSE LABEL BINDING",
+      "previouslyRegisteredReorderedPackSha256": "42f336443b35954097a9319c427c0074195675258c9b24ca88a17fe3dd0d1292",
+      "version": "1.0.0"
+    },
+    "sourceExportEvidence": {
+      "collectionManifestFound": false,
+      "googleFormExportFound": false,
+      "moodleExportFound": false,
+      "realAttemptLogFound": false,
+      "repositoryHistorySourceFound": false
+    },
+    "sourceOfTruthFile": "final_research\\rq2\\primary_cohort_manifest.json",
+    "status": "SYNTHETIC"
+  },
+  "provenanceConsistencyStatus": "SYNTHETIC",
+  "questionChanges": [
+    {
+      "appliedChange": "Remapped final concept evidence from C01 to C21; historical content/key preserved.",
+      "humanDecision": "ACCEPT_REVIEWER_2",
+      "itemId": "Q005",
+      "researchAction": "CORRECT_MAPPING_BEFORE_FREEZE"
+    },
+    {
+      "appliedChange": "Excluded from final scoring/evidence; historical item preserved.",
+      "humanDecision": "REVISE",
+      "itemId": "Q017",
+      "researchAction": "EXCLUDE_FROM_FINAL_SCORING"
+    },
+    {
+      "appliedChange": "Excluded from final scoring/evidence; historical item preserved.",
+      "humanDecision": "ACCEPT_REVIEWER_2",
+      "itemId": "Q026",
+      "researchAction": "EXCLUDE_FROM_FINAL_SCORING"
+    },
+    {
+      "appliedChange": "No change; historical item and evidence retained.",
+      "humanDecision": "ACCEPT_REVIEWER_1",
+      "itemId": "Q059",
+      "researchAction": "KEEP_HISTORICAL"
+    },
+    {
+      "appliedChange": "No change; historical item and evidence retained.",
+      "humanDecision": "ACCEPT_REVIEWER_1",
+      "itemId": "Q061",
+      "researchAction": "KEEP_HISTORICAL"
+    },
+    {
+      "appliedChange": "No change; historical item and evidence retained.",
+      "humanDecision": "ACCEPT_REVIEWER_1",
+      "itemId": "Q062",
+      "researchAction": "KEEP_HISTORICAL"
+    },
+    {
+      "appliedChange": "Remapped final concept evidence from C24 to C25; historical content/key preserved.",
+      "humanDecision": "ACCEPT_REVIEWER_2",
+      "itemId": "Q125",
+      "researchAction": "CORRECT_MAPPING_BEFORE_FREEZE"
+    }
+  ],
+  "rawReviewImmutability": {
+    "checks": {
+      "graph_reviewer_1.csv": true,
+      "graph_reviewer_2.csv": true,
+      "historical_pack_reviewer_1.csv": true,
+      "historical_pack_reviewer_2.csv": true
+    },
+    "status": "PASS"
+  },
+  "remappedItemIds": [
+    "Q005",
+    "Q125"
+  ],
+  "sourceGraph": {
+    "path": "graph_validation\\knowledge_graph_vFinal_candidate.json",
+    "sha256": "7ac83d1bc625705dd8b9de5e5294dc666cad156897abfbe021ab17c6a928cf1b"
+  },
+  "sourceInstrument": {
+    "path": "final_research\\rq2\\historical_pack_1_administered_snapshot.json",
+    "sha256": "6f7cb1401337e8378339a6063f807a913f53799660de79939da293531806900d"
+  },
+  "status": "STEP_02_COMPLETE_PENDING_HUMAN_VERIFY",
+  "unchangedAdjudicatedItemIds": [
+    "Q059",
+    "Q061",
+    "Q062"
+  ],
+  "validationStatus": "PASS"
+}

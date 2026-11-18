@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "n": 47921,
+  "pooled_metric_absolute_differences": {
+    "BKT": {
+      "auc": 0.0,
+      "log_loss": 0.0,
+      "brier": 0.0,
+      "rmse": 0.0,
+      "accuracy": 0.0
+    },
+    "DKT": {
+      "auc": 0.0,
+      "log_loss": 0.0,
+      "brier": 0.0,
+      "rmse": 0.0,
+      "accuracy": 0.0
+    }
+  },
+  "max_bkt_probability_difference_from_frozen": 0.0,
+  "source": "rq1_methods.binary_metrics exact source; saved predictions only",
+  "macro_metric_absolute_differences": {
+    "BKT": {
+      "macro_learner": {
+        "auc": 0.0,
+        "log_loss": 0.0,
+        "brier": 0.0,
+        "rmse": 0.0,
+        "accuracy": 0.0
+      },
+      "macro_skill": {
+        "auc": 0.0,
+        "log_loss": 0.0,
+        "brier": 0.0,
+        "rmse": 0.0,
+        "accuracy": 0.0
+      }
+    },
+    "DKT": {
+      "macro_learner": {
+        "auc": 0.0,
+        "log_loss": 0.0,
+        "brier": 0.0,
+        "rmse": 0.0,
+        "accuracy": 0.0
+      },
+      "macro_skill": {
+        "auc": 1.1102230246251565e-16,
+        "log_loss": 0.0,
+        "brier": 0.0,
+        "rmse": 0.0,
+        "accuracy": 0.0
+      }
+    }
+  }
+}

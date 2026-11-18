@@ -1,0 +1,2419 @@
+{
+  "schemaVersion": "simulation-v2-gate-f-1",
+  "status": "FROZEN_DESIGN_NOT_EXECUTED",
+  "source": "source_snapshot/phase_02a_revision/FINAL_GATE_F_CHECKLIST.md",
+  "totalCells": 98,
+  "coreCells": 38,
+  "sensitivityCells": 60,
+  "focusedCells": 10,
+  "exactOrNoEffectCells": 44,
+  "mismatchCells": 54,
+  "graphDrawRecords": 100,
+  "expandedConditionGraphRows": 1124,
+  "cellKey": [
+    "block",
+    "environment",
+    "graphMode",
+    "budget",
+    "sensitivity.axis",
+    "sensitivity.level"
+  ],
+  "cells": [
+    {
+      "cellId": "V2-001",
+      "block": "core",
+      "environment": "A0",
+      "graphMode": "NONE",
+      "budget": 5,
+      "sensitivity": null,
+      "focused": true,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-002",
+      "block": "core",
+      "environment": "A0",
+      "graphMode": "NONE",
+      "budget": 10,
+      "sensitivity": null,
+      "focused": true,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-003",
+      "block": "core",
+      "environment": "B_WEAK",
+      "graphMode": "EXACT",
+      "budget": 5,
+      "sensitivity": null,
+      "focused": true,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-004",
+      "block": "core",
+      "environment": "B_WEAK",
+      "graphMode": "EXACT",
+      "budget": 10,
+      "sensitivity": null,
+      "focused": true,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-005",
+      "block": "core",
+      "environment": "B_WEAK",
+      "graphMode": "MISSING6",
+      "budget": 5,
+      "sensitivity": null,
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-006",
+      "block": "core",
+      "environment": "B_WEAK",
+      "graphMode": "MISSING6",
+      "budget": 10,
+      "sensitivity": null,
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-007",
+      "block": "core",
+      "environment": "B_WEAK",
+      "graphMode": "EXTRA6",
+      "budget": 5,
+      "sensitivity": null,
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-008",
+      "block": "core",
+      "environment": "B_WEAK",
+      "graphMode": "EXTRA6",
+      "budget": 10,
+      "sensitivity": null,
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-009",
+      "block": "core",
+      "environment": "B_WEAK",
+      "graphMode": "REVERSE6",
+      "budget": 5,
+      "sensitivity": null,
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-010",
+      "block": "core",
+      "environment": "B_WEAK",
+      "graphMode": "REVERSE6",
+      "budget": 10,
+      "sensitivity": null,
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-011",
+      "block": "core",
+      "environment": "B_WEAK",
+      "graphMode": "PARTIAL_LOW3",
+      "budget": 5,
+      "sensitivity": null,
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-012",
+      "block": "core",
+      "environment": "B_WEAK",
+      "graphMode": "PARTIAL_LOW3",
+      "budget": 10,
+      "sensitivity": null,
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-013",
+      "block": "core",
+      "environment": "B_WEAK",
+      "graphMode": "PARTIAL_HIGH9",
+      "budget": 5,
+      "sensitivity": null,
+      "focused": true,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-014",
+      "block": "core",
+      "environment": "B_WEAK",
+      "graphMode": "PARTIAL_HIGH9",
+      "budget": 10,
+      "sensitivity": null,
+      "focused": true,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-015",
+      "block": "core",
+      "environment": "B_STRONG",
+      "graphMode": "EXACT",
+      "budget": 5,
+      "sensitivity": null,
+      "focused": true,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-016",
+      "block": "core",
+      "environment": "B_STRONG",
+      "graphMode": "EXACT",
+      "budget": 10,
+      "sensitivity": null,
+      "focused": true,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-017",
+      "block": "core",
+      "environment": "B_STRONG",
+      "graphMode": "MISSING6",
+      "budget": 5,
+      "sensitivity": null,
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-018",
+      "block": "core",
+      "environment": "B_STRONG",
+      "graphMode": "MISSING6",
+      "budget": 10,
+      "sensitivity": null,
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-019",
+      "block": "core",
+      "environment": "B_STRONG",
+      "graphMode": "EXTRA6",
+      "budget": 5,
+      "sensitivity": null,
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-020",
+      "block": "core",
+      "environment": "B_STRONG",
+      "graphMode": "EXTRA6",
+      "budget": 10,
+      "sensitivity": null,
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-021",
+      "block": "core",
+      "environment": "B_STRONG",
+      "graphMode": "REVERSE6",
+      "budget": 5,
+      "sensitivity": null,
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-022",
+      "block": "core",
+      "environment": "B_STRONG",
+      "graphMode": "REVERSE6",
+      "budget": 10,
+      "sensitivity": null,
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-023",
+      "block": "core",
+      "environment": "B_STRONG",
+      "graphMode": "PARTIAL_LOW3",
+      "budget": 5,
+      "sensitivity": null,
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-024",
+      "block": "core",
+      "environment": "B_STRONG",
+      "graphMode": "PARTIAL_LOW3",
+      "budget": 10,
+      "sensitivity": null,
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-025",
+      "block": "core",
+      "environment": "B_STRONG",
+      "graphMode": "PARTIAL_HIGH9",
+      "budget": 5,
+      "sensitivity": null,
+      "focused": true,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-026",
+      "block": "core",
+      "environment": "B_STRONG",
+      "graphMode": "PARTIAL_HIGH9",
+      "budget": 10,
+      "sensitivity": null,
+      "focused": true,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-027",
+      "block": "core",
+      "environment": "C_TRANSFER",
+      "graphMode": "EXACT",
+      "budget": 5,
+      "sensitivity": null,
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-028",
+      "block": "core",
+      "environment": "C_TRANSFER",
+      "graphMode": "EXACT",
+      "budget": 10,
+      "sensitivity": null,
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-029",
+      "block": "core",
+      "environment": "C_TRANSFER",
+      "graphMode": "MISSING6",
+      "budget": 5,
+      "sensitivity": null,
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-030",
+      "block": "core",
+      "environment": "C_TRANSFER",
+      "graphMode": "MISSING6",
+      "budget": 10,
+      "sensitivity": null,
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-031",
+      "block": "core",
+      "environment": "C_TRANSFER",
+      "graphMode": "EXTRA6",
+      "budget": 5,
+      "sensitivity": null,
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-032",
+      "block": "core",
+      "environment": "C_TRANSFER",
+      "graphMode": "EXTRA6",
+      "budget": 10,
+      "sensitivity": null,
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-033",
+      "block": "core",
+      "environment": "C_TRANSFER",
+      "graphMode": "REVERSE6",
+      "budget": 5,
+      "sensitivity": null,
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-034",
+      "block": "core",
+      "environment": "C_TRANSFER",
+      "graphMode": "REVERSE6",
+      "budget": 10,
+      "sensitivity": null,
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-035",
+      "block": "core",
+      "environment": "C_TRANSFER",
+      "graphMode": "PARTIAL_LOW3",
+      "budget": 5,
+      "sensitivity": null,
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-036",
+      "block": "core",
+      "environment": "C_TRANSFER",
+      "graphMode": "PARTIAL_LOW3",
+      "budget": 10,
+      "sensitivity": null,
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-037",
+      "block": "core",
+      "environment": "C_TRANSFER",
+      "graphMode": "PARTIAL_HIGH9",
+      "budget": 5,
+      "sensitivity": null,
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-038",
+      "block": "core",
+      "environment": "C_TRANSFER",
+      "graphMode": "PARTIAL_HIGH9",
+      "budget": 10,
+      "sensitivity": null,
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-039",
+      "block": "sensitivity",
+      "environment": "A0",
+      "graphMode": "NONE",
+      "budget": 5,
+      "sensitivity": {
+        "axis": "eta",
+        "level": "low",
+        "value": 0.04
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-040",
+      "block": "sensitivity",
+      "environment": "A0",
+      "graphMode": "NONE",
+      "budget": 10,
+      "sensitivity": {
+        "axis": "eta",
+        "level": "low",
+        "value": 0.04
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-041",
+      "block": "sensitivity",
+      "environment": "B_STRONG",
+      "graphMode": "EXACT",
+      "budget": 5,
+      "sensitivity": {
+        "axis": "eta",
+        "level": "low",
+        "value": 0.04
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-042",
+      "block": "sensitivity",
+      "environment": "B_STRONG",
+      "graphMode": "EXACT",
+      "budget": 10,
+      "sensitivity": {
+        "axis": "eta",
+        "level": "low",
+        "value": 0.04
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-043",
+      "block": "sensitivity",
+      "environment": "B_STRONG",
+      "graphMode": "PARTIAL_HIGH9",
+      "budget": 5,
+      "sensitivity": {
+        "axis": "eta",
+        "level": "low",
+        "value": 0.04
+      },
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-044",
+      "block": "sensitivity",
+      "environment": "B_STRONG",
+      "graphMode": "PARTIAL_HIGH9",
+      "budget": 10,
+      "sensitivity": {
+        "axis": "eta",
+        "level": "low",
+        "value": 0.04
+      },
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-045",
+      "block": "sensitivity",
+      "environment": "C_TRANSFER",
+      "graphMode": "EXACT",
+      "budget": 5,
+      "sensitivity": {
+        "axis": "eta",
+        "level": "low",
+        "value": 0.04
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-046",
+      "block": "sensitivity",
+      "environment": "C_TRANSFER",
+      "graphMode": "EXACT",
+      "budget": 10,
+      "sensitivity": {
+        "axis": "eta",
+        "level": "low",
+        "value": 0.04
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-047",
+      "block": "sensitivity",
+      "environment": "C_TRANSFER",
+      "graphMode": "PARTIAL_HIGH9",
+      "budget": 5,
+      "sensitivity": {
+        "axis": "eta",
+        "level": "low",
+        "value": 0.04
+      },
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-048",
+      "block": "sensitivity",
+      "environment": "C_TRANSFER",
+      "graphMode": "PARTIAL_HIGH9",
+      "budget": 10,
+      "sensitivity": {
+        "axis": "eta",
+        "level": "low",
+        "value": 0.04
+      },
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-049",
+      "block": "sensitivity",
+      "environment": "A0",
+      "graphMode": "NONE",
+      "budget": 5,
+      "sensitivity": {
+        "axis": "eta",
+        "level": "high",
+        "value": 0.16
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-050",
+      "block": "sensitivity",
+      "environment": "A0",
+      "graphMode": "NONE",
+      "budget": 10,
+      "sensitivity": {
+        "axis": "eta",
+        "level": "high",
+        "value": 0.16
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-051",
+      "block": "sensitivity",
+      "environment": "B_STRONG",
+      "graphMode": "EXACT",
+      "budget": 5,
+      "sensitivity": {
+        "axis": "eta",
+        "level": "high",
+        "value": 0.16
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-052",
+      "block": "sensitivity",
+      "environment": "B_STRONG",
+      "graphMode": "EXACT",
+      "budget": 10,
+      "sensitivity": {
+        "axis": "eta",
+        "level": "high",
+        "value": 0.16
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-053",
+      "block": "sensitivity",
+      "environment": "B_STRONG",
+      "graphMode": "PARTIAL_HIGH9",
+      "budget": 5,
+      "sensitivity": {
+        "axis": "eta",
+        "level": "high",
+        "value": 0.16
+      },
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-054",
+      "block": "sensitivity",
+      "environment": "B_STRONG",
+      "graphMode": "PARTIAL_HIGH9",
+      "budget": 10,
+      "sensitivity": {
+        "axis": "eta",
+        "level": "high",
+        "value": 0.16
+      },
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-055",
+      "block": "sensitivity",
+      "environment": "C_TRANSFER",
+      "graphMode": "EXACT",
+      "budget": 5,
+      "sensitivity": {
+        "axis": "eta",
+        "level": "high",
+        "value": 0.16
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-056",
+      "block": "sensitivity",
+      "environment": "C_TRANSFER",
+      "graphMode": "EXACT",
+      "budget": 10,
+      "sensitivity": {
+        "axis": "eta",
+        "level": "high",
+        "value": 0.16
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-057",
+      "block": "sensitivity",
+      "environment": "C_TRANSFER",
+      "graphMode": "PARTIAL_HIGH9",
+      "budget": 5,
+      "sensitivity": {
+        "axis": "eta",
+        "level": "high",
+        "value": 0.16
+      },
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-058",
+      "block": "sensitivity",
+      "environment": "C_TRANSFER",
+      "graphMode": "PARTIAL_HIGH9",
+      "budget": 10,
+      "sensitivity": {
+        "axis": "eta",
+        "level": "high",
+        "value": 0.16
+      },
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-059",
+      "block": "sensitivity",
+      "environment": "A0",
+      "graphMode": "NONE",
+      "budget": 5,
+      "sensitivity": {
+        "axis": "response_discrimination",
+        "level": "low",
+        "value": 0.7
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-060",
+      "block": "sensitivity",
+      "environment": "A0",
+      "graphMode": "NONE",
+      "budget": 10,
+      "sensitivity": {
+        "axis": "response_discrimination",
+        "level": "low",
+        "value": 0.7
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-061",
+      "block": "sensitivity",
+      "environment": "B_STRONG",
+      "graphMode": "EXACT",
+      "budget": 5,
+      "sensitivity": {
+        "axis": "response_discrimination",
+        "level": "low",
+        "value": 0.7
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-062",
+      "block": "sensitivity",
+      "environment": "B_STRONG",
+      "graphMode": "EXACT",
+      "budget": 10,
+      "sensitivity": {
+        "axis": "response_discrimination",
+        "level": "low",
+        "value": 0.7
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-063",
+      "block": "sensitivity",
+      "environment": "B_STRONG",
+      "graphMode": "PARTIAL_HIGH9",
+      "budget": 5,
+      "sensitivity": {
+        "axis": "response_discrimination",
+        "level": "low",
+        "value": 0.7
+      },
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-064",
+      "block": "sensitivity",
+      "environment": "B_STRONG",
+      "graphMode": "PARTIAL_HIGH9",
+      "budget": 10,
+      "sensitivity": {
+        "axis": "response_discrimination",
+        "level": "low",
+        "value": 0.7
+      },
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-065",
+      "block": "sensitivity",
+      "environment": "C_TRANSFER",
+      "graphMode": "EXACT",
+      "budget": 5,
+      "sensitivity": {
+        "axis": "response_discrimination",
+        "level": "low",
+        "value": 0.7
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-066",
+      "block": "sensitivity",
+      "environment": "C_TRANSFER",
+      "graphMode": "EXACT",
+      "budget": 10,
+      "sensitivity": {
+        "axis": "response_discrimination",
+        "level": "low",
+        "value": 0.7
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-067",
+      "block": "sensitivity",
+      "environment": "C_TRANSFER",
+      "graphMode": "PARTIAL_HIGH9",
+      "budget": 5,
+      "sensitivity": {
+        "axis": "response_discrimination",
+        "level": "low",
+        "value": 0.7
+      },
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-068",
+      "block": "sensitivity",
+      "environment": "C_TRANSFER",
+      "graphMode": "PARTIAL_HIGH9",
+      "budget": 10,
+      "sensitivity": {
+        "axis": "response_discrimination",
+        "level": "low",
+        "value": 0.7
+      },
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-069",
+      "block": "sensitivity",
+      "environment": "A0",
+      "graphMode": "NONE",
+      "budget": 5,
+      "sensitivity": {
+        "axis": "response_discrimination",
+        "level": "high",
+        "value": 1.8
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-070",
+      "block": "sensitivity",
+      "environment": "A0",
+      "graphMode": "NONE",
+      "budget": 10,
+      "sensitivity": {
+        "axis": "response_discrimination",
+        "level": "high",
+        "value": 1.8
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-071",
+      "block": "sensitivity",
+      "environment": "B_STRONG",
+      "graphMode": "EXACT",
+      "budget": 5,
+      "sensitivity": {
+        "axis": "response_discrimination",
+        "level": "high",
+        "value": 1.8
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-072",
+      "block": "sensitivity",
+      "environment": "B_STRONG",
+      "graphMode": "EXACT",
+      "budget": 10,
+      "sensitivity": {
+        "axis": "response_discrimination",
+        "level": "high",
+        "value": 1.8
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-073",
+      "block": "sensitivity",
+      "environment": "B_STRONG",
+      "graphMode": "PARTIAL_HIGH9",
+      "budget": 5,
+      "sensitivity": {
+        "axis": "response_discrimination",
+        "level": "high",
+        "value": 1.8
+      },
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-074",
+      "block": "sensitivity",
+      "environment": "B_STRONG",
+      "graphMode": "PARTIAL_HIGH9",
+      "budget": 10,
+      "sensitivity": {
+        "axis": "response_discrimination",
+        "level": "high",
+        "value": 1.8
+      },
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-075",
+      "block": "sensitivity",
+      "environment": "C_TRANSFER",
+      "graphMode": "EXACT",
+      "budget": 5,
+      "sensitivity": {
+        "axis": "response_discrimination",
+        "level": "high",
+        "value": 1.8
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-076",
+      "block": "sensitivity",
+      "environment": "C_TRANSFER",
+      "graphMode": "EXACT",
+      "budget": 10,
+      "sensitivity": {
+        "axis": "response_discrimination",
+        "level": "high",
+        "value": 1.8
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-077",
+      "block": "sensitivity",
+      "environment": "C_TRANSFER",
+      "graphMode": "PARTIAL_HIGH9",
+      "budget": 5,
+      "sensitivity": {
+        "axis": "response_discrimination",
+        "level": "high",
+        "value": 1.8
+      },
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-078",
+      "block": "sensitivity",
+      "environment": "C_TRANSFER",
+      "graphMode": "PARTIAL_HIGH9",
+      "budget": 10,
+      "sensitivity": {
+        "axis": "response_discrimination",
+        "level": "high",
+        "value": 1.8
+      },
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-079",
+      "block": "sensitivity",
+      "environment": "A0",
+      "graphMode": "NONE",
+      "budget": 5,
+      "sensitivity": {
+        "axis": "learner_rate_width",
+        "level": "low",
+        "value": 0.05
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-080",
+      "block": "sensitivity",
+      "environment": "A0",
+      "graphMode": "NONE",
+      "budget": 10,
+      "sensitivity": {
+        "axis": "learner_rate_width",
+        "level": "low",
+        "value": 0.05
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-081",
+      "block": "sensitivity",
+      "environment": "B_STRONG",
+      "graphMode": "EXACT",
+      "budget": 5,
+      "sensitivity": {
+        "axis": "learner_rate_width",
+        "level": "low",
+        "value": 0.05
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-082",
+      "block": "sensitivity",
+      "environment": "B_STRONG",
+      "graphMode": "EXACT",
+      "budget": 10,
+      "sensitivity": {
+        "axis": "learner_rate_width",
+        "level": "low",
+        "value": 0.05
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-083",
+      "block": "sensitivity",
+      "environment": "B_STRONG",
+      "graphMode": "PARTIAL_HIGH9",
+      "budget": 5,
+      "sensitivity": {
+        "axis": "learner_rate_width",
+        "level": "low",
+        "value": 0.05
+      },
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-084",
+      "block": "sensitivity",
+      "environment": "B_STRONG",
+      "graphMode": "PARTIAL_HIGH9",
+      "budget": 10,
+      "sensitivity": {
+        "axis": "learner_rate_width",
+        "level": "low",
+        "value": 0.05
+      },
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-085",
+      "block": "sensitivity",
+      "environment": "C_TRANSFER",
+      "graphMode": "EXACT",
+      "budget": 5,
+      "sensitivity": {
+        "axis": "learner_rate_width",
+        "level": "low",
+        "value": 0.05
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-086",
+      "block": "sensitivity",
+      "environment": "C_TRANSFER",
+      "graphMode": "EXACT",
+      "budget": 10,
+      "sensitivity": {
+        "axis": "learner_rate_width",
+        "level": "low",
+        "value": 0.05
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-087",
+      "block": "sensitivity",
+      "environment": "C_TRANSFER",
+      "graphMode": "PARTIAL_HIGH9",
+      "budget": 5,
+      "sensitivity": {
+        "axis": "learner_rate_width",
+        "level": "low",
+        "value": 0.05
+      },
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-088",
+      "block": "sensitivity",
+      "environment": "C_TRANSFER",
+      "graphMode": "PARTIAL_HIGH9",
+      "budget": 10,
+      "sensitivity": {
+        "axis": "learner_rate_width",
+        "level": "low",
+        "value": 0.05
+      },
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-089",
+      "block": "sensitivity",
+      "environment": "A0",
+      "graphMode": "NONE",
+      "budget": 5,
+      "sensitivity": {
+        "axis": "learner_rate_width",
+        "level": "high",
+        "value": 0.4
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-090",
+      "block": "sensitivity",
+      "environment": "A0",
+      "graphMode": "NONE",
+      "budget": 10,
+      "sensitivity": {
+        "axis": "learner_rate_width",
+        "level": "high",
+        "value": 0.4
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-091",
+      "block": "sensitivity",
+      "environment": "B_STRONG",
+      "graphMode": "EXACT",
+      "budget": 5,
+      "sensitivity": {
+        "axis": "learner_rate_width",
+        "level": "high",
+        "value": 0.4
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-092",
+      "block": "sensitivity",
+      "environment": "B_STRONG",
+      "graphMode": "EXACT",
+      "budget": 10,
+      "sensitivity": {
+        "axis": "learner_rate_width",
+        "level": "high",
+        "value": 0.4
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-093",
+      "block": "sensitivity",
+      "environment": "B_STRONG",
+      "graphMode": "PARTIAL_HIGH9",
+      "budget": 5,
+      "sensitivity": {
+        "axis": "learner_rate_width",
+        "level": "high",
+        "value": 0.4
+      },
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-094",
+      "block": "sensitivity",
+      "environment": "B_STRONG",
+      "graphMode": "PARTIAL_HIGH9",
+      "budget": 10,
+      "sensitivity": {
+        "axis": "learner_rate_width",
+        "level": "high",
+        "value": 0.4
+      },
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-095",
+      "block": "sensitivity",
+      "environment": "C_TRANSFER",
+      "graphMode": "EXACT",
+      "budget": 5,
+      "sensitivity": {
+        "axis": "learner_rate_width",
+        "level": "high",
+        "value": 0.4
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-096",
+      "block": "sensitivity",
+      "environment": "C_TRANSFER",
+      "graphMode": "EXACT",
+      "budget": 10,
+      "sensitivity": {
+        "axis": "learner_rate_width",
+        "level": "high",
+        "value": 0.4
+      },
+      "focused": false,
+      "graphDraws": 0,
+      "learnerReplicationsPerGraph": 80,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-097",
+      "block": "sensitivity",
+      "environment": "C_TRANSFER",
+      "graphMode": "PARTIAL_HIGH9",
+      "budget": 5,
+      "sensitivity": {
+        "axis": "learner_rate_width",
+        "level": "high",
+        "value": 0.4
+      },
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "cellId": "V2-098",
+      "block": "sensitivity",
+      "environment": "C_TRANSFER",
+      "graphMode": "PARTIAL_HIGH9",
+      "budget": 10,
+      "sensitivity": {
+        "axis": "learner_rate_width",
+        "level": "high",
+        "value": 0.4
+      },
+      "focused": false,
+      "graphDraws": 20,
+      "learnerReplicationsPerGraph": 4,
+      "learnersPerReplication": 20,
+      "policies": [
+        "RANDOM",
+        "B1",
+        "B3",
+        "P",
+        "G-M",
+        "G-R",
+        "G-PDS"
+      ],
+      "status": "NOT_EXECUTED"
+    }
+  ]
+}

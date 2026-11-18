@@ -1,0 +1,11 @@
+{
+  "schema": "reviewer12-factorial-source-v1",
+  "source_sha256": {
+    "factorial_extension.py": "b3d4007dce1bf4a60754a469380edfa59df3ed82dd45b1aa2f50f906fd4e1282",
+    "FACTORIAL_EXTENSION_PROTOCOL.md": "04d883d0dbd37f7c39a01673ef8acc3f6b1d1a372014915eb0bf34842701cd85",
+    "pds_extension_archive.py": "5324c0d7d1630aeda8dfd7fddcf15afd5be105ed4d4f863e0863b92bf847e4c5"
+  },
+  "frozen_manifest_sha256": "cf311250a64ed9f61c7a5ca610fa47c5792ae28374ff41c69839ce26566f539f",
+  "original_graph_sha256": "baa46bb6dd54ac09a28dd5ea82d4745da86167a8433969bcc6d53b3a371b7769",
+  "master_seed": 20261114
+}

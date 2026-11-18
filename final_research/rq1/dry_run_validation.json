@@ -1,0 +1,51 @@
+{
+  "lane": "RQ1",
+  "validatedAt": "2026-08-27",
+  "status": "PASS",
+  "validationScope": "train/validation dry-run only",
+  "runManifestSha256": "1f276eb9c2b16d9222187b791333cfbcc12b5128ee94a5d1001f357fbaa16910",
+  "runtime": {
+    "python": "3.12.10",
+    "numpy": "2.3.5",
+    "pandas": "3.0.5",
+    "scipy": "1.16.3"
+  },
+  "dataAccess": {
+    "splits": [
+      "train",
+      "validation"
+    ],
+    "trainRows": 237291,
+    "validationRows": 52789,
+    "testRowsLoaded": 0,
+    "finalTestUsedForTuning": false
+  },
+  "selectedConfiguration": {
+    "pfaC": 1.0,
+    "bktLambda": 10.0,
+    "bktMinimumInteractions": 20
+  },
+  "validationLogLoss": {
+    "pfa": 0.5812683802948551,
+    "bkt": 0.5642865534210756
+  },
+  "bktDiagnostics": {
+    "acceptedFitsByLambda": {
+      "0.0": 59,
+      "0.1": 74,
+      "1.0": 87,
+      "10.0": 105
+    },
+    "selectedFallbackCounts": {
+      "belowMinimumInteractions": 11,
+      "unreliableFit": 7
+    }
+  },
+  "checks": {
+    "artifactHashesMatchManifest": true,
+    "warningsAsErrors": "PASS",
+    "configurationStableAcrossPinnedRerun": true,
+    "testSplitMaterialized": false,
+    "eligibleForFreeze": true
+  }
+}

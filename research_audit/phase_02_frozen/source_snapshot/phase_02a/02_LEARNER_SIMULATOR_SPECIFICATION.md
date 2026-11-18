@@ -1,0 +1,13 @@
+# Independent learner-state simulator specification
+
+Status: `DESIGN_ONLY / NOT_EXECUTED`.
+
+For replication `r`, draw concept difficulty `d_rc ~ Normal(0,0.5)` and learnability `L_rc ~ LogNormal(-s_L^2/2,s_L)`, so its mean is one. For learner `i`, draw ability `a_ri ~ Normal(0,0.7)` and concept deviation `e_ric ~ Normal(0,0.35)`. Initial **true latent** state is `z_ric,0 = logistic(a_ri - d_rc + e_ric)` in `(0,1)`. These draws never use BKT parameters, graph rank or Priority. Baseline heterogeneity is `s_L=0.20`; sensitivity uses `0.05` and `0.40` with the mean-preserving lognormal offset. These are hypotheses about synthetic populations, not measured properties of students.
+
+Each concept has six pre-intervention binary observed responses, generated from `Pr(y=1 | z) = logistic(D * (logit(z)-item_d))`, independently sampled `item_d ~ Normal(0,0.35)`. Baseline discrimination `D=1.2`; high-noise `0.7`, low-noise `1.8`. Outcome Bernoulli streams are generated before paths and never consult the target/future post-state. The fixed V1-style BKT (`L0=.30,T=.09,G=.20,S=.10`) processes each concept's six responses to yield **estimated** `M_ric`. BKT is an estimator, not the environment truth. Estimated weak set `W_i={c:M_ic<.50}`; true baseline weak set `T_i={c:z_ic,0<.50}`. Both are fixed before any policy action; only `W_i` is visible to policies.
+
+The seven policies receive identical `M_i`, `W_i`, immutable decision graph `G_D` where relevant, and equal action caps. The environment separately receives `z_i,0`, a latent graph `G_E` where relevant, concept learnability, and noise stream. Transition updates only after a policy selects an action; observations used for BKT are not regenerated after study. There is no adaptive policy re-estimation in this experiment. Post-state `z_i,B` is evaluated for the baseline `T_i`; future state is never fed back into a decision.
+
+Generation and transition code must use distinct typed objects/fields for `latent_state`, `observed_responses`, `estimated_mastery`, `policy_path`, `environment_graph`, and `post_state`. Separate source modules and an interface test must reject any policy argument containing `latent_state` or `G_E`. The simulator may use those only for response generation, transitions and evaluation. Seed-key domains in `08` prevent accidental reuse across these stages.
+
+All latent coordinates must remain finite and in `[0,1]`; a draw or update outside contract is an error unless the transition explicitly applies `clip`. Identical baseline state across policies is a strict assertion, not merely expected from matching seeds. Preserve pre-state and paired policy outcomes for later independent recomputation. `NOT_EXECUTED`.

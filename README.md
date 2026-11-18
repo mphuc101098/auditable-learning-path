@@ -1,0 +1,111 @@
+# IJCS reproducibility materials
+
+Code, data definitions and recorded results for the manuscript "An Auditable Knowledge Diagnosis and Prerequisite-Aware Learning Path Pipeline: Predictive, Structural, and Simulation-Based Evaluation" (revision of 16 November 2026). Included: copied computation code, frozen protocols, synthetic inputs and recorded summary evidence. No full experiment was rerun when this package was assembled.
+
+Start with [RQ1](rq1/README.md), [RQ2](rq2/README.md), [simulation](simulation/README.md). The canonical source hierarchy stays at root to preserve imports and relative artifact lookups. The three lane directories index it without duplicating implementations.
+
+## Environment and quick checks
+
+Python **3.12.10**. Validation used the supplied CUDA Python environment with NumPy 2.5.4, SciPy 1.18.1, pandas 3.1.1 and scikit-learn 1.9.1. Root `requirements.txt` pins those versions found in the source deep-extension lock. For a fresh isolated environment:
+
+```powershell
+python -m venv .venv
+.venv/Scripts/python -m pip install -r requirements.txt
+.venv/Scripts/python -B -m simulation.smoke
+.venv/Scripts/python -B -m unittest simulation_v2.tests.test_fixture research_plan.final_experiments.test_rq1_methods research_plan.final_experiments.test_rq1_training -v
+```
+
+Installation was not performed during assembly. Original simulator pins are separately preserved in `simulation_v2/requirements.txt` (NumPy 2.4.6, SciPy 1.18.0). CPU and CUDA model locks are `research_audit/revision_dkt_2026_11_16/requirements.lock.txt` and `requirements_cuda.lock.txt`; the GPU run used torch 2.5.1+cu118. Use separate environments for incompatible historical locks. Optional DOCX builders need python-docx; CSV/JSON/Markdown results do not.
+
+The smoke command runs **one A0/NONE cell, graph coordinate 1, replication 1, two learners, five actions, seven policies, seed 20261014**, through the copied Extension 2 producer and unchanged simulator primitives. It prints JSON in seconds on the validation machine. First learner G-M primary outcome: `0.017036310639311165`. See `smoke-result.json`. This reduced demonstration is not a manuscript population estimate.
+
+The 40 scientific fixture/classical tests above passed in 4.722 seconds. Eleven additional extension fixtures passed in 0.732 seconds. The full copied simulator suite is retained:
+
+```powershell
+python -B -m unittest discover -s simulation_v2/tests -v
+```
+
+**Full-suite result: 109/112 passed; one failure and two errors, 188.556 seconds.** Two tests disagree with current source production-guard/resource checks. One requires a reviewed ZIP excluded because it contains machine paths. See the report and sanitized `test-results.txt`. Tests were not rewritten or silently skipped to claim a clean full-suite result.
+
+## Inputs and replay boundaries
+
+No ASSISTments response rows are distributed. Follow [RQ1 download/derivation instructions](rq1/README.md). Expected derived CSV SHA-256: `0f5314ef183a7fe480f9d6f577c6a1261c48f7215827ba6388b2b0fcdb944502`. `assign_learner_splits` is in `research_plan/assistments/analyze_dataset.py` (seed 20260818). The requested `split_manifest.json` and five-split `split_assignments.json` retain pseudonymous benchmark learner membership, without names or response histories.
+
+Decision graph SHA-256: `baa46bb6dd54ac09a28dd5ea82d4745da86167a8433969bcc6d53b3a371b7769`, as pinned in `simulation_v2/gate_p_preflight.py`. The graph and 39-file Gate F snapshot are unchanged. RQ2 profiles are synthetic (generator seed 20260901). Reviewer biography/attestation columns are omitted; decisions retain pseudonymous IDs.
+
+Summary files support inspection of every reported result without large checkpoints. Full fitting needs independently obtained ASSISTments data. Full simulation/bootstrap replay needs regenerated checkpoint archives. Original write-once launchers retain historical source/runtime/approved-launch guards: this sanitized package is **not yet a turnkey full-run replacement** for the original bound environment. Machine paths now use relative `artifacts/` paths. A new portable production binding remains owner work. Do not overwrite summaries or relabel new results as historical receipts.md` lists edits.
+
+LLM prompt, normalization and scoring code and paired metric summaries are included; raw responses, request caches, credentials and learner-level provider panels are excluded. Re-querying providers is not offline replay and cannot guarantee historical outputs. No provider call was made.
+
+## Recorded runtimes and deviations
+
+| Run | Timing recorded in source | Evidence |
+| --- | --- | --- |
+| Original 98 conditions / 7840 checkpoints | Prior 12-hour window ended before final content verification; not an end-to-end runtime claim | `research_audit/simulation_v2_final/01_EXECUTION_REPORT.md` |
+| DKT CPU | 374.47857427597046 wall seconds; 736.828125 CPU seconds; test 13.135581016540527 seconds | `research_audit/revision_dkt_2026_11_16/RESULTS.json` |
+| AKT CPU / GKT CPU | Stopped; 30-epoch CPU projections 19363.642986 / 66635.64690420561 seconds, excluding validation | Same result JSON and runtime projection files |
+| AKT GPU | 24 epochs, 580.0930895805359 wall seconds; 30-epoch projection 784.2692255973816 seconds | `research_audit/revision_dkt_2026_11_16/RESULTS_GPU_2.json` |
+| GKT GPU | 30-epoch projection 75689.38673257828 seconds; no completed test score | Same result JSON |
+| Nine-profile factorial | Approximately 94 minutes inferred from freeze/completion timestamps; not captured full stdout | `research_audit/reviewer12_ext2_2026_11_13/PROTOCOL.md` |
+| Dependence/heterogeneity extension | Estimated 3.884028 hours including margin | Same protocol |
+| Privileged reference | Estimated 2.9948190537591777 hours | `research_audit/reviewer12_ext3_2026_11_13/LAUNCH.json` |
+| Weight validation / held-out | 23:05:06–23:18:27 / 23:23:28–23:34:02, source local timestamps | `research_audit/pds_weight_extension_2026_11_11/RUN_LOG.md` |
+
+GPU training-parity deviation: the registered 1e-5 absolute tolerance failed (DKT validation log-loss difference 0.000505950069). Later fixed-weight inference agreement was below 1e-6; continuation is a recorded deviation, not a passed training-parity check. See the deep preregistrations, `dkt_gpu_parity.json`, `diag_dkt_inference_parity.json` and `RESULTS_GPU_2.json`.
+
+The newer SciPy classical refit changes PFA metrics by at most **6.3e-5**; global prior, skill prior and BKT reproduce to six decimals. See `research_audit/revision_splits_2026_11_16/RESULTS_SPLITS.json` and `reproduction/classical_20260818/`. Both recorded sets of values remain unchanged.
+
+## Manuscript tables
+
+Definitions and computed results are distinguished below. Tables 1–2 are narrative synthesis, Table 17 an analytic power illustration. Supplementary S1–S4 Markdown snapshots are under `outputs/ijcs_reviewer12_r3_2026_11_13/`; S5 is under `outputs/ijcs_v2_2026_11_16/`. Machine-readable index: [TABLE_MAP.csv](TABLE_MAP.csv).
+
+| Table | Content | Producer or definition | Recorded result |
+| --- | --- | --- | --- |
+| 1 | Component/contribution inventory | Editorial synthesis<br>no computation | RQ1, RQ2 and simulation protocols indexed in README |
+| 2 | Prior-approach comparison | Literature synthesis<br>no numerical benchmark | Manuscript references<br>not a computed table |
+| 3 | Data and units | research_plan/final_experiments/rq1_orchestrator.py<br>research_plan/final_experiments/rq2_synthetic_v2_execution.py<br>simulation_v2/experiment.py | final_research/rq1/data_validation.json<br>final_research/rq2_synthetic_v2/execution/execution_summary.json<br>research_audit/phase_02_frozen/EXPERIMENT_MANIFEST.json |
+| 4 | Seven policies | simulation_v2/policies.py | research_audit/phase_02_frozen/PARAMETER_AND_SEED_MANIFEST.json |
+| 5 | Simulation parameters | simulation_v2/learner.py<br>simulation_v2/transition.py<br>simulation_v2/estimation.py | research_audit/phase_02_frozen/PARAMETER_AND_SEED_MANIFEST.json |
+| 6 | Predictive models | research_plan/final_experiments/rq1_orchestrator.py<br>research_audit/revision_dkt_2026_11_16/assemble_results.py<br>research_audit/revision_dkt_2026_11_16/finalize_gpu_2.py | final_research/rq1/final_run/model_metrics.csv<br>research_audit/revision_dkt_2026_11_16/RESULTS.json<br>research_audit/revision_dkt_2026_11_16/RESULTS_GPU_2.json |
+| 7 | Provider-valid paired prediction | research_plan/final_experiments/rq1_llm_paper_closure.py | final_research/rq1_llm_baseline/paper_ready_step12n/RQ1_LLM_FINAL_PREDICTIVE_TABLE.csv |
+| 8 | H01-H16 | simulation_v2/statistics.py<br>research_audit/simulation_v2_final/run_frozen_analysis.py | research_audit/simulation_v2_secondary_analysis/H01_H16_REPRODUCTION.csv<br>research_audit/simulation_v2_final/FROZEN_ANALYSIS_EVIDENCE.json |
+| 9 | H01-H16 bootstrap intervals | research_audit/simulation_v2_final/run_frozen_analysis.py | research_audit/simulation_v2_final/FROZEN_ANALYSIS_EVIDENCE.json |
+| 10 | Four-cell exploratory policies | research_audit/simulation_v2_final/summarize_verified_outcomes.py | research_audit/simulation_v2_final/DESCRIPTIVE_98_CELL_POLICY_SUMMARY.csv |
+| 11 | Dependence sweep | research_audit/reviewer12_ext2_2026_11_13/runner.py | research_audit/reviewer12_ext2_2026_11_13/CELL_RESULTS.csv |
+| 12 | Full-grid Priority contrast | research_audit/simulation_v2_secondary_analysis/audit_and_contrasts.py | research_audit/simulation_v2_secondary_analysis/FROZEN_GRID_DESCRIPTIVE_CONTRASTS.csv |
+| 13 | Nine-profile factorial | research_audit/reviewer12_robustness_2026_11_12/summarize_factorial.py<br>research_audit/reviewer12_robustness_2026_11_12/hierarchical_bootstrap.py | research_audit/reviewer12_robustness_2026_11_12/results/PROFILE_SUMMARY.csv<br>research_audit/reviewer12_robustness_2026_11_12/results/BOOTSTRAP_PROFILE_CI.csv |
+| 14 | Privileged reference attained shares | research_audit/reviewer12_ext3_2026_11_13/analysis.py | research_audit/reviewer12_ext3_2026_11_13/FAMILY_SUMMARY.csv<br>research_audit/reviewer12_ext3_2026_11_13/SHARE_RESULTS.csv |
+| 15 | Reference gap decomposition | research_audit/reviewer12_ext3_2026_11_13/analysis.py | research_audit/reviewer12_ext3_2026_11_13/FAMILY_SUMMARY.csv<br>research_audit/reviewer12_ext3_2026_11_13/DESCRIPTIVE_SUMMARY.json |
+| 16 | Selected learner illustrations | outputs/ijcs_reviewer12_r3_2026_11_13/pass12_cases.py<br>research_plan/final_experiments/rq2_case_study_evidence.py | outputs/ijcs_reviewer12_r3_2026_11_13/PASS12_CASES.json<br>final_research/rq2_synthetic_v2/execution/detailed_cases/ |
+| 17 | Readiness multiplier | simulation_v2/transition.py (readiness raised to gamma<br>analytic illustration) | research_audit/phase_02_frozen/source_snapshot/phase_02a/03_TRANSITION_FAMILIES.md |
+| 18 | Validation weight sweep | research_audit/pds_weight_extension_2026_11_11/selection.py<br>research_audit/pds_fine_grid_2026_11_12/offline_development.py | research_audit/pds_weight_extension_2026_11_11/results/selection.json<br>research_audit/pds_fine_grid_2026_11_12/DEVELOPMENT_RESULT.json |
+| 19 | Sensitivity coverage | Design synthesis: simulation_v2/experiment.py and extension design functions | research_audit/phase_02_frozen/EXPERIMENT_MANIFEST.json<br>research_audit/reviewer12_ext2_2026_11_13/DESIGN.json<br>research_audit/reviewer12_ext3_2026_11_13/DESIGN.json |
+| 20 | Heterogeneity half-fraction | research_audit/reviewer12_ext2_2026_11_13/runner.py | research_audit/reviewer12_ext2_2026_11_13/PROFILE_RESULTS.csv<br>research_audit/reviewer12_ext2_2026_11_13/CELL_RESULTS.csv |
+| S1 | Complete supplementary results | research_audit/simulation_v2_secondary_analysis/audit_and_contrasts.py | research_audit/simulation_v2_secondary_analysis/FROZEN_GRID_DESCRIPTIVE_CONTRASTS.csv |
+| S2 | Complete supplementary results | research_audit/reviewer12_ext2_2026_11_13/runner.py | research_audit/reviewer12_ext2_2026_11_13/CELL_RESULTS.csv (Part A) |
+| S3 | Complete supplementary results | research_audit/reviewer12_ext2_2026_11_13/runner.py | research_audit/reviewer12_ext2_2026_11_13/CELL_RESULTS.csv (Part B)<br>PROFILE_RESULTS.csv<br>FACTORIAL_EFFECTS.csv |
+| S4 | Complete supplementary results | research_audit/reviewer12_ext3_2026_11_13/analysis.py | research_audit/reviewer12_ext3_2026_11_13/CELL_RESULTS.csv<br>SHARE_RESULTS.csv<br>FAMILY_SUMMARY.csv |
+| S5 | Complete supplementary results | research_audit/revision_splits_2026_11_16/finalize_splits.py<br>outputs/ijcs_v2_2026_11_16/build_supplement_s5.py | research_audit/revision_splits_2026_11_16/RESULTS_SPLITS.json |
+
+## Numeric claim groups
+
+Repeated abstract/conclusion figures map to the same evidence as these sections. Groups follow calculations and sources, rather than treating repeated numbers as independent experiments. [CLAIM_MAP.csv](CLAIM_MAP.csv) also identifies associated tables. No causal or real-learner outcome reproduction is claimed.
+
+| Location | Numeric claim group | Producer | Recorded result |
+| --- | --- | --- | --- |
+| 3.2<br>4.1<br>4.4.1 | Dataset counts, split sizes, hashes, model bounds, clipping and metrics | research_plan/final_experiments/rq1_methods.py<br>research_plan/final_experiments/rq1_training.py<br>research_plan/assistments/analyze_dataset.py | final_research/rq1/data_validation.json<br>final_research/rq1/split_manifest.json<br>final_research/rq1/final_run/ |
+| 3.2<br>4.4.1 | Deep pooled/macro metrics, seed ranges and SDs, split gains and ranges, paired bootstrap, runtime/parity checks | research_audit/revision_dkt_2026_11_16/finalize_seeds.py<br>research_audit/revision_splits_2026_11_16/finalize_splits.py | research_audit/revision_dkt_2026_11_16/RESULTS_SEEDS.json<br>paired_learner_bootstrap.json<br>diag_dkt_inference_parity.json<br>dkt_gpu_parity.json<br>research_audit/revision_splits_2026_11_16/RESULTS_SPLITS.json |
+| 3.3<br>4.4.2<br>5 | 28 concepts, 29 hard/5 support, 29/32 graph agreement, mapping and difficulty agreement | research_plan/final_experiments/rq2_pre_adjudication.py<br>research_plan/final_experiments/rq2_review_workflow.py | final_research/rq2/review/results/pre_adjudication_agreement.md<br>final_research/rq2/adjudicated/ |
+| 4.4.1 | LLM valid-row denominators, paired AUC/calibration, operational reliability | research_plan/final_experiments/rq1_llm_paper_closure.py | final_research/rq1_llm_baseline/paper_ready_step12n/RQ1_LLM_FINAL_PREDICTIVE_TABLE.csv<br>RQ1_LLM_FINAL_OPERATIONAL_TABLE.csv |
+| 4.4.2 | 100 profiles/14800 scored responses<br>zero violations, B1 mean 5.37<br>86/100 order changes<br>weight structure | research_plan/final_experiments/rq2_synthetic_v2_execution.py<br>research_plan/final_experiments/rq2_path_semantics_audit.py<br>research_plan/final_experiments/rq2_step06_sensitivity.py | final_research/rq2_synthetic_v2/execution/execution_summary.json<br>audit/<br>sensitivity/ |
+| 4.4.3<br>4.4.4 | H01-H16, Holm, four exploratory cells, 97/98 negative and condition-family counts | research_audit/simulation_v2_final/run_frozen_analysis.py<br>research_audit/simulation_v2_secondary_analysis/audit_and_contrasts.py | research_audit/simulation_v2_final/FROZEN_ANALYSIS_EVIDENCE.json<br>research_audit/simulation_v2_secondary_analysis/FROZEN_GRID_DESCRIPTIVE_CONTRASTS.csv |
+| 4.4.3<br>4.4.5 | Dependence sign brackets<br>nine-profile counts, F04 exceptions and intervals<br>joint heterogeneity counts | research_audit/reviewer12_ext2_2026_11_13/runner.py<br>research_audit/reviewer12_robustness_2026_11_12/hierarchical_bootstrap.py | research_audit/reviewer12_ext2_2026_11_13/DESCRIPTIVE_SUMMARY.json<br>research_audit/reviewer12_robustness_2026_11_12/results/ |
+| 4.4.6<br>Appendix B.4 | Reference ranges, attained-share ratios, gap decomposition and graph-treatment values | research_audit/reviewer12_ext3_2026_11_13/analysis.py | research_audit/reviewer12_ext3_2026_11_13/DESCRIPTIVE_SUMMARY.json<br>FAMILY_SUMMARY.csv<br>SHARE_RESULTS.csv |
+| 4.5.5 | Illustrative paths, noisy individual gains, response probabilities, mean true-weak count | outputs/ijcs_reviewer12_r3_2026_11_13/pass12_cases.py | outputs/ijcs_reviewer12_r3_2026_11_13/PASS12_CASES.json |
+| Appendix A | Readiness powers, coefficient bound 0.2688, 98/38/60 conditions, E80/G20, graph-edit burdens and unique draws | simulation_v2/experiment.py<br>simulation_v2/graph.py<br>simulation_v2/transition.py | research_audit/phase_02_frozen/EXPERIMENT_MANIFEST.json<br>PARAMETER_AND_SEED_MANIFEST.json<br>research_audit/phase_02c_gate_p/13_PREEXECUTION_MANIFEST.json |
+| Appendix B.1 | Weight validation/heldout, fine/microgrid and negative-weight development replay | research_audit/pds_weight_extension_2026_11_11/runner.py<br>research_audit/pds_microgrid_2026_11_12/offline_development.py<br>research_audit/readiness_rank_2026_11_12/ | research_audit/pds_weight_extension_2026_11_11/results/<br>research_audit/pds_fine_grid_2026_11_12/DEVELOPMENT_RESULT.json<br>research_audit/pds_microgrid_2026_11_12/DEVELOPMENT_RESULT.json<br>research_audit/readiness_rank_2026_11_12/ |
+| Appendix B.2-B.3 | One-factor signs, factorial eta-by-discrimination, h main effects, aliased interactions, 78/80 sign agreement | research_audit/reviewer12_robustness_2026_11_12/hierarchical_bootstrap.py<br>research_audit/reviewer12_ext2_2026_11_13/runner.py | research_audit/reviewer12_robustness_2026_11_12/results/BOOTSTRAP_INTERACTION_CI.csv<br>research_audit/reviewer12_ext2_2026_11_13/FACTORIAL_EFFECTS.csv<br>PRIOR_SIGN_COMPARISON.csv |
+
+## License
+
+Code is released under the MIT License ([LICENSE](LICENSE)). The prerequisite graph, question–concept mapping, synthetic profiles and recorded result files are released under CC BY 4.0 ([LICENSE-DATA.md](LICENSE-DATA.md)). ASSISTments response data are not redistributed; obtain them from the original source. Third-party model code is listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

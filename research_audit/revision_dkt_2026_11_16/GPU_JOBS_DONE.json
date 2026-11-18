@@ -1,0 +1,10 @@
+{
+  "finish_time": "2026-11-16T01:24:06.156052+07:00",
+  "status": "stopped_dkt_gpu_reproduction_failed",
+  "all_gpu_jobs_stopped": true,
+  "safe_to_shutdown_research_jobs": true,
+  "AKT": "not_run",
+  "GKT": "not_run",
+  "new_test_evaluations": 0,
+  "results_file": "research_audit\\revision_dkt_2026_11_16\\RESULTS_GPU.json"
+}

@@ -1,0 +1,338 @@
+{
+  "manifestVersion": "2.0.0",
+  "lane": "RQ2",
+  "protocolVersion": "rq2-2.0.0-verified-real",
+  "protocolStatus": "FROZEN",
+  "recordedAt": "2026-08-31",
+  "canonicalMachineReadableSource": true,
+  "humanVerifyRequired": true,
+  "finalRq2ExecutionAuthorized": false,
+  "step05AuthorizationRequired": true,
+  "finalResultsInspectedDuringFreeze": false,
+  "contaminationRisk": false,
+  "researchQuestion": "Does combining learner state with a concept prerequisite graph improve learning-path quality and traceability relative to simpler baselines, and does the Priority heuristic add measurable value beyond KT + Graph?",
+  "sourcePrecedence": {
+    "applied": [
+      "verified real-cohort artifacts",
+      "frozen adjudicated instrument and graph artifacts",
+      "accepted Step 04 verified-real request",
+      "current runtime and contract tests"
+    ],
+    "unavailableNonBlockingContext": "RQ2_PROCESS_CONTEXT_AND_NEXT_PLAN.md"
+  },
+  "cohort": {
+    "classification": "VERIFIED_REAL",
+    "role": "authentic empirical substrate and learner-specific path-generation input; not a dataset contribution",
+    "publicSourceLabel": "Partner Educational Center A",
+    "sourceSystem": "Moodle",
+    "quizId": "HISTORICAL-PACK-1",
+    "quizVersion": "1.0.0",
+    "rawLearnerCount": 52,
+    "primaryLearnerCount": 49,
+    "excludedFromPrimaryCompleteCase": {
+      "inProgressAttempts": 2,
+      "abandonedAttempts": 1
+    },
+    "historicalResponseCount": 7350,
+    "finalScoringResponseCount": 7252,
+    "experimentalUnit": "learner",
+    "pairedWithinLearner": true,
+    "performanceBasedLearnerExclusionAllowed": false,
+    "rawDataPublicRelease": "RESTRICTED",
+    "learnerIdentifiers": "pseudonymous"
+  },
+  "instrument": {
+    "status": "FROZEN",
+    "historicalItemCount": 150,
+    "scoringItemCount": 148,
+    "excludedItemIds": ["Q017", "Q026"],
+    "remaps": {"Q005": "C21", "Q125": "C25"},
+    "usableItemSetSha256": "db7fb3558f2128e74c6414e91d195994af0efdf779d5e5bb43d8e4f0ac744338"
+  },
+  "graph": {
+    "status": "FROZEN",
+    "conceptCount": 28,
+    "prerequisiteEdgeCount": 29,
+    "supportsEdgeCount": 5,
+    "dag": true,
+    "supportsHardLogicIsolation": true,
+    "canonicalHardSemanticsSha256": "d92ab3b3ee9570d87edf7ff498a8163b2174de902fb015532843ac9db69801cf"
+  },
+  "interactionSemantics": {
+    "interpretation": "ordered post-assessment response evidence to learner-state estimation to weak/root-gap inference to path generation",
+    "ordering": ["event_time", "raw_event_no", "question_position", "item_id"],
+    "allowedClaim": "post-assessment state estimation from ordered diagnostic evidence",
+    "forbiddenClaims": [
+      "longitudinal learning trajectory",
+      "repeated learning progression",
+      "forgetting across sessions",
+      "path-induced improvement"
+    ]
+  },
+  "learnerState": {
+    "status": "FROZEN",
+    "estimator": "fixed_bkt",
+    "estimatorVersion": "bkt-graph-v1",
+    "selectionBasis": "unique current EIS configuration; frozen before final RQ2 outcomes and not selected by path quality",
+    "parameters": {
+      "initialMastery": 0.3,
+      "learn": 0.09,
+      "guess": 0.2,
+      "slip": 0.1
+    },
+    "statusThresholds": {
+      "gap": "mastery < 0.50",
+      "developing": "0.50 <= mastery < 0.80",
+      "strong": "mastery >= 0.80"
+    },
+    "missingConceptPolicy": "error",
+    "expectedConceptEvidencePerLearner": 28,
+    "canonicalEstimatorConfigSha256": "071ee43f0b2c4434cbc55cdbe0387ef2b0d06392ef47d7b5b41c9f30a6dc918f"
+  },
+  "weakAndRootRules": {
+    "weakStates": ["gap", "developing"],
+    "needsReviewState": "developing",
+    "strongState": "strong",
+    "rootGap": "weak concept with no weak transitive hard prerequisite",
+    "ancestryEdgeType": "prerequisite",
+    "supportsCreateHardAncestry": false,
+    "b2AddsHardPrerequisiteClosure": true,
+    "b0B1B3PInsertNonWeakConcepts": false,
+    "strongPrerequisiteHandling": "constrains order when present; inserted only by B2 hard closure"
+  },
+  "methods": {
+    "B0": {
+      "name": "Random",
+      "definition": "random permutation of weak concepts; no graph or mastery ordering",
+      "seeds": [20260824, 20260825, 20260826, 20260827, 20260828],
+      "aggregation": "average metrics across five seeds per learner"
+    },
+    "B1": {
+      "name": "Mastery-only",
+      "definition": "weak concepts by ascending mastery then ascending concept ID"
+    },
+    "B2": {
+      "name": "Graph-only",
+      "definition": "weak concepts plus transitive hard-prerequisite closure in topological order with concept-ID ties"
+    },
+    "B3": {
+      "name": "KT + Graph",
+      "definition": "weak set only in hard-topological order with ascending concept-ID ties"
+    },
+    "P": {
+      "runtimeName": "PROPOSED",
+      "name": "KT + Graph + Priority",
+      "definition": "B3 weak set and topology with descending Priority among eligible concepts"
+    }
+  },
+  "priority": {
+    "status": "FROZEN",
+    "formula": "(1 - M_c) + 0.35 * PDS(c)",
+    "weight": 0.35,
+    "mastery": "fixed-BKT post-assessment mastery for concept c",
+    "pds": "mean(1 - M_p) over direct hard prerequisites; 0 when none",
+    "normalization": "none",
+    "range": [0.0, 1.35],
+    "ordering": "descending among topologically eligible concepts",
+    "tieBreak": "ascending concept ID",
+    "topologyOverridesPriority": true,
+    "supportsIncluded": false
+  },
+  "pathRules": {
+    "candidateSelection": "method-specific weak set and B2-only hard closure",
+    "hardPrerequisiteClosure": "B2 only",
+    "hardTopologicalOrdering": ["B2", "B3", "P"],
+    "uniqueConcepts": true,
+    "duplicateRemoval": "set contract before deterministic ordering",
+    "maximumConceptPathLength": 28,
+    "conceptPathLengthDefinition": "number of unique concepts",
+    "instructionalActionCountSeparate": true,
+    "masteredConceptInsertion": "B2 closure only"
+  },
+  "metrics": {
+    "all": [
+      "need_alignment_at_5",
+      "expansion_ratio",
+      "root_gap_coverage_at_5",
+      "concept_path_length",
+      "instructional_action_count",
+      "prerequisite_concepts_added",
+      "non_weak_path_percentage",
+      "prerequisite_violation_rate",
+      "prerequisite_evaluable_pairs",
+      "prerequisite_required_pairs",
+      "prerequisite_coverage",
+      "traceability_coverage"
+    ],
+    "prioritySensitiveEarlyPathMetric": "need_alignment_at_5",
+    "structuralInvariantMetrics": [
+      "concept_path_length",
+      "expansion_ratio",
+      "prerequisite_concepts_added",
+      "non_weak_path_percentage",
+      "prerequisite_violation_rate",
+      "traceability_coverage"
+    ],
+    "interpretation": "construction-guaranteed metrics are structural validity checks, not educational-effectiveness evidence"
+  },
+  "comparisons": {
+    "primary": [
+      {"modelA": "B1", "modelB": "B3", "purpose": "Graph contribution"},
+      {"modelA": "B3", "modelB": "P", "runtimeModelB": "PROPOSED", "purpose": "Priority contribution"}
+    ],
+    "secondary": [
+      {"modelA": "P", "modelB": "B0"},
+      {"modelA": "P", "modelB": "B2"}
+    ],
+    "primaryFamilyContainsOnlyDeclaredPairs": true
+  },
+  "statistics": {
+    "status": "FROZEN",
+    "pairedUnit": "learner",
+    "differenceOrientation": "first named method minus second named method",
+    "bootstrapReplicates": 1000,
+    "bootstrapSeed": 20260824,
+    "confidenceInterval": "paired learner bootstrap percentile 95% CI of mean difference",
+    "descriptiveDifferences": ["mean", "median"],
+    "confirmationTest": "two-sided Wilcoxon signed-rank when at least 10 non-zero pairs",
+    "effectSize": "rank-biserial correlation",
+    "multipleComparisonCorrection": "Holm within each metric across exactly the two primary comparisons",
+    "missingHandling": "exclude NA/non-finite pairs per metric and report counts",
+    "degenerateHandling": "explicit NA record with nPairs=0 and reason"
+  },
+  "sensitivity": {
+    "status": "FROZEN",
+    "weights": [0.0, 0.175, 0.35, 0.525, 0.7],
+    "referenceWeight": 0.35,
+    "trackedOutputs": [
+      "spearman",
+      "jaccard_at_5",
+      "path_order_stability",
+      "concept_path_length",
+      "need_alignment_at_5",
+      "prerequisite_coverage"
+    ],
+    "purpose": "robustness only",
+    "postHocWeightSelectionAllowed": false
+  },
+  "caseStudies": {
+    "status": "FROZEN_RULE_ONLY",
+    "caseCount": 4,
+    "selectionRule": "one learner nearest each weak-concept-count quartile target; ties by ascending SHA-256 of learner ID",
+    "selectionInputs": ["frozen learner state", "hard-prerequisite root-gap counts"],
+    "methodOutcomesUsedForSelection": false,
+    "purpose": "descriptive traceability, not inference"
+  },
+  "expertReview": {
+    "status": "FROZEN_CONTRACT_ONLY",
+    "caseCount": 15,
+    "allowedRange": {"minimum": 12, "maximum": 20},
+    "selection": "five seeded learners from each total-score third; minimum five root-gap cases using same-stratum hashed-ID replacement",
+    "seed": 20260824,
+    "independentExpertCount": 2,
+    "blindedMethodLabels": true,
+    "evaluationFields": [
+      "appropriateness",
+      "prerequisite_ordering",
+      "personalization_weakness_match",
+      "efficiency_path_length_reasonableness",
+      "usefulness",
+      "overall_rating",
+      "preferred_path",
+      "comment"
+    ],
+    "finalPackageGeneratedInStep04": false
+  },
+  "claimBoundary": {
+    "allowedSubjectToFinalEvidence": [
+      "application to authentic WebDev learner interactions",
+      "learner-specific gap and path outputs",
+      "traceability to response evidence, learner state, and prerequisite relations",
+      "graph contribution on pre-specified path-quality metrics",
+      "Priority contribution beyond KT + Graph",
+      "expert-rated appropriateness and usefulness"
+    ],
+    "forbidden": [
+      "novel benchmark dataset",
+      "representative population benchmark",
+      "true latent mastery recovery",
+      "causal learning improvement",
+      "faster learning",
+      "classroom educational effectiveness",
+      "cross-domain generalization"
+    ],
+    "negativeFindingsMustBePreserved": true
+  },
+  "runtime": {
+    "python": "3.12.10",
+    "numpy": "2.4.6",
+    "scipy": "1.18.0"
+  },
+  "validation": {
+    "relevantContractTests": {"passed": 52, "failed": 0},
+    "transformerRegenerationDeterministic": true,
+    "finalCohortMethodsExecuted": false,
+    "finalOutcomesInspected": false
+  },
+  "breakConditions": [
+    {"code": "BREAK-04-INPUT", "status": "NOT_TRIGGERED"},
+    {"code": "BREAK-04-STATE-CONFLICT", "status": "NOT_TRIGGERED"},
+    {"code": "BREAK-04-PRIORITY", "status": "NOT_TRIGGERED"},
+    {"code": "BREAK-04-SUPPORTS", "status": "NOT_TRIGGERED"},
+    {"code": "BREAK-04-COMPARISON", "status": "NOT_TRIGGERED"},
+    {"code": "BREAK-04-EXPERT", "status": "NOT_TRIGGERED"},
+    {"code": "BREAK-04-GATE", "status": "NOT_TRIGGERED"},
+    {"code": "BREAK-04-CONTAMINATION", "status": "NOT_TRIGGERED"}
+  ],
+  "freezeBinding": {
+    "requiredArtifactKeys": [
+      "step04Request",
+      "attestation",
+      "realCohortManifest",
+      "rawSource",
+      "scoringResponses",
+      "instrument",
+      "graph",
+      "learnerStateTransformer",
+      "learnerStateConfig",
+      "learnerStateSchema",
+      "learnerStateArtifact",
+      "methods",
+      "orchestrator",
+      "statistics",
+      "sensitivity",
+      "expertReview",
+      "protocolGate",
+      "expertSchema",
+      "pairedSchema"
+    ],
+    "artifacts": {
+      "step04Request": {"path": "final_research/rq2/requests/20260831-step04-final-freeze-verified-real.md", "sha256": "1c24909d9e89e67b6d3ae0f734cb0ba74d1d6c43f10b2189328c9900a23f50ec"},
+      "attestation": {"path": "final_research/rq2/real_cohort/attestations/20260831-real-data-attestation-v2.md", "sha256": "a86b5975bf19f088a4f4dd2870b8794461cb9828d7906e63e5ecfcac319171e4"},
+      "realCohortManifest": {"path": "final_research/rq2/real_cohort/primary_real_cohort_manifest.json", "sha256": "4a21a2f9b2865f48651807facded9dd3a070af2766f312814039cb2c9eaa5fa9"},
+      "rawSource": {"path": "artifacts/local", "sha256": "613e2f38b3f230429599fbce95818ac2eb73e0d5b81e0858991073625e0fe97f"},
+      "scoringResponses": {"path": "final_research/rq2/real_cohort/responses_rq2_scoring_148.csv", "sha256": "6d4112ff699a2f7341559b0d58a4df6f3d42a3942c1dddcfce7df3a9c4f8621e"},
+      "instrument": {"path": "final_research/rq2/adjudicated/historical_pack_1_adjudicated.json", "sha256": "708377c1b3fcd48b2c2296184b17f2fff772310ea621741007d7c6c8eb25b865"},
+      "graph": {"path": "final_research/rq2/adjudicated/knowledge_graph_adjudicated.json", "sha256": "baa46bb6dd54ac09a28dd5ea82d4745da86167a8433969bcc6d53b3a371b7769"},
+      "learnerStateTransformer": {"path": "research_plan/final_experiments/rq2_learner_state.py", "sha256": "4a1427f6b9c90145d36e90eb7c77db8117d4f7f799b8a399d389e67158a8060c"},
+      "learnerStateConfig": {"path": "final_research/rq2/rq2_learner_state_config.json", "sha256": "950d7ec39b2bec2607c93aba67c76cdb5ffa20df0504dfffd3387f9b425e1d29"},
+      "learnerStateSchema": {"path": "research_plan/final_experiments/schemas/rq2_learner_state.schema.json", "sha256": "d91f198c04870d58110f30d8cb2ddbb578c44cdc88993e5c6a95fe44de02a0c7"},
+      "learnerStateArtifact": {"path": "final_research/rq2/real_cohort/rq2_learner_states.json", "sha256": "a65576b4e80f2929bf907f76f6f0827c4cf7794283d881847b523e8916b15d03"},
+      "methods": {"path": "research_plan/final_experiments/rq2_methods.py", "sha256": "7ff72861ba5f1d225bbcc3cb169c9cc1a2b460b41bcbe24af20a6d404dbb190b"},
+      "orchestrator": {"path": "research_plan/final_experiments/rq2_orchestrator.py", "sha256": "32271315f9078085949ce83e5345d7e87b36d6dd040467d001965407b6c35a21"},
+      "statistics": {"path": "research_plan/final_experiments/rq2_statistics.py", "sha256": "d1190fb3dc2dfe45174112ac282a1aa6df8b19d26d869faa5cfeabb063a112ef"},
+      "sensitivity": {"path": "research_plan/final_experiments/rq2_sensitivity.py", "sha256": "0f407ea59c4b6d93dcc46c09a64d75bf21a502efc4e7652daf7f148fbe93be43"},
+      "expertReview": {"path": "research_plan/final_experiments/rq2_expert_review.py", "sha256": "645944944be1de74405a1dfd9e6e5c06986c5f2924196506a9f5f60b64315443"},
+      "protocolGate": {"path": "research_plan/final_experiments/protocol_gate.py", "sha256": "a8c2c6abf38b9da4e90deebae784828a433c424858a9b66f7722a3ec671e4c3b"},
+      "expertSchema": {"path": "research_plan/final_experiments/schemas/rq2_expert_review_case.schema.json", "sha256": "4e571aca6c02cd9338c3fd95e0d4a99bc2c62033c5df97a8289d368efc0076d7"},
+      "pairedSchema": {"path": "research_plan/final_experiments/schemas/rq2_paired_comparison.schema.json", "sha256": "be92e94893c5ea318e3a5a8c656999a0911478d23e7bb8898d8e6954eb59a409"}
+    }
+  },
+  "finalGate": {
+    "canonicalSource": "final_research/rq2/rq2_protocol_manifest.json",
+    "legacyRegistryRequired": false,
+    "step05AuthorizationArtifact": "final_research/rq2/STEP_05_AUTHORIZATION.json",
+    "step05AuthorizationArtifactPresent": false,
+    "behavior": "validate frozen hashes now; reject final execution until a matching Step 05 authorization artifact exists"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "authorizationSha256": "187d49470a509e9260c8acca93dd00d6a6eb6aecf7906deedc018d71b91d3653",
+  "details": {
+    "grid": [
+      0.0,
+      0.175,
+      0.35,
+      0.525,
+      0.7
+    ],
+    "learners": 49,
+    "referenceAlpha": 0.35,
+    "robustness": "PARTIALLY_ROBUST",
+    "runId": "rq2-step06-20260831T141051Z",
+    "sensitivityManifestSha256": "119c8fb244e45b5d1ac8c206cd9905fb630bfa7278536367633e1b6e28f45b9f"
+  },
+  "finishedAt": "2026-08-31T14:10:51.796104Z",
+  "lane": "RQ2",
+  "policy": "one-shot; FAILED and COMPLETE attempts cannot be rerun",
+  "startedAt": "2026-08-31T14:10:51.428105Z",
+  "status": "COMPLETE",
+  "step": "STEP_06"
+}

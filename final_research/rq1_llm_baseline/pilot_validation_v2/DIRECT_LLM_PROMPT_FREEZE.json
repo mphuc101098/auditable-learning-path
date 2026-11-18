@@ -1,0 +1,61 @@
+{
+  "version": "rq1-direct-llm-validation-pilot-2.0.0",
+  "created_at": "2026-09-03T11:14:52.682619+00:00",
+  "system_prompt": "Predict the probability that a learner will answer the target interaction correctly using only the supplied prior history and target skill identifier. Skill identifiers are opaque labels. Equal sequence_order values denote observations from the same prior event. Return exactly one JSON object with one numeric field probability_correct in [0,1]. Do not return prose, explanations, or additional fields.",
+  "user_prompt_template": "Predict probability_correct for target_skill_id. Prior observed events only:\n{history_json}",
+  "repair_instruction": "The previous output violated the JSON schema. Return only the required JSON object.",
+  "output_schema": {
+    "type": "object",
+    "properties": {
+      "probability_correct": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    "required": [
+      "probability_correct"
+    ],
+    "additionalProperties": false
+  },
+  "history_serialization": "canonical sorted-key compact JSON; learner-local event_sequence_index; equal event indices stay tied",
+  "history_selection": "all rows with event_sequence_index strictly less than target event; no truncation",
+  "eligibility": "at least one strictly prior observed event; no selection by correctness or model predictions",
+  "sampling_seed": 20260903,
+  "config": {
+    "model": "gemini-3.5-flash",
+    "provider_hostname": "api.shopaikey.com",
+    "provider": "Gemini generateContent compatible",
+    "configuration_source": "existing authorized Gemini configuration",
+    "temperature": 0,
+    "top_p": 1,
+    "max_output_tokens": 512
+  },
+  "timeout_seconds": 60,
+  "retry_policy": "one schema-only repair retry, no prior response echo; no transport retries",
+  "invalid_policy": "stop immediately when post-retry invalid / completed targets > 0.10; never impute",
+  "interruption_policy": "one-shot execution marker; interrupted/failed calls cannot be silently replayed",
+  "max_targets": 100,
+  "max_learners": 10,
+  "max_calls_per_target": 2,
+  "estimated_cost": "NOT_COMPUTED",
+  "pricing_source": "not explicitly configured",
+  "metric_implementation": "research_plan/final_experiments/rq1_methods.py:binary_metrics",
+  "probability_metric_clipping": [
+    1e-07,
+    0.9999999
+  ],
+  "accuracy_threshold": 0.5,
+  "context_policy": "no truncation; stop on provider context/unsupported config error; no in-flight prompt tuning",
+  "inference_claims_allowed": false,
+  "source_split": "validation",
+  "supersedes_test_pilot_before_execution": true,
+  "parent_protocol_sha256": "831c3a4d5911ed5e5d249944ebb48f1d9b4b87c3bb247ebd24a06bbbdf161b66",
+  "human_revision": "validation-only sample; identical prompt/request schema, model and decoding; no prediction-accuracy optimization",
+  "fairness_semantics": "Both methods operate on the same observable pre-target interaction stream, but use it according to their model semantics. Frozen BKT updates its target-skill state according to the existing RQ1 protocol, whereas Direct LLM receives the allowed prior multi-skill interaction sequence.",
+  "final_test_llm_exposure": {
+    "learners": 0,
+    "interactions": 0
+  },
+  "protocol_sha256": "3f6e07727a9dd7dee6c7359acaf28ad642ee4e56c1e48912b2bfe177926e51ea"
+}

@@ -1,0 +1,168 @@
+item_id,position,stem,option_A,option_B,option_C,option_D,keyed_answer,keyed_answer_text,concept_ids,difficulty,technical_correctness,ambiguity,concept_mapping,difficulty_rating,comment,reviewer_id
+Q001,1,"Trong tài liệu HTML hợp lệ, thẻ <head> nằm ở đâu?",Bên trong <meta>,Bên trong <body> và đứng sau <footer>,Bên trong <html> và đứng trước <body>,Bên trong <title>,C,Bên trong <html> và đứng trước <body>,1,easy,Correct,Clear,Correct,Easy,,R2
+Q002,2,Đoạn HTML nào sau đây có cấu trúc hợp lệ (tối thiểu)?,<head><html><body><h1>X</h1></body></html></head>,<html><body><head><title>T</title></head></body></html>,<body><html><head></head></html></body>,<html><head><title>T</title></head><body><h1>X</h1></body></html>,D,<html><head><title>T</title></head><body><h1>X</h1></body></html>,1,easy,Correct,Clear,Correct,Easy,Đúng với các phương án đã cho; lưu ý HTML5 đầy đủ còn cần khai báo DOCTYPE.,R2
+Q003,3,"Lỗi nào rõ ràng nhất trong đoạn HTML sau?
+<div><p>Xin chào</div></p>",Thiếu thuộc tính class,Sai thứ tự đóng thẻ (nesting),Thiếu thẻ <head>,Thiếu DOCTYPE,B,Sai thứ tự đóng thẻ (nesting),1,medium,Correct,Clear,Correct,Medium,,R2
+Q004,4,"Trong tài liệu HTML hợp lệ, thẻ <head> nằm ở đâu?",Bên trong <meta>,Bên trong <title>,Bên trong <html> và đứng trước <body>,Bên trong <body> và đứng sau <footer>,C,Bên trong <html> và đứng trước <body>,1,easy,Correct,Clear,Correct,Easy,"Bản song song (parallel form) của Q001, chỉ đảo thứ tự đáp án.",R2
+Q005,5,"Trình duyệt sẽ tạo DOM node cho thẻ nào từ đoạn sau?
+<p>Hi</p>",Không tạo node nào,1 node <p>,2 node <p>,Tạo node <div>,B,1 node <p>,1,medium,Correct,Clear,Partially aligned,Easy,Đáp án B đúng (trình duyệt tạo 1 node <p>); ngoài ra còn tạo Text node 'Hi' nhưng không nằm trong các phương án. Nội dung thiên về kết quả DOM parsing - gắn concept C21 (DOM tree & traversal) hợp lý hơn C01.,R2
+Q006,6,Thẻ nào phù hợp nhất để chứa thanh điều hướng của trang?,<article>,<aside>,<nav>,<section>,C,<nav>,2,easy,Correct,Clear,Correct,Easy,,R2
+Q007,7,Bạn có một bài viết độc lập có thể chia sẻ riêng. Nên bọc nội dung bằng thẻ nào?,<div>,<footer>,<span>,<article>,D,<article>,2,medium,Correct,Clear,Correct,Easy,,R2
+Q008,8,Thẻ nào phù hợp nhất để chứa thanh điều hướng của trang?,<aside>,<nav>,<article>,<section>,B,<nav>,2,easy,Correct,Clear,Correct,Easy,Bản song song của Q006.,R2
+Q009,9,Trang có nội dung chính và một khối liên kết phụ bên cạnh. Khối phụ nên dùng thẻ nào?,<main>,<nav>,<aside>,<article>,C,<aside>,2,medium,Correct,Clear,Correct,Easy,,R2
+Q010,10,Nhận định nào đúng về <header>?,<header> luôn dùng để bọc mọi nội dung của trang,<header> thay thế cho <title>,<header> chỉ dùng trong <head>,"<header> dành cho phần đầu của trang/khối, không phải toàn bộ nội dung chính",D,"<header> dành cho phần đầu của trang/khối, không phải toàn bộ nội dung chính",2,medium,Correct,Clear,Correct,Easy,,R2
+Q011,11,Input type nào phù hợp nhất cho email?,date,email,text,number,B,email,3,easy,Correct,Clear,Correct,Easy,,R2
+Q012,12,Thuộc tính nào bắt buộc người dùng nhập trước khi submit?,autocomplete,placeholder,readonly,required,D,required,3,medium,Correct,Clear,Correct,Easy,,R2
+Q013,13,"Trong form, thiếu thuộc tính nào khiến dữ liệu không có key khi submit?
+<input type='text'>",id,style,name,class,C,name,3,medium,Correct,Clear,Correct,Easy,,R2
+Q014,14,Input type nào phù hợp nhất cho email?,text,date,email,number,C,email,3,easy,Correct,Clear,Correct,Easy,Bản song song của Q011.,R2
+Q015,15,Bạn muốn người dùng chọn ngày sinh. Nên dùng input type nào?,text,time,month,date,D,date,3,medium,Correct,Clear,Correct,Easy,,R2
+Q016,16,Thuộc tính nào mô tả văn bản thay thế cho hình ảnh?,alt,title,aria-hidden,role,A,alt,4,easy,Correct,Clear,Correct,Easy,,R2
+Q017,17,Cách nào liên kết label với input đúng chuẩn?,<label for='email'>Email</label><input id='email'>,<input><label>Email</label>,<label>Email<input></label> (không có id),<label id='email'>Email</label><input>,A,<label for='email'>Email</label><input id='email'>,4,medium,Correct,Minor ambiguity,Correct,Easy,Đáp án A đúng chuẩn; tuy nhiên phương án C (label bọc input - implicit association) cũng hợp lệ theo HTML5 nên câu có thể gây lưỡng nghĩa với thí sinh nắm vững spec.,R2
+Q018,18,"Để hỗ trợ dùng bàn phím, phần tử tương tác nên có gì?",Chỉ cần position:fixed,Có thể focus bằng Tab và kích hoạt bằng Enter/Space,Chỉ cần màu sắc nổi bật,Chỉ cần hover effect,B,Có thể focus bằng Tab và kích hoạt bằng Enter/Space,4,medium,Correct,Clear,Correct,Easy,,R2
+Q019,19,"Nút chỉ có icon, thiếu gì để hỗ trợ screen reader?",pointer-events:none,aria-label (hoặc text ẩn),tabindex=-1,z-index,B,aria-label (hoặc text ẩn),4,medium,Correct,Clear,Correct,Easy,,R2
+Q020,20,Thuộc tính nào mô tả văn bản thay thế cho hình ảnh?,role,title,aria-hidden,alt,D,alt,4,easy,Correct,Clear,Correct,Easy,Bản song song của Q016.,R2
+Q021,21,Thẻ meta nào quan trọng cho hiển thị responsive trên mobile?,"<meta name='viewport' content='width=device-width, initial-scale=1.0'>",<meta http-equiv='refresh' content='5'>,"<meta name='keywords' content='a,b,c'>",<meta charset='ISO-8859-1'>,A,"<meta name='viewport' content='width=device-width, initial-scale=1.0'>",5,easy,Correct,Clear,Correct,Easy,,R2
+Q022,22,Meta description dùng để làm gì (mức cơ bản)?,Tăng tốc JS runtime,Mô tả ngắn nội dung trang cho kết quả tìm kiếm,Tự động thêm heading,Bật strict CSS,B,Mô tả ngắn nội dung trang cho kết quả tìm kiếm,5,medium,Correct,Clear,Correct,Easy,,R2
+Q023,23,Thẻ meta nào quan trọng cho hiển thị responsive trên mobile?,<meta charset='ISO-8859-1'>,"<meta name='keywords' content='a,b,c'>",<meta http-equiv='refresh' content='5'>,"<meta name='viewport' content='width=device-width, initial-scale=1.0'>",D,"<meta name='viewport' content='width=device-width, initial-scale=1.0'>",5,easy,Correct,Clear,Correct,Easy,Bản song song của Q021.,R2
+Q024,24,Thiếu gì để khai báo charset UTF-8?,<meta content='utf8'>,<meta charset='utf-8'>,<meta name='utf8'>,<meta name='charset' value='utf8'>,B,<meta charset='utf-8'>,5,medium,Correct,Clear,Correct,Easy,,R2
+Q025,25,Điều nào sau đây là lỗi HTML phổ biến?,Dùng nhiều thẻ <p>,Trùng id trên 2 phần tử,Dùng class nhiều lần,Có nhiều thẻ <div>,B,Trùng id trên 2 phần tử,6,easy,Correct,Clear,Correct,Easy,,R2
+Q026,26,"Đoạn nào sai do thiếu đóng thẻ?
+<ul><li>A<li>B</ul>",Thiếu <script>,Thiếu <head>,Thiếu <meta>,Thiếu </li> cho mỗi <li>,D,Thiếu </li> cho mỗi <li>,6,medium,Needs revision,Minor ambiguity,Correct,Medium,Tiền đề chưa chính xác về mặt kỹ thuật: end tag </li> là optional trong HTML5 nên <ul><li>A<li>B</ul> vẫn hợp lệ theo spec và W3C validator không báo lỗi. Đề xuất dùng thẻ có end tag bắt buộc (ví dụ <div>) hoặc đổi cách diễn đạt.,R2
+Q027,27,Nesting nào hợp lệ?,<p><strong>X</strong></p>,<strong><p>X</p></strong>,<a><button>X</button></a>,<p><div>X</div></p>,A,<p><strong>X</strong></p>,6,medium,Correct,Clear,Correct,Medium,Đáp án A là phương án hợp lệ duy nhất. Distractor C (<a><button>) là bẫy hợp lý: button là interactive content không được lồng trong <a> theo HTML spec.,R2
+Q028,28,Điều nào sau đây là lỗi HTML phổ biến?,Trùng id trên 2 phần tử,Dùng class nhiều lần,Dùng nhiều thẻ <p>,Có nhiều thẻ <div>,A,Trùng id trên 2 phần tử,6,easy,Correct,Clear,Correct,Easy,Bản song song của Q025.,R2
+Q029,29,Công cụ nào phù hợp để kiểm tra HTML hợp lệ?,Chrome Task Manager,Minifier CSS,Git rebase,HTML validator (W3C/validator),D,HTML validator (W3C/validator),6,medium,Correct,Clear,Correct,Easy,,R2
+Q030,30,Div có width:100px; padding:10px; border:5px (mặc định). Tổng chiều rộng hiển thị là?,100px,130px,120px,110px,B,130px,7,easy,Correct,Clear,Correct,Easy,,R2
+Q031,31,Thuộc tính nào thay đổi cách tính width/height gồm cả padding và border?,overflow: hidden,display: block,position: relative,box-sizing: border-box,D,box-sizing: border-box,7,easy,Correct,Clear,Correct,Easy,,R2
+Q032,32,Div bị tràn nội dung ngang. Thuộc tính nào giúp có thanh cuộn khi cần?,overflow-x: auto,z-index: 1,float: left,visibility: hidden,A,overflow-x: auto,7,medium,Correct,Clear,Correct,Easy,,R2
+Q033,33,Margin và padding khác nhau ở điểm nào?,Không khác,Margin trong content,"Margin ngoài border, padding trong border",Padding ngoài border,C,"Margin ngoài border, padding trong border",7,medium,Correct,Clear,Correct,Easy,,R2
+Q034,34,Thuộc tính nào thay đổi cách tính width/height gồm cả padding và border?,display: block,overflow: hidden,box-sizing: border-box,position: relative,C,box-sizing: border-box,7,easy,Correct,Clear,Correct,Easy,Bản song song của Q031.,R2
+Q035,35,position: absolute thường định vị theo phần tử nào?,Luôn theo body,Luôn theo viewport,Tổ tiên gần nhất có position khác static,Luôn theo chính nó,C,Tổ tiên gần nhất có position khác static,8,easy,Correct,Clear,Correct,Easy,,R2
+Q036,36,display nào cho phép nằm cùng dòng nhưng set width/height?,inline,none,inline-block,block,C,inline-block,8,medium,Correct,Clear,Correct,Easy,,R2
+Q037,37,z-index không có tác dụng. Nguyên nhân phổ biến nhất?,Phần tử chưa positioned (position vẫn static),Thiếu padding,Thiếu margin,Thiếu font-size,A,Phần tử chưa positioned (position vẫn static),8,medium,Correct,Clear,Correct,Medium,,R2
+Q038,38,position: fixed bám theo gì?,Nearest relative ancestor,Parent element,Document fragment,Viewport,D,Viewport,8,medium,Correct,Clear,Correct,Easy,,R2
+Q039,39,position: absolute thường định vị theo phần tử nào?,Tổ tiên gần nhất có position khác static,Luôn theo body,Luôn theo viewport,Luôn theo chính nó,A,Tổ tiên gần nhất có position khác static,8,easy,Correct,Clear,Correct,Easy,Bản song song của Q035.,R2
+Q040,40,justify-content: space-between sẽ làm gì?,Đẩy item ra hai đầu và chia đều khoảng trống giữa chúng,Xếp item theo cột,Bọc item xuống dòng,Canh giữa theo trục dọc,A,Đẩy item ra hai đầu và chia đều khoảng trống giữa chúng,9,easy,Correct,Clear,Correct,Easy,,R2
+Q041,41,justify-content: space-between sẽ làm gì?,Đẩy item ra hai đầu và chia đều khoảng trống giữa chúng,Xếp item theo cột,Canh giữa theo trục dọc,Bọc item xuống dòng,A,Đẩy item ra hai đầu và chia đều khoảng trống giữa chúng,9,medium,Correct,Clear,Correct,Easy,Bản song song của Q040; mức khó khai báo khác nhau giữa các bản (easy/medium/hard) nhưng nội dung giống hệt.,R2
+Q042,42,Muốn item thứ 2 chiếm nhiều không gian hơn. Thuộc tính nào dùng?,gap,order,flex-grow,align-self,C,flex-grow,9,medium,Correct,Clear,Correct,Easy,,R2
+Q043,43,"Căn giữa cả ngang lẫn dọc trong flex container, cặp nào đúng?",float:center; position:center;,text-align:center; vertical-align:middle;,justify-content:center; align-items:center;,justify-items:center; align-content:center;,C,justify-content:center; align-items:center;,9,medium,Correct,Clear,Correct,Easy,,R2
+Q044,44,Thuộc tính nào áp dụng cho flex container (không phải item)?,align-self,order,justify-content,flex-grow,C,justify-content,9,medium,Correct,Clear,Correct,Easy,,R2
+Q045,45,justify-content: space-between sẽ làm gì?,Đẩy item ra hai đầu và chia đều khoảng trống giữa chúng,Xếp item theo cột,Bọc item xuống dòng,Canh giữa theo trục dọc,A,Đẩy item ra hai đầu và chia đều khoảng trống giữa chúng,9,hard,Correct,Clear,Correct,Easy,Bản song song của Q040; nội dung giống hệt Q040/Q041 nên đánh giá độ khó nhất quán là Easy.,R2
+Q046,46,Muốn item thứ 2 chiếm nhiều không gian hơn. Thuộc tính nào dùng?,order,align-self,gap,flex-grow,D,flex-grow,9,hard,Correct,Clear,Correct,Easy,Bản song song của Q042.,R2
+Q047,47,grid-template-columns: 1fr 2fr nghĩa là gì?,Cột 2 rộng gấp đôi cột 1,Hai cột bằng nhau,Không hợp lệ,Cột 1 rộng gấp đôi cột 2,A,Cột 2 rộng gấp đôi cột 1,10,easy,Correct,Clear,Correct,Easy,,R2
+Q048,48,Đặt vị trí/spans theo hàng/cột dùng thuộc tính nào?,display:inline,grid-column / grid-row,position:fixed,flex-grow,B,grid-column / grid-row,10,medium,Correct,Clear,Correct,Easy,,R2
+Q049,49,grid-area thường dùng để làm gì?,Đặt tên vùng và bố trí theo template areas,Đặt màu nền,Đặt font,Đặt animation,A,Đặt tên vùng và bố trí theo template areas,10,medium,Correct,Clear,Correct,Easy,,R2
+Q050,50,grid-area thường dùng để làm gì?,Đặt tên vùng và bố trí theo template areas,Đặt font,Đặt màu nền,Đặt animation,A,Đặt tên vùng và bố trí theo template areas,10,medium,Correct,Clear,Correct,Easy,Bản song song của Q049.,R2
+Q051,51,Thuộc tính nào định nghĩa số cột của grid?,justify-content,grid-gap,grid-row,grid-template-columns,D,grid-template-columns,10,easy,Correct,Clear,Correct,Easy,,R2
+Q052,52,Media query nào áp dụng khi màn hình rộng từ 768px trở lên?,@media (max-width: 768px),@media (width: 768px),@media (device: 768px),@media (min-width: 768px),D,@media (min-width: 768px),11,easy,Correct,Clear,Correct,Easy,,R2
+Q053,53,Thuộc tính nào hay dùng để layout co giãn?,outline,max-width,cursor,z-index,B,max-width,11,medium,Correct,Clear,Correct,Easy,,R2
+Q054,54,Mobile-first nghĩa là gì?,Chỉ tối ưu cho iPhone,Chỉ dùng px,Viết CSS cho desktop trước rồi thu nhỏ,"Viết CSS cho màn nhỏ trước, rồi mở rộng bằng min-width",D,"Viết CSS cho màn nhỏ trước, rồi mở rộng bằng min-width",11,medium,Correct,Clear,Correct,Medium,,R2
+Q055,55,Trang bị phóng to trên mobile. Thiếu gì trong <head>?,meta keywords,meta refresh,script defer,meta viewport,D,meta viewport,11,medium,Correct,Clear,Correct,Medium,,R2
+Q056,56,Thuộc tính nào hay dùng để layout co giãn?,outline,cursor,z-index,max-width,D,max-width,11,medium,Correct,Clear,Correct,Easy,Bản song song của Q053.,R2
+Q057,57,"Inline style và CSS file, cái nào ưu tiên hơn (trừ !important)?",Không xác định,CSS file,Browser mặc định,Inline style,D,Inline style,12,easy,Correct,Clear,Correct,Easy,,R2
+Q058,58,Selector nào có specificity cao nhất?,#app .btn.primary,button,.btn,div .btn,A,#app .btn.primary,12,easy,Correct,Clear,Correct,Medium,Yêu cầu áp dụng quy tắc specificity cho 3 selector ((1 id + 2 class) thắng (1 class + 1 type)) nên khó hơn mức easy được khai báo.,R2
+Q059,59,!important nên dùng thế nào?,"Chỉ dùng khi thật cần và có kiểm soát, tránh lạm dụng",Dùng cho mọi rule,Chỉ dùng trong HTML,Không bao giờ dùng,A,"Chỉ dùng khi thật cần và có kiểm soát, tránh lạm dụng",12,medium,Correct,Minor ambiguity,Correct,Easy,Câu hỏi chuẩn mực (best practice); đáp án A là khuyến nghị chuẩn nhưng quan điểm 'không bao giờ dùng' cũng có thể chấp nhận được.,R2
+Q060,60,Style không áp dụng vì bị rule khác ghi đè. Cách đúng nhất là?,Luôn dùng !important,Đổi HTML thành table,Tăng specificity hoặc sắp xếp rule hợp lý (tránh lạm dụng !important),Xoá CSS,C,Tăng specificity hoặc sắp xếp rule hợp lý (tránh lạm dụng !important),12,medium,Correct,Clear,Correct,Medium,,R2
+Q061,61,!important nên dùng thế nào?,"Chỉ dùng khi thật cần và có kiểm soát, tránh lạm dụng",Không bao giờ dùng,Dùng cho mọi rule,Chỉ dùng trong HTML,A,"Chỉ dùng khi thật cần và có kiểm soát, tránh lạm dụng",12,hard,Correct,Minor ambiguity,Correct,Easy,Bản song song của Q059; xem nhận xét Q059 về tính chuẩn mực.,R2
+Q062,62,!important nên dùng thế nào?,Không bao giờ dùng,"Chỉ dùng khi thật cần và có kiểm soát, tránh lạm dụng",Dùng cho mọi rule,Chỉ dùng trong HTML,B,"Chỉ dùng khi thật cần và có kiểm soát, tránh lạm dụng",12,medium,Correct,Minor ambiguity,Correct,Easy,Bản song song của Q059; xem nhận xét Q059 về tính chuẩn mực.,R2
+Q063,63,Style không áp dụng vì bị rule khác ghi đè. Cách đúng nhất là?,Đổi HTML thành table,Xoá CSS,Tăng specificity hoặc sắp xếp rule hợp lý (tránh lạm dụng !important),Luôn dùng !important,C,Tăng specificity hoặc sắp xếp rule hợp lý (tránh lạm dụng !important),12,hard,Correct,Clear,Correct,Medium,Bản song song của Q060.,R2
+Q064,64,rem khác em ở điểm nào?,Không khác,"rem dựa trên font-size của root (html), em dựa trên phần tử cha",rem dựa trên viewport,em dựa trên root,B,"rem dựa trên font-size của root (html), em dựa trên phần tử cha",13,easy,Correct,Clear,Correct,Easy,,R2
+Q065,65,"Muốn chiều cao section bằng 100% chiều cao màn hình, dùng?",em,vw,pt,vh,D,vh,13,medium,Correct,Clear,Correct,Easy,,R2
+Q066,66,Đơn vị nào phụ thuộc chiều rộng viewport?,px,vw,rem,em,B,vw,13,medium,Correct,Clear,Correct,Easy,,R2
+Q067,67,"Muốn chiều cao section bằng 100% chiều cao màn hình, dùng?",vw,vh,pt,em,B,vh,13,medium,Correct,Clear,Correct,Easy,Bản song song của Q065.,R2
+Q068,68,Font quá to do lồng nhiều cấp dùng em. Cách ổn hơn?,Dùng rem,Tăng số level div,Tắt CSS,Dùng % cho mọi thứ,A,Dùng rem,13,medium,Correct,Clear,Correct,Medium,,R2
+Q069,69,"Nếu html {font-size: 16px}, 1rem bằng bao nhiêu?",32px,16px,8px,1px,B,16px,13,hard,Correct,Clear,Correct,Easy,Nhận biết trực tiếp 1rem = font-size gốc (16px); không yêu cầu suy luận nhiều bước nên đánh giá Easy thay vì Hard.,R2
+Q070,70,"Đoạn code sau sẽ báo lỗi gì?
+if (true){ let x=1; }
+console.log(x);",undefined,ReferenceError,0,1,B,ReferenceError,14,easy,Correct,Clear,Correct,Easy,,R2
+Q071,71,let có phạm vi (scope) như thế nào?,Global scope luôn,Không có scope,Block scope,Function scope,C,Block scope,14,easy,Correct,Clear,Correct,Easy,,R2
+Q072,72,Dùng biến let/const trước khi khai báo gây lỗi gì?,Tự tạo global,Không lỗi,ReferenceError (Temporal Dead Zone),Hoisting thành undefined,C,ReferenceError (Temporal Dead Zone),14,medium,Correct,Clear,Correct,Medium,,R2
+Q073,73,Khi nào nên dùng const?,Khi cần biến thay đổi liên tục,Khi không gán lại biến,Không bao giờ,Chỉ khi làm vòng lặp,B,Khi không gán lại biến,14,medium,Correct,Clear,Correct,Easy,,R2
+Q074,74,Khi nào nên dùng const?,Không bao giờ,Chỉ khi làm vòng lặp,Khi cần biến thay đổi liên tục,Khi không gán lại biến,D,Khi không gán lại biến,14,medium,Correct,Clear,Correct,Easy,Bản song song của Q073.,R2
+Q075,75,"Kết quả?
+console.log(1 + '2');",NaN,3,'12','3',C,'12',15,easy,Correct,Clear,Correct,Easy,,R2
+Q076,76,typeof null trả về gì?,'object','null','undefined','number',A,'object',15,easy,Correct,Clear,Correct,Easy,,R2
+Q077,77,NaN có đặc điểm nào?,NaN == NaN,NaN luôn bằng 0,NaN !== NaN,NaN là số nguyên,C,NaN !== NaN,15,medium,Correct,Clear,Correct,Medium,,R2
+Q078,78,"So sánh giá trị và kiểu, nên dùng toán tử nào?",>>,==,=,===,D,===,15,medium,Correct,Clear,Correct,Easy,,R2
+Q079,79,"So sánh giá trị và kiểu, nên dùng toán tử nào?",>>,===,=,==,B,===,15,medium,Correct,Clear,Correct,Easy,Bản song song của Q078.,R2
+Q080,80,"Trong switch, từ khoá nào ngăn fall-through?",continue,break,return,next,B,break,16,easy,Correct,Clear,Correct,Easy,,R2
+Q081,81,"Code in ra gì?
+let s=0; for(let i=1;i<=3;i++){ s+=i; } console.log(s);",6,3,5,0,A,6,16,medium,Correct,Clear,Correct,Easy,,R2
+Q082,82,Vòng lặp vô hạn thường do thiếu gì?,Dấu ; sau for,Dấu ngoặc vuông,Dấu phẩy,Cập nhật biến điều kiện,D,Cập nhật biến điều kiện,16,medium,Correct,Clear,Correct,Medium,,R2
+Q083,83,"Trong vòng lặp, muốn bỏ qua lượt hiện tại dùng?",break,continue,switch,throw,B,continue,16,medium,Correct,Clear,Correct,Easy,,R2
+Q084,84,"Trong vòng lặp, muốn bỏ qua lượt hiện tại dùng?",switch,break,continue,throw,C,continue,16,medium,Correct,Clear,Correct,Easy,Bản song song của Q083.,R2
+Q085,85,"Kết quả?
+function f(){ let x=1; return ()=>x; }
+const g=f(); console.log(g());",0,undefined,1,ReferenceError,C,1,17,easy,Correct,Clear,Correct,Easy,,R2
+Q086,86,"Kết quả?
+function f(){ let x=1; return ()=>x; }
+const g=f(); console.log(g());",ReferenceError,1,undefined,0,B,1,17,medium,Correct,Clear,Correct,Easy,Bản song song của Q085.,R2
+Q087,87,Callback là gì?,Thẻ HTML,Vòng lặp,Hàm truyền vào hàm khác để gọi sau,Biến toàn cục,C,Hàm truyền vào hàm khác để gọi sau,17,medium,Correct,Clear,Correct,Easy,,R2
+Q088,88,Arrow function ảnh hưởng 'this' thế nào?,Tạo global this,Luôn bind this vào element,Không liên quan,"Không có this riêng, lấy từ scope ngoài",D,"Không có this riêng, lấy từ scope ngoài",17,medium,Correct,Clear,Correct,Medium,,R2
+Q089,89,"Tạo bộ đếm tăng dần bằng closure, cách nào đúng?",function make(){ let c=0; return ()=>++c; },function make(){ let c; return c++; },let c=0; function make(){ c=0; },function make(){ return ++c; },A,function make(){ let c=0; return ()=>++c; },17,medium,Correct,Clear,Correct,Medium,,R2
+Q090,90,"Tạo bộ đếm tăng dần bằng closure, cách nào đúng?",function make(){ return ++c; },function make(){ let c; return c++; },function make(){ let c=0; return ()=>++c; },let c=0; function make(){ c=0; },C,function make(){ let c=0; return ()=>++c; },17,hard,Correct,Clear,Correct,Medium,Bản song song của Q089.,R2
+Q091,91,Arrow function ảnh hưởng 'this' thế nào?,Luôn bind this vào element,Tạo global this,Không liên quan,"Không có this riêng, lấy từ scope ngoài",D,"Không có this riêng, lấy từ scope ngoài",17,hard,Correct,Clear,Correct,Medium,Bản song song của Q088.,R2
+Q092,92,"Kết quả?
+console.log([1,2,3].filter(x=>x>1));",[1],"[2,3]",[3],"[1,2,3]",B,"[2,3]",18,easy,Correct,Clear,Correct,Easy,,R2
+Q093,93,Truy cập thuộc tính động key='name' của obj đúng là?,obj->key,obj{name},obj[key],obj.key,C,obj[key],18,medium,Correct,Clear,Correct,Easy,,R2
+Q094,94,Sửa object a làm object b thay đổi. Nguyên nhân thường là?,Object immutable,Cùng tham chiếu một object,Do hoisting,JS tự clone,B,Cùng tham chiếu một object,18,medium,Correct,Clear,Correct,Medium,,R2
+Q095,95,Truy cập thuộc tính động key='name' của obj đúng là?,obj[key],obj{name},obj.key,obj->key,A,obj[key],18,medium,Correct,Clear,Correct,Easy,Bản song song của Q093.,R2
+Q096,96,Truy cập thuộc tính động key='name' của obj đúng là?,obj->key,obj{name},obj[key],obj.key,C,obj[key],18,medium,Correct,Clear,Correct,Easy,Bản song song của Q093.,R2
+Q097,97,"In ra gì?
+try{ throw new Error('x'); }catch(e){ console.log('caught'); }",caught,x,undefined,Error,A,caught,19,easy,Correct,Clear,Correct,Easy,,R2
+Q098,98,finally chạy khi nào?,Không bao giờ,Luôn chạy sau try/catch,Chỉ khi không lỗi,Chỉ khi có lỗi,B,Luôn chạy sau try/catch,19,medium,Correct,Clear,Correct,Easy,,R2
+Q099,99,Tự tạo lỗi khi dữ liệu không hợp lệ dùng?,continue,await,break,throw new Error('msg'),D,throw new Error('msg'),19,medium,Correct,Clear,Correct,Easy,,R2
+Q100,100,finally chạy khi nào?,Chỉ khi có lỗi,Chỉ khi không lỗi,Không bao giờ,Luôn chạy sau try/catch,D,Luôn chạy sau try/catch,19,medium,Correct,Clear,Correct,Easy,Bản song song của Q098.,R2
+Q101,101,finally chạy khi nào?,Chỉ khi không lỗi,Luôn chạy sau try/catch,Không bao giờ,Chỉ khi có lỗi,B,Luôn chạy sau try/catch,19,medium,Correct,Clear,Correct,Easy,Bản song song của Q098.,R2
+Q102,102,Cú pháp export default đúng là?,export {default},default export {},export function default(){},export default function(){},D,export default function(){},20,easy,Correct,Clear,Correct,Easy,,R2
+Q103,103,Import named export 'sum' từ './math.js' đúng là?,import sum from './math.js',require('./math.js').sum(),import (sum) from './math.js',import { sum } from './math.js',D,import { sum } from './math.js',20,medium,Correct,Clear,Correct,Easy,,R2
+Q104,104,Lỗi resolve module specifier thường do?,Thiếu console.log,Thiếu CSS,Sai đường dẫn import (thiếu ./ hoặc sai file),Thiếu dấu ;,C,Sai đường dẫn import (thiếu ./ hoặc sai file),20,medium,Correct,Clear,Correct,Medium,,R2
+Q105,105,Lợi ích chính của module hoá là?,Tự sửa bug,Chạy nhanh gấp đôi,Không cần test,"Tách trách nhiệm, tái sử dụng, dễ bảo trì",D,"Tách trách nhiệm, tái sử dụng, dễ bảo trì",20,medium,Correct,Clear,Correct,Easy,,R2
+Q106,106,Lợi ích chính của module hoá là?,Tự sửa bug,Chạy nhanh gấp đôi,Không cần test,"Tách trách nhiệm, tái sử dụng, dễ bảo trì",D,"Tách trách nhiệm, tái sử dụng, dễ bảo trì",20,medium,Correct,Clear,Correct,Easy,Bản song song của Q105.,R2
+Q107,107,querySelector trả về gì?,Danh sách tất cả phần tử,Phần tử đầu tiên khớp selector,Một số,Một chuỗi HTML,B,Phần tử đầu tiên khớp selector,21,easy,Correct,Clear,Correct,Easy,,R2
+Q108,108,Lấy phần tử id='app' đúng là?,document.getElementById('app'),window.getId('app'),document.getElementByClass('app'),document.query('app'),A,document.getElementById('app'),21,medium,Correct,Clear,Correct,Easy,,R2
+Q109,109,Selector '.item .title' nghĩa là?,Phần tử .title nằm bên trong .item,Phần tử item trong title,Phần tử title ngay sau item,Phần tử có cả 2 class,A,Phần tử .title nằm bên trong .item,21,medium,Correct,Clear,Correct,Medium,,R2
+Q110,110,Duyệt từ node hiện tại lên node cha dùng?,children,parentElement,innerHTML,nextSibling,B,parentElement,21,medium,Correct,Clear,Correct,Easy,,R2
+Q111,111,Duyệt từ node hiện tại lên node cha dùng?,children,nextSibling,parentElement,innerHTML,C,parentElement,21,medium,Correct,Clear,Correct,Easy,Bản song song của Q110.,R2
+Q112,112,Xoá một element khỏi DOM thường gọi?,element.pop(),element.remove(),element.delete(),element.detach(),B,element.remove(),22,easy,Correct,Clear,Correct,Easy,,R2
+Q113,113,"Thêm class 'active' cho el, cách đúng?",el.addClass('active'),el.classList.add('active'),el.style.class='active',el.class='add active',B,el.classList.add('active'),22,medium,Correct,Clear,Correct,Easy,,R2
+Q114,114,Tạo thẻ <li> và thêm vào cuối <ul id='list'> dùng?,document.createElement + appendChild,location.reload,alert,document.write,A,document.createElement + appendChild,22,medium,Correct,Clear,Correct,Medium,,R2
+Q115,115,Xoá một element khỏi DOM thường gọi?,element.pop(),element.delete(),element.detach(),element.remove(),D,element.remove(),22,medium,Correct,Clear,Correct,Easy,Bản song song của Q112.,R2
+Q116,116,textContent khác innerHTML ở điểm nào?,innerHTML luôn an toàn hơn,"textContent chỉ set text, không parse HTML",Không khác,textContent parse HTML,B,"textContent chỉ set text, không parse HTML",22,easy,Correct,Clear,Correct,Easy,,R2
+Q117,117,"Click button trong div, listener ở div (bubbling) có chạy không?",Không bao giờ,Chỉ khi capture,Có (trừ khi stopPropagation),Chỉ khi preventDefault,C,Có (trừ khi stopPropagation),23,easy,Correct,Clear,Correct,Easy,,R2
+Q118,118,event.target khác currentTarget thế nào?,currentTarget là element con,"target là nguồn event, currentTarget là nơi gắn listener",target luôn bằng currentTarget,Không khác,B,"target là nguồn event, currentTarget là nơi gắn listener",23,medium,Correct,Clear,Correct,Medium,,R2
+Q119,119,Ngăn link <a> chuyển trang khi click dùng?,return false luôn đúng,location.stop(),event.preventDefault(),event.stopPropagation(),C,event.preventDefault(),23,medium,Correct,Clear,Correct,Medium,,R2
+Q120,120,Event delegation là gì?,Gắn 1 listener ở parent xử lý cho nhiều child,Tắt bubbling,Gắn listener từng child,Tạo nhiều event mới,A,Gắn 1 listener ở parent xử lý cho nhiều child,23,medium,Correct,Clear,Correct,Medium,,R2
+Q121,121,event.target khác currentTarget thế nào?,"target là nguồn event, currentTarget là nơi gắn listener",currentTarget là element con,Không khác,target luôn bằng currentTarget,A,"target là nguồn event, currentTarget là nơi gắn listener",23,medium,Correct,Clear,Correct,Medium,Bản song song của Q118.,R2
+Q122,122,Ngăn link <a> chuyển trang khi click dùng?,location.stop(),event.stopPropagation(),return false luôn đúng,event.preventDefault(),D,event.preventDefault(),23,hard,Correct,Clear,Correct,Medium,Bản song song của Q119.,R2
+Q123,123,Event delegation là gì?,Tạo nhiều event mới,Tắt bubbling,Gắn listener từng child,Gắn 1 listener ở parent xử lý cho nhiều child,D,Gắn 1 listener ở parent xử lý cho nhiều child,23,hard,Correct,Clear,Correct,Medium,Bản song song của Q120.,R2
+Q124,124,localStorage lưu dữ liệu thế nào?,Trên server,Tồn tại sau khi đóng tab (theo origin),Chỉ trong RAM,Luôn gửi kèm request,B,Tồn tại sau khi đóng tab (theo origin),24,easy,Correct,Clear,Correct,Easy,,R2
+Q125,125,"setTimeout(fn,0) đưa fn vào đâu?",Task queue (macrotask),Chạy ngay lập tức,Microtask queue,Render queue,A,Task queue (macrotask),24,medium,Correct,Clear,Partially aligned,Medium,Kiến thức được kiểm tra là cơ chế lập lịch của event loop (task queue/macrotask) - thuộc C25 (Call stack & event loop) hơn là C24 (Browser APIs).,R2
+Q126,126,"Muốn lưu object vào localStorage, cần?",object.toString() đủ,parseInt(object),encodeURI(object),JSON.stringify(object),D,JSON.stringify(object),24,medium,Correct,Clear,Correct,Easy,,R2
+Q127,127,Lưu trạng thái tạm trong 1 tab nên dùng?,cookie luôn,localStorage,history,sessionStorage,D,sessionStorage,24,medium,Correct,Clear,Correct,Medium,,R2
+Q128,128,"Thứ tự in ra?
+console.log('A'); setTimeout(()=>console.log('B'),0); console.log('C');","A, B, C","C, A, B","A, C, B","B, A, C",C,"A, C, B",25,easy,Correct,Clear,Correct,Easy,,R2
+Q129,129,"Thứ tự in ra?
+console.log('A'); setTimeout(()=>console.log('B'),0); console.log('C');","C, A, B","A, B, C","A, C, B","B, A, C",C,"A, C, B",25,medium,Correct,Clear,Correct,Easy,Bản song song của Q128.,R2
+Q130,130,Hiểu sai async thường liên quan hiểu sai?,Box model,Event loop,CSS cascade,HTML validation,B,Event loop,25,medium,Correct,Clear,Correct,Easy,,R2
+Q131,131,Microtask (Promise.then) thường chạy khi nào so với setTimeout?,Trước setTimeout,Sau setTimeout,Cùng lúc,Ngẫu nhiên,A,Trước setTimeout,25,hard,Correct,Clear,Correct,Hard,,R2
+Q132,132,"Thứ tự in ra?
+console.log('A'); setTimeout(()=>console.log('B'),0); console.log('C');","B, A, C","C, A, B","A, B, C","A, C, B",D,"A, C, B",25,medium,Correct,Clear,Correct,Easy,Bản song song của Q128.,R2
+Q133,133,then() trả về gì?,Function,Một Promise mới,DOM element,Boolean,B,Một Promise mới,26,easy,Correct,Clear,Correct,Easy,,R2
+Q134,134,Chạy 2 promise song song và đợi cả hai xong dùng?,Promise.race,Promise.catch,Promise.all,Promise.then,C,Promise.all,26,medium,Correct,Clear,Correct,Easy,,R2
+Q135,135,Thiếu return trong then gây?,Promise tự reject,Không ảnh hưởng,Giá trị không truyền sang then tiếp theo đúng,Chạy nhanh hơn,C,Giá trị không truyền sang then tiếp theo đúng,26,medium,Correct,Clear,Correct,Medium,,R2
+Q136,136,Chạy 2 promise song song và đợi cả hai xong dùng?,Promise.then,Promise.catch,Promise.race,Promise.all,D,Promise.all,26,medium,Correct,Clear,Correct,Easy,Bản song song của Q134.,R2
+Q137,137,Chạy 2 promise song song và đợi cả hai xong dùng?,Promise.then,Promise.race,Promise.all,Promise.catch,C,Promise.all,26,medium,Correct,Clear,Correct,Easy,Bản song song của Q134.,R2
+Q138,138,Thiếu return trong then gây?,Chạy nhanh hơn,Giá trị không truyền sang then tiếp theo đúng,Promise tự reject,Không ảnh hưởng,B,Giá trị không truyền sang then tiếp theo đúng,26,hard,Correct,Clear,Correct,Medium,Bản song song của Q135.,R2
+Q139,139,then() trả về gì?,Boolean,DOM element,Function,Một Promise mới,D,Một Promise mới,26,hard,Correct,Clear,Correct,Easy,Bản song song của Q133.,R2
+Q140,140,"Chạy 2 await song song, cách tốt là?",Dùng setTimeout,await từng cái một,Dùng forEach với await,Tạo 2 promise trước rồi await Promise.all,D,Tạo 2 promise trước rồi await Promise.all,27,easy,Correct,Clear,Correct,Medium,Yêu cầu hiểu mẫu chạy song song (khởi tạo promise trước rồi Promise.all) nên đánh giá Medium thay vì Easy.,R2
+Q141,141,"Chạy 2 await song song, cách tốt là?",await từng cái một,Dùng setTimeout,Dùng forEach với await,Tạo 2 promise trước rồi await Promise.all,D,Tạo 2 promise trước rồi await Promise.all,27,medium,Correct,Clear,Correct,Medium,Bản song song của Q140.,R2
+Q142,142,Quên await trước promise dẫn đến?,Nhận Promise thay vì giá trị resolved,Tự động await,Không khác,SyntaxError ngay,A,Nhận Promise thay vì giá trị resolved,27,medium,Correct,Clear,Correct,Easy,,R2
+Q143,143,"Chạy 2 await song song, cách tốt là?",Tạo 2 promise trước rồi await Promise.all,Dùng setTimeout,Dùng forEach với await,await từng cái một,A,Tạo 2 promise trước rồi await Promise.all,27,medium,Correct,Clear,Correct,Medium,Bản song song của Q140.,R2
+Q144,144,Bắt lỗi khi dùng await nên viết?,try { await ... } catch(e) { ... },catch(await){},throw await,if(await){},A,try { await ... } catch(e) { ... },27,hard,Correct,Clear,Correct,Easy,,R2
+Q145,145,Quên await trước promise dẫn đến?,SyntaxError ngay,Không khác,Tự động await,Nhận Promise thay vì giá trị resolved,D,Nhận Promise thay vì giá trị resolved,27,hard,Correct,Clear,Correct,Easy,Bản song song của Q142.,R2
+Q146,146,Parse JSON từ response bằng?,response.toJSON(),JSON.parse(response),response.textJSON(),await response.json(),D,await response.json(),28,easy,Correct,Clear,Correct,Easy,,R2
+Q147,147,"Gọi response.json() nhưng quên await/then, nhận được?",String,Object JSON,Promise,Error ngay,C,Promise,28,medium,Correct,Clear,Correct,Medium,,R2
+Q148,148,"Kiểm tra HTTP 404/500, thuộc tính nào hay dùng?",response.type,response.json,response.url,response.ok,D,response.ok,28,medium,Correct,Clear,Correct,Easy,,R2
+Q149,149,"Kiểm tra HTTP 404/500, thuộc tính nào hay dùng?",response.ok,response.json,response.url,response.type,A,response.ok,28,medium,Correct,Clear,Correct,Easy,Bản song song của Q148.,R2
+Q150,150,"Gọi response.json() nhưng quên await/then, nhận được?",Object JSON,Promise,Error ngay,String,B,Promise,28,hard,Correct,Clear,Correct,Medium,Bản song song của Q147.,R2

@@ -1,0 +1,19 @@
+{
+  "schema": "pds-extension-source-freeze-v1",
+  "source_sha256": {
+    "archive.py": "5324c0d7d1630aeda8dfd7fddcf15afd5be105ed4d4f863e0863b92bf847e4c5",
+    "analysis.py": "1110011cc21f8d58694b119677cc908ccbe05fa2a7120bcff64b4251822be984",
+    "bootstrap.py": "07d1d29614eebd6711bc8eeeb4c29a95556a9eff9ab91014f95de0d14ea26902",
+    "producer.py": "bfcb40279aeb7924cf15f8cbb0fc8cf1e1e6779373e91b85bf24aa8c9a8160a2",
+    "runner.py": "bf6e707afa271f08291238ec849fda136fd047c9d57178c79c933debe1f45ad1",
+    "schedule.py": "3f3c1b808c411c7dd35272ca922b899b5af484986fb4034b74ea4b046875470a",
+    "selection.py": "bcaa54c974459297222cc030c8040788a5c3614407a4d8e9ab23beb63cb51b9b",
+    "weighted_policy.py": "bffd5bda8b6566ff64ccaaee70d1844b11921f5e75159e849f98b1ab2c518c0d",
+    "PROTOCOL_CANDIDATE.md": "f44625aa242e421afb06a305efb28d11152b851bba065dbfd50faa0db7fc5a2e"
+  },
+  "frozen_manifest_sha256": "cf311250a64ed9f61c7a5ca610fa47c5792ae28374ff41c69839ce26566f539f",
+  "original_graph_sha256": "baa46bb6dd54ac09a28dd5ea82d4745da86167a8433969bcc6d53b3a371b7769",
+  "validation_seed": 20261111,
+  "heldout_seed": 20261112,
+  "bootstrap_seed": 20261113
+}

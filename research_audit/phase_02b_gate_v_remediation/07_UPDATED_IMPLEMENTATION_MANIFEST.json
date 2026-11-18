@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "status": "GATE_V_REMEDIATION_READY_FOR_REVIEW",
+  "scope": "code remediation and synthetic fixture tests only; no Simulation V2 execution",
+  "source_audit_zip_sha256": "7f2d91fba9370e634b376565b3c926f0b311b0014dd18f9f6dcd0499a9a81e52",
+  "rereview_source_zip_sha256": "3b8157d4c4cbbc447240e9b47fa8e3098c302c032a48404a4861ac93ae4c98dc",
+  "independent_audit_markdown": "NOT_AVAILABLE_IN_SUPPLIED_ZIP",
+  "rereview_independent_audit_markdown": "NOT_AVAILABLE_IN_SUPPLIED_ZIP",
+  "runtime": {
+    "python": "3.12.10",
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "cross_version_bitwise_equivalence": "NOT_VERIFIED"
+  },
+  "verification": {
+    "fixture_tests": "32 passed, 0 failed (28 prior, 4 GV-07/GV-08)",
+    "compileall": "PASS",
+    "frozen_gate_f_hashes": "39 verified, 0 mismatch",
+    "original_graph_sha256": "baa46bb6dd54ac09a28dd5ea82d4745da86167a8433969bcc6d53b3a371b7769",
+    "simulation_v2_executed": false,
+    "research_learners_generated": false,
+    "research_graph_variants_generated": false,
+    "empirical_results_generated": false
+  },
+  "sha256": [
+    {
+      "path": "simulation_v2/contracts.py",
+      "sha256": "0645358271921024b0de1a7488ba466ac5cfb4da04eadd7f0ca2eaf10f1be495"
+    },
+    {
+      "path": "simulation_v2/learner.py",
+      "sha256": "c093d691d421b5a6b115c9b3bfee112651a974b5cfbeccf6c636594301b37e4a"
+    },
+    {
+      "path": "simulation_v2/policies.py",
+      "sha256": "61d5ce5409884bdc9e3afea339e4e7aead8299e985d3fade95ae5b3f237e1367"
+    },
+    {
+      "path": "simulation_v2/rng.py",
+      "sha256": "049ed5f63de5943411b0ee8b42097ad01181b45a1539eb3965f298c559650621"
+    },
+    {
+      "path": "simulation_v2/statistics.py",
+      "sha256": "abc640c2e8fa9402b826e03321e923e4e41f7a2bbc1eb06b83d009c2ae737b65"
+    },
+    {
+      "path": "simulation_v2/tests/test_fixture.py",
+      "sha256": "a9c7405ba50ebec27ce486c20e6bf7b38b54d1f55fe292513b74432a33919e90"
+    },
+    {
+      "path": "research_audit/phase_02b_gate_v_remediation/00_REMEDIATION_SUMMARY.md",
+      "sha256": "ff251036492da1356a5a5cada970b7924c9c5854b02db2ff009c5c124fae2694"
+    },
+    {
+      "path": "research_audit/phase_02b_gate_v_remediation/01_GRAPH_ANCESTOR_FIX.md",
+      "sha256": "7f64f8eb22fbcc312fd8aca1174e2e56aa791993a9536cce8aa7c5fa3122dc69"
+    },
+    {
+      "path": "research_audit/phase_02b_gate_v_remediation/02_CELL_BINDING_FIX.md",
+      "sha256": "18511931e44637b800f4ba87c210edd7670beae970908de562f4a892c5f052d4"
+    },
+    {
+      "path": "research_audit/phase_02b_gate_v_remediation/03_BOOTSTRAP_PROVENANCE_FIX.md",
+      "sha256": "ef53470b79dcae267a6ad2edbd26edf36d9010faff53afd274e870c47e285e0a"
+    },
+    {
+      "path": "research_audit/phase_02b_gate_v_remediation/04_JOINT_RESAMPLING_FIX.md",
+      "sha256": "bca20a8018f903cf62ce512883b12205e908e35d3c7487500c5701d4e38aff05"
+    },
+    {
+      "path": "research_audit/phase_02b_gate_v_remediation/05_RNG_RECONCILIATION.md",
+      "sha256": "32ff5440678b1f36ca31474ba8ea409d9f2b61ff1cf370fa5d69abc4d8c07f24"
+    },
+    {
+      "path": "research_audit/phase_02b_gate_v_remediation/06_REGRESSION_TEST_REPORT.md",
+      "sha256": "875485431358eee5578ed039dca7bcfd13b400ff2c6de049bd70c67feadd07de"
+    },
+    {
+      "path": "research_audit/phase_02b_gate_v_remediation/08_GATE_V_REVIEW_READINESS.md",
+      "sha256": "01259f54d31257fd43ca0560593dcee4c6bf65664d1ed668748dacb032aa34b0"
+    },
+    {
+      "path": "research_audit/phase_02b_gate_v_remediation/09_GV07_GV08_TARGETED_REMEDIATION.md",
+      "sha256": "83a71b428a5f0b491fd2689506b2fb03c7e3ce10716377992488b3379771d6c7"
+    },
+    {
+      "path": "research_audit/phase_02b_gate_v_remediation/10_TARGETED_DISCREPANCY_REGISTER.md",
+      "sha256": "589a80b8bd6b41ae5059c5dc518340ec755170b15090e370d9c0fa12f2fb71ed"
+    }
+  ]
+}

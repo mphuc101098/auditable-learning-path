@@ -1,0 +1,4865 @@
+{
+  "case_count": 10,
+  "cases": [
+    {
+      "allowed_preference_for_empty_control": [
+        "TIE",
+        "NONE"
+      ],
+      "candidate_paths": [
+        {
+          "common_trace_sample": [],
+          "ordered_concepts": [],
+          "path_label": "Path A",
+          "path_length": 0
+        },
+        {
+          "common_trace_sample": [],
+          "ordered_concepts": [],
+          "path_label": "Path B",
+          "path_length": 0
+        },
+        {
+          "common_trace_sample": [],
+          "ordered_concepts": [],
+          "path_label": "Path C",
+          "path_length": 0
+        }
+      ],
+      "case_id": "SYN2-041",
+      "disclosure": "Controlled simulated learner profile; not a real learner outcome.",
+      "no_path_needed_response": "YES/NO",
+      "null_empty_path_control": true,
+      "root_gap_concept_ids": [],
+      "same_membership_across_paths": true,
+      "synthetic": true,
+      "weak_concepts": [],
+      "weak_threshold": "mastery < 0.50"
+    },
+    {
+      "allowed_preference_for_empty_control": null,
+      "candidate_paths": [
+        {
+          "common_trace_sample": [
+            {
+              "concept_id": "C03",
+              "concept_name": "Forms & input types",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C04",
+              "concept_name": "Accessibility basics",
+              "evidence_count": 4,
+              "mastery": 0.107223960298,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C05",
+              "concept_name": "Metadata & SEO basics",
+              "evidence_count": 4,
+              "mastery": 0.462978938713,
+              "position": 3,
+              "root_gap": true,
+              "weak": true
+            }
+          ],
+          "ordered_concepts": [
+            {
+              "concept_id": "C03",
+              "concept_name": "Forms & input types",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C04",
+              "concept_name": "Accessibility basics",
+              "evidence_count": 4,
+              "mastery": 0.107223960298,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C05",
+              "concept_name": "Metadata & SEO basics",
+              "evidence_count": 4,
+              "mastery": 0.462978938713,
+              "position": 3,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C06",
+              "concept_name": "HTML validation",
+              "evidence_count": 4,
+              "mastery": 0.107223960298,
+              "position": 4,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C08",
+              "concept_name": "Display & positioning",
+              "evidence_count": 5,
+              "mastery": 0.103459509673,
+              "position": 5,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C10",
+              "concept_name": "Grid layout",
+              "evidence_count": 5,
+              "mastery": 0.131952549629,
+              "position": 6,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C12",
+              "concept_name": "Specificity & cascade",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 7,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C16",
+              "concept_name": "Control flow",
+              "evidence_count": 5,
+              "mastery": 0.399904973121,
+              "position": 8,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C17",
+              "concept_name": "Functions & closures",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 9,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C18",
+              "concept_name": "Arrays & objects",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 10,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C19",
+              "concept_name": "Error handling",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 11,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C20",
+              "concept_name": "Modular JavaScript",
+              "evidence_count": 5,
+              "mastery": 0.207412501993,
+              "position": 12,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C21",
+              "concept_name": "DOM tree & traversal",
+              "evidence_count": 6,
+              "mastery": 0.399733237812,
+              "position": 13,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C23",
+              "concept_name": "Events & propagation",
+              "evidence_count": 7,
+              "mastery": 0.163035412872,
+              "position": 14,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C25",
+              "concept_name": "Call stack & event loop",
+              "evidence_count": 6,
+              "mastery": 0.118824394391,
+              "position": 15,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C26",
+              "concept_name": "Promises",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 16,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C27",
+              "concept_name": "async/await",
+              "evidence_count": 6,
+              "mastery": 0.114066901383,
+              "position": 17,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C28",
+              "concept_name": "Fetch API",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 18,
+              "root_gap": false,
+              "weak": true
+            }
+          ],
+          "path_label": "Path A",
+          "path_length": 18
+        },
+        {
+          "common_trace_sample": [
+            {
+              "concept_id": "C03",
+              "concept_name": "Forms & input types",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C04",
+              "concept_name": "Accessibility basics",
+              "evidence_count": 4,
+              "mastery": 0.107223960298,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C06",
+              "concept_name": "HTML validation",
+              "evidence_count": 4,
+              "mastery": 0.107223960298,
+              "position": 3,
+              "root_gap": true,
+              "weak": true
+            }
+          ],
+          "ordered_concepts": [
+            {
+              "concept_id": "C03",
+              "concept_name": "Forms & input types",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C04",
+              "concept_name": "Accessibility basics",
+              "evidence_count": 4,
+              "mastery": 0.107223960298,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C06",
+              "concept_name": "HTML validation",
+              "evidence_count": 4,
+              "mastery": 0.107223960298,
+              "position": 3,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C08",
+              "concept_name": "Display & positioning",
+              "evidence_count": 5,
+              "mastery": 0.103459509673,
+              "position": 4,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C10",
+              "concept_name": "Grid layout",
+              "evidence_count": 5,
+              "mastery": 0.131952549629,
+              "position": 5,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C18",
+              "concept_name": "Arrays & objects",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 6,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C12",
+              "concept_name": "Specificity & cascade",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 7,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C16",
+              "concept_name": "Control flow",
+              "evidence_count": 5,
+              "mastery": 0.399904973121,
+              "position": 8,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C17",
+              "concept_name": "Functions & closures",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 9,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C25",
+              "concept_name": "Call stack & event loop",
+              "evidence_count": 6,
+              "mastery": 0.118824394391,
+              "position": 10,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C26",
+              "concept_name": "Promises",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 11,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C27",
+              "concept_name": "async/await",
+              "evidence_count": 6,
+              "mastery": 0.114066901383,
+              "position": 12,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C19",
+              "concept_name": "Error handling",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 13,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C28",
+              "concept_name": "Fetch API",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 14,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C20",
+              "concept_name": "Modular JavaScript",
+              "evidence_count": 5,
+              "mastery": 0.207412501993,
+              "position": 15,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C21",
+              "concept_name": "DOM tree & traversal",
+              "evidence_count": 6,
+              "mastery": 0.399733237812,
+              "position": 16,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C23",
+              "concept_name": "Events & propagation",
+              "evidence_count": 7,
+              "mastery": 0.163035412872,
+              "position": 17,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C05",
+              "concept_name": "Metadata & SEO basics",
+              "evidence_count": 4,
+              "mastery": 0.462978938713,
+              "position": 18,
+              "root_gap": true,
+              "weak": true
+            }
+          ],
+          "path_label": "Path B",
+          "path_length": 18
+        },
+        {
+          "common_trace_sample": [
+            {
+              "concept_id": "C12",
+              "concept_name": "Specificity & cascade",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C17",
+              "concept_name": "Functions & closures",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C26",
+              "concept_name": "Promises",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 3,
+              "root_gap": false,
+              "weak": true
+            }
+          ],
+          "ordered_concepts": [
+            {
+              "concept_id": "C12",
+              "concept_name": "Specificity & cascade",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C17",
+              "concept_name": "Functions & closures",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C26",
+              "concept_name": "Promises",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 3,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C03",
+              "concept_name": "Forms & input types",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 4,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C18",
+              "concept_name": "Arrays & objects",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 5,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C19",
+              "concept_name": "Error handling",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 6,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C28",
+              "concept_name": "Fetch API",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 7,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C08",
+              "concept_name": "Display & positioning",
+              "evidence_count": 5,
+              "mastery": 0.103459509673,
+              "position": 8,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C04",
+              "concept_name": "Accessibility basics",
+              "evidence_count": 4,
+              "mastery": 0.107223960298,
+              "position": 9,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C06",
+              "concept_name": "HTML validation",
+              "evidence_count": 4,
+              "mastery": 0.107223960298,
+              "position": 10,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C27",
+              "concept_name": "async/await",
+              "evidence_count": 6,
+              "mastery": 0.114066901383,
+              "position": 11,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C25",
+              "concept_name": "Call stack & event loop",
+              "evidence_count": 6,
+              "mastery": 0.118824394391,
+              "position": 12,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C10",
+              "concept_name": "Grid layout",
+              "evidence_count": 5,
+              "mastery": 0.131952549629,
+              "position": 13,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C23",
+              "concept_name": "Events & propagation",
+              "evidence_count": 7,
+              "mastery": 0.163035412872,
+              "position": 14,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C20",
+              "concept_name": "Modular JavaScript",
+              "evidence_count": 5,
+              "mastery": 0.207412501993,
+              "position": 15,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C21",
+              "concept_name": "DOM tree & traversal",
+              "evidence_count": 6,
+              "mastery": 0.399733237812,
+              "position": 16,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C16",
+              "concept_name": "Control flow",
+              "evidence_count": 5,
+              "mastery": 0.399904973121,
+              "position": 17,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C05",
+              "concept_name": "Metadata & SEO basics",
+              "evidence_count": 4,
+              "mastery": 0.462978938713,
+              "position": 18,
+              "root_gap": true,
+              "weak": true
+            }
+          ],
+          "path_label": "Path C",
+          "path_length": 18
+        }
+      ],
+      "case_id": "SYN2-065",
+      "disclosure": "Controlled simulated learner profile; not a real learner outcome.",
+      "no_path_needed_response": null,
+      "null_empty_path_control": false,
+      "root_gap_concept_ids": [
+        "C03",
+        "C05",
+        "C06",
+        "C08",
+        "C12",
+        "C16",
+        "C18",
+        "C21"
+      ],
+      "same_membership_across_paths": true,
+      "synthetic": true,
+      "weak_concepts": [
+        {
+          "concept_id": "C03",
+          "concept_name": "Forms & input types",
+          "evidence_count": 5,
+          "mastery": 0.102869498966,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C04",
+          "concept_name": "Accessibility basics",
+          "evidence_count": 4,
+          "mastery": 0.107223960298,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C05",
+          "concept_name": "Metadata & SEO basics",
+          "evidence_count": 4,
+          "mastery": 0.462978938713,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C06",
+          "concept_name": "HTML validation",
+          "evidence_count": 4,
+          "mastery": 0.107223960298,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C08",
+          "concept_name": "Display & positioning",
+          "evidence_count": 5,
+          "mastery": 0.103459509673,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C10",
+          "concept_name": "Grid layout",
+          "evidence_count": 5,
+          "mastery": 0.131952549629,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C12",
+          "concept_name": "Specificity & cascade",
+          "evidence_count": 7,
+          "mastery": 0.102857376001,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C16",
+          "concept_name": "Control flow",
+          "evidence_count": 5,
+          "mastery": 0.399904973121,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C17",
+          "concept_name": "Functions & closures",
+          "evidence_count": 7,
+          "mastery": 0.102857376001,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C18",
+          "concept_name": "Arrays & objects",
+          "evidence_count": 5,
+          "mastery": 0.102869498966,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C19",
+          "concept_name": "Error handling",
+          "evidence_count": 5,
+          "mastery": 0.102869498966,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C20",
+          "concept_name": "Modular JavaScript",
+          "evidence_count": 5,
+          "mastery": 0.207412501993,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C21",
+          "concept_name": "DOM tree & traversal",
+          "evidence_count": 6,
+          "mastery": 0.399733237812,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C23",
+          "concept_name": "Events & propagation",
+          "evidence_count": 7,
+          "mastery": 0.163035412872,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C25",
+          "concept_name": "Call stack & event loop",
+          "evidence_count": 6,
+          "mastery": 0.118824394391,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C26",
+          "concept_name": "Promises",
+          "evidence_count": 7,
+          "mastery": 0.102857376001,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C27",
+          "concept_name": "async/await",
+          "evidence_count": 6,
+          "mastery": 0.114066901383,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C28",
+          "concept_name": "Fetch API",
+          "evidence_count": 5,
+          "mastery": 0.102869498966,
+          "root_gap": false
+        }
+      ],
+      "weak_threshold": "mastery < 0.50"
+    },
+    {
+      "allowed_preference_for_empty_control": null,
+      "candidate_paths": [
+        {
+          "common_trace_sample": [
+            {
+              "concept_id": "C19",
+              "concept_name": "Error handling",
+              "evidence_count": 5,
+              "mastery": 0.207412501993,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C28",
+              "concept_name": "Fetch API",
+              "evidence_count": 5,
+              "mastery": 0.125139251049,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C09",
+              "concept_name": "Flexbox",
+              "evidence_count": 7,
+              "mastery": 0.173313193018,
+              "position": 3,
+              "root_gap": true,
+              "weak": true
+            }
+          ],
+          "ordered_concepts": [
+            {
+              "concept_id": "C19",
+              "concept_name": "Error handling",
+              "evidence_count": 5,
+              "mastery": 0.207412501993,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C28",
+              "concept_name": "Fetch API",
+              "evidence_count": 5,
+              "mastery": 0.125139251049,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C09",
+              "concept_name": "Flexbox",
+              "evidence_count": 7,
+              "mastery": 0.173313193018,
+              "position": 3,
+              "root_gap": true,
+              "weak": true
+            }
+          ],
+          "path_label": "Path A",
+          "path_length": 3
+        },
+        {
+          "common_trace_sample": [
+            {
+              "concept_id": "C28",
+              "concept_name": "Fetch API",
+              "evidence_count": 5,
+              "mastery": 0.125139251049,
+              "position": 1,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C09",
+              "concept_name": "Flexbox",
+              "evidence_count": 7,
+              "mastery": 0.173313193018,
+              "position": 2,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C19",
+              "concept_name": "Error handling",
+              "evidence_count": 5,
+              "mastery": 0.207412501993,
+              "position": 3,
+              "root_gap": true,
+              "weak": true
+            }
+          ],
+          "ordered_concepts": [
+            {
+              "concept_id": "C28",
+              "concept_name": "Fetch API",
+              "evidence_count": 5,
+              "mastery": 0.125139251049,
+              "position": 1,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C09",
+              "concept_name": "Flexbox",
+              "evidence_count": 7,
+              "mastery": 0.173313193018,
+              "position": 2,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C19",
+              "concept_name": "Error handling",
+              "evidence_count": 5,
+              "mastery": 0.207412501993,
+              "position": 3,
+              "root_gap": true,
+              "weak": true
+            }
+          ],
+          "path_label": "Path B",
+          "path_length": 3
+        },
+        {
+          "common_trace_sample": [
+            {
+              "concept_id": "C09",
+              "concept_name": "Flexbox",
+              "evidence_count": 7,
+              "mastery": 0.173313193018,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C19",
+              "concept_name": "Error handling",
+              "evidence_count": 5,
+              "mastery": 0.207412501993,
+              "position": 2,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C28",
+              "concept_name": "Fetch API",
+              "evidence_count": 5,
+              "mastery": 0.125139251049,
+              "position": 3,
+              "root_gap": false,
+              "weak": true
+            }
+          ],
+          "ordered_concepts": [
+            {
+              "concept_id": "C09",
+              "concept_name": "Flexbox",
+              "evidence_count": 7,
+              "mastery": 0.173313193018,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C19",
+              "concept_name": "Error handling",
+              "evidence_count": 5,
+              "mastery": 0.207412501993,
+              "position": 2,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C28",
+              "concept_name": "Fetch API",
+              "evidence_count": 5,
+              "mastery": 0.125139251049,
+              "position": 3,
+              "root_gap": false,
+              "weak": true
+            }
+          ],
+          "path_label": "Path C",
+          "path_length": 3
+        }
+      ],
+      "case_id": "SYN2-005",
+      "disclosure": "Controlled simulated learner profile; not a real learner outcome.",
+      "no_path_needed_response": null,
+      "null_empty_path_control": false,
+      "root_gap_concept_ids": [
+        "C09",
+        "C19"
+      ],
+      "same_membership_across_paths": true,
+      "synthetic": true,
+      "weak_concepts": [
+        {
+          "concept_id": "C09",
+          "concept_name": "Flexbox",
+          "evidence_count": 7,
+          "mastery": 0.173313193018,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C19",
+          "concept_name": "Error handling",
+          "evidence_count": 5,
+          "mastery": 0.207412501993,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C28",
+          "concept_name": "Fetch API",
+          "evidence_count": 5,
+          "mastery": 0.125139251049,
+          "root_gap": false
+        }
+      ],
+      "weak_threshold": "mastery < 0.50"
+    },
+    {
+      "allowed_preference_for_empty_control": null,
+      "candidate_paths": [
+        {
+          "common_trace_sample": [
+            {
+              "concept_id": "C01",
+              "concept_name": "HTML document structure",
+              "evidence_count": 4,
+              "mastery": 0.102947087551,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C02",
+              "concept_name": "Semantic elements",
+              "evidence_count": 5,
+              "mastery": 0.42435322228,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C03",
+              "concept_name": "Forms & input types",
+              "evidence_count": 5,
+              "mastery": 0.399904973121,
+              "position": 3,
+              "root_gap": false,
+              "weak": true
+            }
+          ],
+          "ordered_concepts": [
+            {
+              "concept_id": "C01",
+              "concept_name": "HTML document structure",
+              "evidence_count": 4,
+              "mastery": 0.102947087551,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C02",
+              "concept_name": "Semantic elements",
+              "evidence_count": 5,
+              "mastery": 0.42435322228,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C03",
+              "concept_name": "Forms & input types",
+              "evidence_count": 5,
+              "mastery": 0.399904973121,
+              "position": 3,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C04",
+              "concept_name": "Accessibility basics",
+              "evidence_count": 4,
+              "mastery": 0.107223960298,
+              "position": 4,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C05",
+              "concept_name": "Metadata & SEO basics",
+              "evidence_count": 4,
+              "mastery": 0.102947087551,
+              "position": 5,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C07",
+              "concept_name": "Box model",
+              "evidence_count": 5,
+              "mastery": 0.399904973121,
+              "position": 6,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C08",
+              "concept_name": "Display & positioning",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 7,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C09",
+              "concept_name": "Flexbox",
+              "evidence_count": 7,
+              "mastery": 0.104013885778,
+              "position": 8,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C10",
+              "concept_name": "Grid layout",
+              "evidence_count": 5,
+              "mastery": 0.399904973121,
+              "position": 9,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C11",
+              "concept_name": "Responsive design",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 10,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C12",
+              "concept_name": "Specificity & cascade",
+              "evidence_count": 7,
+              "mastery": 0.103023450702,
+              "position": 11,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C13",
+              "concept_name": "CSS units & sizing",
+              "evidence_count": 6,
+              "mastery": 0.103076137349,
+              "position": 12,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C14",
+              "concept_name": "Variables & scope",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 13,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C15",
+              "concept_name": "Data types & coercion",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 14,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C16",
+              "concept_name": "Control flow",
+              "evidence_count": 5,
+              "mastery": 0.409266538246,
+              "position": 15,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C17",
+              "concept_name": "Functions & closures",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 16,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C18",
+              "concept_name": "Arrays & objects",
+              "evidence_count": 5,
+              "mastery": 0.111587043263,
+              "position": 17,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C19",
+              "concept_name": "Error handling",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 18,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C20",
+              "concept_name": "Modular JavaScript",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 19,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C21",
+              "concept_name": "DOM tree & traversal",
+              "evidence_count": 6,
+              "mastery": 0.10406645614,
+              "position": 20,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C22",
+              "concept_name": "DOM manipulation",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 21,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C23",
+              "concept_name": "Events & propagation",
+              "evidence_count": 7,
+              "mastery": 0.104013885778,
+              "position": 22,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C24",
+              "concept_name": "Browser APIs basics",
+              "evidence_count": 3,
+              "mastery": 0.103511528222,
+              "position": 23,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C25",
+              "concept_name": "Call stack & event loop",
+              "evidence_count": 6,
+              "mastery": 0.102858840145,
+              "position": 24,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C26",
+              "concept_name": "Promises",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 25,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C27",
+              "concept_name": "async/await",
+              "evidence_count": 6,
+              "mastery": 0.10406645614,
+              "position": 26,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C28",
+              "concept_name": "Fetch API",
+              "evidence_count": 5,
+              "mastery": 0.104448982528,
+              "position": 27,
+              "root_gap": false,
+              "weak": true
+            }
+          ],
+          "path_label": "Path A",
+          "path_length": 27
+        },
+        {
+          "common_trace_sample": [
+            {
+              "concept_id": "C14",
+              "concept_name": "Variables & scope",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C18",
+              "concept_name": "Arrays & objects",
+              "evidence_count": 5,
+              "mastery": 0.111587043263,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C15",
+              "concept_name": "Data types & coercion",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 3,
+              "root_gap": true,
+              "weak": true
+            }
+          ],
+          "ordered_concepts": [
+            {
+              "concept_id": "C14",
+              "concept_name": "Variables & scope",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C18",
+              "concept_name": "Arrays & objects",
+              "evidence_count": 5,
+              "mastery": 0.111587043263,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C15",
+              "concept_name": "Data types & coercion",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 3,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C16",
+              "concept_name": "Control flow",
+              "evidence_count": 5,
+              "mastery": 0.409266538246,
+              "position": 4,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C17",
+              "concept_name": "Functions & closures",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 5,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C25",
+              "concept_name": "Call stack & event loop",
+              "evidence_count": 6,
+              "mastery": 0.102858840145,
+              "position": 6,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C26",
+              "concept_name": "Promises",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 7,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C20",
+              "concept_name": "Modular JavaScript",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 8,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C27",
+              "concept_name": "async/await",
+              "evidence_count": 6,
+              "mastery": 0.10406645614,
+              "position": 9,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C19",
+              "concept_name": "Error handling",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 10,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C28",
+              "concept_name": "Fetch API",
+              "evidence_count": 5,
+              "mastery": 0.104448982528,
+              "position": 11,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C01",
+              "concept_name": "HTML document structure",
+              "evidence_count": 4,
+              "mastery": 0.102947087551,
+              "position": 12,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C05",
+              "concept_name": "Metadata & SEO basics",
+              "evidence_count": 4,
+              "mastery": 0.102947087551,
+              "position": 13,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C03",
+              "concept_name": "Forms & input types",
+              "evidence_count": 5,
+              "mastery": 0.399904973121,
+              "position": 14,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C12",
+              "concept_name": "Specificity & cascade",
+              "evidence_count": 7,
+              "mastery": 0.103023450702,
+              "position": 15,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C21",
+              "concept_name": "DOM tree & traversal",
+              "evidence_count": 6,
+              "mastery": 0.10406645614,
+              "position": 16,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C22",
+              "concept_name": "DOM manipulation",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 17,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C24",
+              "concept_name": "Browser APIs basics",
+              "evidence_count": 3,
+              "mastery": 0.103511528222,
+              "position": 18,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C23",
+              "concept_name": "Events & propagation",
+              "evidence_count": 7,
+              "mastery": 0.104013885778,
+              "position": 19,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C02",
+              "concept_name": "Semantic elements",
+              "evidence_count": 5,
+              "mastery": 0.42435322228,
+              "position": 20,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C04",
+              "concept_name": "Accessibility basics",
+              "evidence_count": 4,
+              "mastery": 0.107223960298,
+              "position": 21,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C07",
+              "concept_name": "Box model",
+              "evidence_count": 5,
+              "mastery": 0.399904973121,
+              "position": 22,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C08",
+              "concept_name": "Display & positioning",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 23,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C09",
+              "concept_name": "Flexbox",
+              "evidence_count": 7,
+              "mastery": 0.104013885778,
+              "position": 24,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C13",
+              "concept_name": "CSS units & sizing",
+              "evidence_count": 6,
+              "mastery": 0.103076137349,
+              "position": 25,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C10",
+              "concept_name": "Grid layout",
+              "evidence_count": 5,
+              "mastery": 0.399904973121,
+              "position": 26,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C11",
+              "concept_name": "Responsive design",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 27,
+              "root_gap": false,
+              "weak": true
+            }
+          ],
+          "path_label": "Path B",
+          "path_length": 27
+        },
+        {
+          "common_trace_sample": [
+            {
+              "concept_id": "C17",
+              "concept_name": "Functions & closures",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 1,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C26",
+              "concept_name": "Promises",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C25",
+              "concept_name": "Call stack & event loop",
+              "evidence_count": 6,
+              "mastery": 0.102858840145,
+              "position": 3,
+              "root_gap": false,
+              "weak": true
+            }
+          ],
+          "ordered_concepts": [
+            {
+              "concept_id": "C17",
+              "concept_name": "Functions & closures",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 1,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C26",
+              "concept_name": "Promises",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C25",
+              "concept_name": "Call stack & event loop",
+              "evidence_count": 6,
+              "mastery": 0.102858840145,
+              "position": 3,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C08",
+              "concept_name": "Display & positioning",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 4,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C11",
+              "concept_name": "Responsive design",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 5,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C14",
+              "concept_name": "Variables & scope",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 6,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C15",
+              "concept_name": "Data types & coercion",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 7,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C19",
+              "concept_name": "Error handling",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 8,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C20",
+              "concept_name": "Modular JavaScript",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 9,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C22",
+              "concept_name": "DOM manipulation",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 10,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C01",
+              "concept_name": "HTML document structure",
+              "evidence_count": 4,
+              "mastery": 0.102947087551,
+              "position": 11,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C05",
+              "concept_name": "Metadata & SEO basics",
+              "evidence_count": 4,
+              "mastery": 0.102947087551,
+              "position": 12,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C12",
+              "concept_name": "Specificity & cascade",
+              "evidence_count": 7,
+              "mastery": 0.103023450702,
+              "position": 13,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C13",
+              "concept_name": "CSS units & sizing",
+              "evidence_count": 6,
+              "mastery": 0.103076137349,
+              "position": 14,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C24",
+              "concept_name": "Browser APIs basics",
+              "evidence_count": 3,
+              "mastery": 0.103511528222,
+              "position": 15,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C09",
+              "concept_name": "Flexbox",
+              "evidence_count": 7,
+              "mastery": 0.104013885778,
+              "position": 16,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C23",
+              "concept_name": "Events & propagation",
+              "evidence_count": 7,
+              "mastery": 0.104013885778,
+              "position": 17,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C21",
+              "concept_name": "DOM tree & traversal",
+              "evidence_count": 6,
+              "mastery": 0.10406645614,
+              "position": 18,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C27",
+              "concept_name": "async/await",
+              "evidence_count": 6,
+              "mastery": 0.10406645614,
+              "position": 19,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C28",
+              "concept_name": "Fetch API",
+              "evidence_count": 5,
+              "mastery": 0.104448982528,
+              "position": 20,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C04",
+              "concept_name": "Accessibility basics",
+              "evidence_count": 4,
+              "mastery": 0.107223960298,
+              "position": 21,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C18",
+              "concept_name": "Arrays & objects",
+              "evidence_count": 5,
+              "mastery": 0.111587043263,
+              "position": 22,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C03",
+              "concept_name": "Forms & input types",
+              "evidence_count": 5,
+              "mastery": 0.399904973121,
+              "position": 23,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C07",
+              "concept_name": "Box model",
+              "evidence_count": 5,
+              "mastery": 0.399904973121,
+              "position": 24,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C10",
+              "concept_name": "Grid layout",
+              "evidence_count": 5,
+              "mastery": 0.399904973121,
+              "position": 25,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C16",
+              "concept_name": "Control flow",
+              "evidence_count": 5,
+              "mastery": 0.409266538246,
+              "position": 26,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C02",
+              "concept_name": "Semantic elements",
+              "evidence_count": 5,
+              "mastery": 0.42435322228,
+              "position": 27,
+              "root_gap": false,
+              "weak": true
+            }
+          ],
+          "path_label": "Path C",
+          "path_length": 27
+        }
+      ],
+      "case_id": "SYN2-095",
+      "disclosure": "Controlled simulated learner profile; not a real learner outcome.",
+      "no_path_needed_response": null,
+      "null_empty_path_control": false,
+      "root_gap_concept_ids": [
+        "C01",
+        "C07",
+        "C12",
+        "C14",
+        "C15",
+        "C21"
+      ],
+      "same_membership_across_paths": true,
+      "synthetic": true,
+      "weak_concepts": [
+        {
+          "concept_id": "C01",
+          "concept_name": "HTML document structure",
+          "evidence_count": 4,
+          "mastery": 0.102947087551,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C02",
+          "concept_name": "Semantic elements",
+          "evidence_count": 5,
+          "mastery": 0.42435322228,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C03",
+          "concept_name": "Forms & input types",
+          "evidence_count": 5,
+          "mastery": 0.399904973121,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C04",
+          "concept_name": "Accessibility basics",
+          "evidence_count": 4,
+          "mastery": 0.107223960298,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C05",
+          "concept_name": "Metadata & SEO basics",
+          "evidence_count": 4,
+          "mastery": 0.102947087551,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C07",
+          "concept_name": "Box model",
+          "evidence_count": 5,
+          "mastery": 0.399904973121,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C08",
+          "concept_name": "Display & positioning",
+          "evidence_count": 5,
+          "mastery": 0.102869498966,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C09",
+          "concept_name": "Flexbox",
+          "evidence_count": 7,
+          "mastery": 0.104013885778,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C10",
+          "concept_name": "Grid layout",
+          "evidence_count": 5,
+          "mastery": 0.399904973121,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C11",
+          "concept_name": "Responsive design",
+          "evidence_count": 5,
+          "mastery": 0.102869498966,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C12",
+          "concept_name": "Specificity & cascade",
+          "evidence_count": 7,
+          "mastery": 0.103023450702,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C13",
+          "concept_name": "CSS units & sizing",
+          "evidence_count": 6,
+          "mastery": 0.103076137349,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C14",
+          "concept_name": "Variables & scope",
+          "evidence_count": 5,
+          "mastery": 0.102869498966,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C15",
+          "concept_name": "Data types & coercion",
+          "evidence_count": 5,
+          "mastery": 0.102869498966,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C16",
+          "concept_name": "Control flow",
+          "evidence_count": 5,
+          "mastery": 0.409266538246,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C17",
+          "concept_name": "Functions & closures",
+          "evidence_count": 7,
+          "mastery": 0.102857376001,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C18",
+          "concept_name": "Arrays & objects",
+          "evidence_count": 5,
+          "mastery": 0.111587043263,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C19",
+          "concept_name": "Error handling",
+          "evidence_count": 5,
+          "mastery": 0.102869498966,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C20",
+          "concept_name": "Modular JavaScript",
+          "evidence_count": 5,
+          "mastery": 0.102869498966,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C21",
+          "concept_name": "DOM tree & traversal",
+          "evidence_count": 6,
+          "mastery": 0.10406645614,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C22",
+          "concept_name": "DOM manipulation",
+          "evidence_count": 5,
+          "mastery": 0.102869498966,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C23",
+          "concept_name": "Events & propagation",
+          "evidence_count": 7,
+          "mastery": 0.104013885778,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C24",
+          "concept_name": "Browser APIs basics",
+          "evidence_count": 3,
+          "mastery": 0.103511528222,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C25",
+          "concept_name": "Call stack & event loop",
+          "evidence_count": 6,
+          "mastery": 0.102858840145,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C26",
+          "concept_name": "Promises",
+          "evidence_count": 7,
+          "mastery": 0.102857376001,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C27",
+          "concept_name": "async/await",
+          "evidence_count": 6,
+          "mastery": 0.10406645614,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C28",
+          "concept_name": "Fetch API",
+          "evidence_count": 5,
+          "mastery": 0.104448982528,
+          "root_gap": false
+        }
+      ],
+      "weak_threshold": "mastery < 0.50"
+    },
+    {
+      "allowed_preference_for_empty_control": null,
+      "candidate_paths": [
+        {
+          "common_trace_sample": [
+            {
+              "concept_id": "C14",
+              "concept_name": "Variables & scope",
+              "evidence_count": 5,
+              "mastery": 0.125139251049,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C10",
+              "concept_name": "Grid layout",
+              "evidence_count": 5,
+              "mastery": 0.160310703264,
+              "position": 2,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C15",
+              "concept_name": "Data types & coercion",
+              "evidence_count": 5,
+              "mastery": 0.164142610436,
+              "position": 3,
+              "root_gap": true,
+              "weak": true
+            }
+          ],
+          "ordered_concepts": [
+            {
+              "concept_id": "C14",
+              "concept_name": "Variables & scope",
+              "evidence_count": 5,
+              "mastery": 0.125139251049,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C10",
+              "concept_name": "Grid layout",
+              "evidence_count": 5,
+              "mastery": 0.160310703264,
+              "position": 2,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C15",
+              "concept_name": "Data types & coercion",
+              "evidence_count": 5,
+              "mastery": 0.164142610436,
+              "position": 3,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C13",
+              "concept_name": "CSS units & sizing",
+              "evidence_count": 6,
+              "mastery": 0.166778869699,
+              "position": 4,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C05",
+              "concept_name": "Metadata & SEO basics",
+              "evidence_count": 4,
+              "mastery": 0.243183518159,
+              "position": 5,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C09",
+              "concept_name": "Flexbox",
+              "evidence_count": 7,
+              "mastery": 0.368323618041,
+              "position": 6,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C19",
+              "concept_name": "Error handling",
+              "evidence_count": 5,
+              "mastery": 0.368954489925,
+              "position": 7,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C04",
+              "concept_name": "Accessibility basics",
+              "evidence_count": 4,
+              "mastery": 0.401152250655,
+              "position": 8,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C01",
+              "concept_name": "HTML document structure",
+              "evidence_count": 4,
+              "mastery": 0.415074597832,
+              "position": 9,
+              "root_gap": true,
+              "weak": true
+            }
+          ],
+          "path_label": "Path A",
+          "path_length": 9
+        },
+        {
+          "common_trace_sample": [
+            {
+              "concept_id": "C01",
+              "concept_name": "HTML document structure",
+              "evidence_count": 4,
+              "mastery": 0.415074597832,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C04",
+              "concept_name": "Accessibility basics",
+              "evidence_count": 4,
+              "mastery": 0.401152250655,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C05",
+              "concept_name": "Metadata & SEO basics",
+              "evidence_count": 4,
+              "mastery": 0.243183518159,
+              "position": 3,
+              "root_gap": false,
+              "weak": true
+            }
+          ],
+          "ordered_concepts": [
+            {
+              "concept_id": "C01",
+              "concept_name": "HTML document structure",
+              "evidence_count": 4,
+              "mastery": 0.415074597832,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C04",
+              "concept_name": "Accessibility basics",
+              "evidence_count": 4,
+              "mastery": 0.401152250655,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C05",
+              "concept_name": "Metadata & SEO basics",
+              "evidence_count": 4,
+              "mastery": 0.243183518159,
+              "position": 3,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C09",
+              "concept_name": "Flexbox",
+              "evidence_count": 7,
+              "mastery": 0.368323618041,
+              "position": 4,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C10",
+              "concept_name": "Grid layout",
+              "evidence_count": 5,
+              "mastery": 0.160310703264,
+              "position": 5,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C13",
+              "concept_name": "CSS units & sizing",
+              "evidence_count": 6,
+              "mastery": 0.166778869699,
+              "position": 6,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C14",
+              "concept_name": "Variables & scope",
+              "evidence_count": 5,
+              "mastery": 0.125139251049,
+              "position": 7,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C15",
+              "concept_name": "Data types & coercion",
+              "evidence_count": 5,
+              "mastery": 0.164142610436,
+              "position": 8,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C19",
+              "concept_name": "Error handling",
+              "evidence_count": 5,
+              "mastery": 0.368954489925,
+              "position": 9,
+              "root_gap": false,
+              "weak": true
+            }
+          ],
+          "path_label": "Path B",
+          "path_length": 9
+        },
+        {
+          "common_trace_sample": [
+            {
+              "concept_id": "C14",
+              "concept_name": "Variables & scope",
+              "evidence_count": 5,
+              "mastery": 0.125139251049,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C10",
+              "concept_name": "Grid layout",
+              "evidence_count": 5,
+              "mastery": 0.160310703264,
+              "position": 2,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C13",
+              "concept_name": "CSS units & sizing",
+              "evidence_count": 6,
+              "mastery": 0.166778869699,
+              "position": 3,
+              "root_gap": true,
+              "weak": true
+            }
+          ],
+          "ordered_concepts": [
+            {
+              "concept_id": "C14",
+              "concept_name": "Variables & scope",
+              "evidence_count": 5,
+              "mastery": 0.125139251049,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C10",
+              "concept_name": "Grid layout",
+              "evidence_count": 5,
+              "mastery": 0.160310703264,
+              "position": 2,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C13",
+              "concept_name": "CSS units & sizing",
+              "evidence_count": 6,
+              "mastery": 0.166778869699,
+              "position": 3,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C15",
+              "concept_name": "Data types & coercion",
+              "evidence_count": 5,
+              "mastery": 0.164142610436,
+              "position": 4,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C19",
+              "concept_name": "Error handling",
+              "evidence_count": 5,
+              "mastery": 0.368954489925,
+              "position": 5,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C09",
+              "concept_name": "Flexbox",
+              "evidence_count": 7,
+              "mastery": 0.368323618041,
+              "position": 6,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C01",
+              "concept_name": "HTML document structure",
+              "evidence_count": 4,
+              "mastery": 0.415074597832,
+              "position": 7,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C05",
+              "concept_name": "Metadata & SEO basics",
+              "evidence_count": 4,
+              "mastery": 0.243183518159,
+              "position": 8,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C04",
+              "concept_name": "Accessibility basics",
+              "evidence_count": 4,
+              "mastery": 0.401152250655,
+              "position": 9,
+              "root_gap": false,
+              "weak": true
+            }
+          ],
+          "path_label": "Path C",
+          "path_length": 9
+        }
+      ],
+      "case_id": "SYN2-031",
+      "disclosure": "Controlled simulated learner profile; not a real learner outcome.",
+      "no_path_needed_response": null,
+      "null_empty_path_control": false,
+      "root_gap_concept_ids": [
+        "C01",
+        "C09",
+        "C10",
+        "C13",
+        "C14",
+        "C15"
+      ],
+      "same_membership_across_paths": true,
+      "synthetic": true,
+      "weak_concepts": [
+        {
+          "concept_id": "C01",
+          "concept_name": "HTML document structure",
+          "evidence_count": 4,
+          "mastery": 0.415074597832,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C04",
+          "concept_name": "Accessibility basics",
+          "evidence_count": 4,
+          "mastery": 0.401152250655,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C05",
+          "concept_name": "Metadata & SEO basics",
+          "evidence_count": 4,
+          "mastery": 0.243183518159,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C09",
+          "concept_name": "Flexbox",
+          "evidence_count": 7,
+          "mastery": 0.368323618041,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C10",
+          "concept_name": "Grid layout",
+          "evidence_count": 5,
+          "mastery": 0.160310703264,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C13",
+          "concept_name": "CSS units & sizing",
+          "evidence_count": 6,
+          "mastery": 0.166778869699,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C14",
+          "concept_name": "Variables & scope",
+          "evidence_count": 5,
+          "mastery": 0.125139251049,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C15",
+          "concept_name": "Data types & coercion",
+          "evidence_count": 5,
+          "mastery": 0.164142610436,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C19",
+          "concept_name": "Error handling",
+          "evidence_count": 5,
+          "mastery": 0.368954489925,
+          "root_gap": false
+        }
+      ],
+      "weak_threshold": "mastery < 0.50"
+    },
+    {
+      "allowed_preference_for_empty_control": null,
+      "candidate_paths": [
+        {
+          "common_trace_sample": [
+            {
+              "concept_id": "C01",
+              "concept_name": "HTML document structure",
+              "evidence_count": 4,
+              "mastery": 0.401152250655,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C02",
+              "concept_name": "Semantic elements",
+              "evidence_count": 5,
+              "mastery": 0.399904973121,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C03",
+              "concept_name": "Forms & input types",
+              "evidence_count": 5,
+              "mastery": 0.160310703264,
+              "position": 3,
+              "root_gap": false,
+              "weak": true
+            }
+          ],
+          "ordered_concepts": [
+            {
+              "concept_id": "C01",
+              "concept_name": "HTML document structure",
+              "evidence_count": 4,
+              "mastery": 0.401152250655,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C02",
+              "concept_name": "Semantic elements",
+              "evidence_count": 5,
+              "mastery": 0.399904973121,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C03",
+              "concept_name": "Forms & input types",
+              "evidence_count": 5,
+              "mastery": 0.160310703264,
+              "position": 3,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C04",
+              "concept_name": "Accessibility basics",
+              "evidence_count": 4,
+              "mastery": 0.415074597832,
+              "position": 4,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C05",
+              "concept_name": "Metadata & SEO basics",
+              "evidence_count": 4,
+              "mastery": 0.462978938713,
+              "position": 5,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C07",
+              "concept_name": "Box model",
+              "evidence_count": 5,
+              "mastery": 0.160310703264,
+              "position": 6,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C08",
+              "concept_name": "Display & positioning",
+              "evidence_count": 5,
+              "mastery": 0.178526535585,
+              "position": 7,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C10",
+              "concept_name": "Grid layout",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 8,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C11",
+              "concept_name": "Responsive design",
+              "evidence_count": 5,
+              "mastery": 0.207412501993,
+              "position": 9,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C12",
+              "concept_name": "Specificity & cascade",
+              "evidence_count": 7,
+              "mastery": 0.102868516104,
+              "position": 10,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C14",
+              "concept_name": "Variables & scope",
+              "evidence_count": 5,
+              "mastery": 0.104448982528,
+              "position": 11,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C17",
+              "concept_name": "Functions & closures",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 12,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C18",
+              "concept_name": "Arrays & objects",
+              "evidence_count": 5,
+              "mastery": 0.207412501993,
+              "position": 13,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C19",
+              "concept_name": "Error handling",
+              "evidence_count": 5,
+              "mastery": 0.178526535585,
+              "position": 14,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C22",
+              "concept_name": "DOM manipulation",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 15,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C24",
+              "concept_name": "Browser APIs basics",
+              "evidence_count": 3,
+              "mastery": 0.103511528222,
+              "position": 16,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C25",
+              "concept_name": "Call stack & event loop",
+              "evidence_count": 6,
+              "mastery": 0.114066901383,
+              "position": 17,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C26",
+              "concept_name": "Promises",
+              "evidence_count": 7,
+              "mastery": 0.103023450702,
+              "position": 18,
+              "root_gap": false,
+              "weak": true
+            }
+          ],
+          "path_label": "Path A",
+          "path_length": 18
+        },
+        {
+          "common_trace_sample": [
+            {
+              "concept_id": "C12",
+              "concept_name": "Specificity & cascade",
+              "evidence_count": 7,
+              "mastery": 0.102868516104,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C14",
+              "concept_name": "Variables & scope",
+              "evidence_count": 5,
+              "mastery": 0.104448982528,
+              "position": 2,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C18",
+              "concept_name": "Arrays & objects",
+              "evidence_count": 5,
+              "mastery": 0.207412501993,
+              "position": 3,
+              "root_gap": false,
+              "weak": true
+            }
+          ],
+          "ordered_concepts": [
+            {
+              "concept_id": "C12",
+              "concept_name": "Specificity & cascade",
+              "evidence_count": 7,
+              "mastery": 0.102868516104,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C14",
+              "concept_name": "Variables & scope",
+              "evidence_count": 5,
+              "mastery": 0.104448982528,
+              "position": 2,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C18",
+              "concept_name": "Arrays & objects",
+              "evidence_count": 5,
+              "mastery": 0.207412501993,
+              "position": 3,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C22",
+              "concept_name": "DOM manipulation",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 4,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C24",
+              "concept_name": "Browser APIs basics",
+              "evidence_count": 3,
+              "mastery": 0.103511528222,
+              "position": 5,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C17",
+              "concept_name": "Functions & closures",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 6,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C25",
+              "concept_name": "Call stack & event loop",
+              "evidence_count": 6,
+              "mastery": 0.114066901383,
+              "position": 7,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C26",
+              "concept_name": "Promises",
+              "evidence_count": 7,
+              "mastery": 0.103023450702,
+              "position": 8,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C19",
+              "concept_name": "Error handling",
+              "evidence_count": 5,
+              "mastery": 0.178526535585,
+              "position": 9,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C07",
+              "concept_name": "Box model",
+              "evidence_count": 5,
+              "mastery": 0.160310703264,
+              "position": 10,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C08",
+              "concept_name": "Display & positioning",
+              "evidence_count": 5,
+              "mastery": 0.178526535585,
+              "position": 11,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C10",
+              "concept_name": "Grid layout",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 12,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C11",
+              "concept_name": "Responsive design",
+              "evidence_count": 5,
+              "mastery": 0.207412501993,
+              "position": 13,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C01",
+              "concept_name": "HTML document structure",
+              "evidence_count": 4,
+              "mastery": 0.401152250655,
+              "position": 14,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C03",
+              "concept_name": "Forms & input types",
+              "evidence_count": 5,
+              "mastery": 0.160310703264,
+              "position": 15,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C02",
+              "concept_name": "Semantic elements",
+              "evidence_count": 5,
+              "mastery": 0.399904973121,
+              "position": 16,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C04",
+              "concept_name": "Accessibility basics",
+              "evidence_count": 4,
+              "mastery": 0.415074597832,
+              "position": 17,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C05",
+              "concept_name": "Metadata & SEO basics",
+              "evidence_count": 4,
+              "mastery": 0.462978938713,
+              "position": 18,
+              "root_gap": false,
+              "weak": true
+            }
+          ],
+          "path_label": "Path B",
+          "path_length": 18
+        },
+        {
+          "common_trace_sample": [
+            {
+              "concept_id": "C17",
+              "concept_name": "Functions & closures",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 1,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C12",
+              "concept_name": "Specificity & cascade",
+              "evidence_count": 7,
+              "mastery": 0.102868516104,
+              "position": 2,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C10",
+              "concept_name": "Grid layout",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 3,
+              "root_gap": false,
+              "weak": true
+            }
+          ],
+          "ordered_concepts": [
+            {
+              "concept_id": "C17",
+              "concept_name": "Functions & closures",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 1,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C12",
+              "concept_name": "Specificity & cascade",
+              "evidence_count": 7,
+              "mastery": 0.102868516104,
+              "position": 2,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C10",
+              "concept_name": "Grid layout",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 3,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C22",
+              "concept_name": "DOM manipulation",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 4,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C26",
+              "concept_name": "Promises",
+              "evidence_count": 7,
+              "mastery": 0.103023450702,
+              "position": 5,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C24",
+              "concept_name": "Browser APIs basics",
+              "evidence_count": 3,
+              "mastery": 0.103511528222,
+              "position": 6,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C14",
+              "concept_name": "Variables & scope",
+              "evidence_count": 5,
+              "mastery": 0.104448982528,
+              "position": 7,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C25",
+              "concept_name": "Call stack & event loop",
+              "evidence_count": 6,
+              "mastery": 0.114066901383,
+              "position": 8,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C03",
+              "concept_name": "Forms & input types",
+              "evidence_count": 5,
+              "mastery": 0.160310703264,
+              "position": 9,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C07",
+              "concept_name": "Box model",
+              "evidence_count": 5,
+              "mastery": 0.160310703264,
+              "position": 10,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C08",
+              "concept_name": "Display & positioning",
+              "evidence_count": 5,
+              "mastery": 0.178526535585,
+              "position": 11,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C19",
+              "concept_name": "Error handling",
+              "evidence_count": 5,
+              "mastery": 0.178526535585,
+              "position": 12,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C11",
+              "concept_name": "Responsive design",
+              "evidence_count": 5,
+              "mastery": 0.207412501993,
+              "position": 13,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C18",
+              "concept_name": "Arrays & objects",
+              "evidence_count": 5,
+              "mastery": 0.207412501993,
+              "position": 14,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C02",
+              "concept_name": "Semantic elements",
+              "evidence_count": 5,
+              "mastery": 0.399904973121,
+              "position": 15,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C01",
+              "concept_name": "HTML document structure",
+              "evidence_count": 4,
+              "mastery": 0.401152250655,
+              "position": 16,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C04",
+              "concept_name": "Accessibility basics",
+              "evidence_count": 4,
+              "mastery": 0.415074597832,
+              "position": 17,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C05",
+              "concept_name": "Metadata & SEO basics",
+              "evidence_count": 4,
+              "mastery": 0.462978938713,
+              "position": 18,
+              "root_gap": false,
+              "weak": true
+            }
+          ],
+          "path_label": "Path C",
+          "path_length": 18
+        }
+      ],
+      "case_id": "SYN2-064",
+      "disclosure": "Controlled simulated learner profile; not a real learner outcome.",
+      "no_path_needed_response": null,
+      "null_empty_path_control": false,
+      "root_gap_concept_ids": [
+        "C01",
+        "C07",
+        "C12",
+        "C14"
+      ],
+      "same_membership_across_paths": true,
+      "synthetic": true,
+      "weak_concepts": [
+        {
+          "concept_id": "C01",
+          "concept_name": "HTML document structure",
+          "evidence_count": 4,
+          "mastery": 0.401152250655,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C02",
+          "concept_name": "Semantic elements",
+          "evidence_count": 5,
+          "mastery": 0.399904973121,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C03",
+          "concept_name": "Forms & input types",
+          "evidence_count": 5,
+          "mastery": 0.160310703264,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C04",
+          "concept_name": "Accessibility basics",
+          "evidence_count": 4,
+          "mastery": 0.415074597832,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C05",
+          "concept_name": "Metadata & SEO basics",
+          "evidence_count": 4,
+          "mastery": 0.462978938713,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C07",
+          "concept_name": "Box model",
+          "evidence_count": 5,
+          "mastery": 0.160310703264,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C08",
+          "concept_name": "Display & positioning",
+          "evidence_count": 5,
+          "mastery": 0.178526535585,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C10",
+          "concept_name": "Grid layout",
+          "evidence_count": 5,
+          "mastery": 0.102869498966,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C11",
+          "concept_name": "Responsive design",
+          "evidence_count": 5,
+          "mastery": 0.207412501993,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C12",
+          "concept_name": "Specificity & cascade",
+          "evidence_count": 7,
+          "mastery": 0.102868516104,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C14",
+          "concept_name": "Variables & scope",
+          "evidence_count": 5,
+          "mastery": 0.104448982528,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C17",
+          "concept_name": "Functions & closures",
+          "evidence_count": 7,
+          "mastery": 0.102857376001,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C18",
+          "concept_name": "Arrays & objects",
+          "evidence_count": 5,
+          "mastery": 0.207412501993,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C19",
+          "concept_name": "Error handling",
+          "evidence_count": 5,
+          "mastery": 0.178526535585,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C22",
+          "concept_name": "DOM manipulation",
+          "evidence_count": 5,
+          "mastery": 0.102869498966,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C24",
+          "concept_name": "Browser APIs basics",
+          "evidence_count": 3,
+          "mastery": 0.103511528222,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C25",
+          "concept_name": "Call stack & event loop",
+          "evidence_count": 6,
+          "mastery": 0.114066901383,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C26",
+          "concept_name": "Promises",
+          "evidence_count": 7,
+          "mastery": 0.103023450702,
+          "root_gap": false
+        }
+      ],
+      "weak_threshold": "mastery < 0.50"
+    },
+    {
+      "allowed_preference_for_empty_control": null,
+      "candidate_paths": [
+        {
+          "common_trace_sample": [
+            {
+              "concept_id": "C21",
+              "concept_name": "DOM tree & traversal",
+              "evidence_count": 6,
+              "mastery": 0.166778869699,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C07",
+              "concept_name": "Box model",
+              "evidence_count": 5,
+              "mastery": 0.399904973121,
+              "position": 2,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C13",
+              "concept_name": "CSS units & sizing",
+              "evidence_count": 6,
+              "mastery": 0.196481987447,
+              "position": 3,
+              "root_gap": false,
+              "weak": true
+            }
+          ],
+          "ordered_concepts": [
+            {
+              "concept_id": "C21",
+              "concept_name": "DOM tree & traversal",
+              "evidence_count": 6,
+              "mastery": 0.166778869699,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C07",
+              "concept_name": "Box model",
+              "evidence_count": 5,
+              "mastery": 0.399904973121,
+              "position": 2,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C13",
+              "concept_name": "CSS units & sizing",
+              "evidence_count": 6,
+              "mastery": 0.196481987447,
+              "position": 3,
+              "root_gap": false,
+              "weak": true
+            }
+          ],
+          "path_label": "Path A",
+          "path_length": 3
+        },
+        {
+          "common_trace_sample": [
+            {
+              "concept_id": "C21",
+              "concept_name": "DOM tree & traversal",
+              "evidence_count": 6,
+              "mastery": 0.166778869699,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C13",
+              "concept_name": "CSS units & sizing",
+              "evidence_count": 6,
+              "mastery": 0.196481987447,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C07",
+              "concept_name": "Box model",
+              "evidence_count": 5,
+              "mastery": 0.399904973121,
+              "position": 3,
+              "root_gap": true,
+              "weak": true
+            }
+          ],
+          "ordered_concepts": [
+            {
+              "concept_id": "C21",
+              "concept_name": "DOM tree & traversal",
+              "evidence_count": 6,
+              "mastery": 0.166778869699,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C13",
+              "concept_name": "CSS units & sizing",
+              "evidence_count": 6,
+              "mastery": 0.196481987447,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C07",
+              "concept_name": "Box model",
+              "evidence_count": 5,
+              "mastery": 0.399904973121,
+              "position": 3,
+              "root_gap": true,
+              "weak": true
+            }
+          ],
+          "path_label": "Path B",
+          "path_length": 3
+        },
+        {
+          "common_trace_sample": [
+            {
+              "concept_id": "C07",
+              "concept_name": "Box model",
+              "evidence_count": 5,
+              "mastery": 0.399904973121,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C13",
+              "concept_name": "CSS units & sizing",
+              "evidence_count": 6,
+              "mastery": 0.196481987447,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C21",
+              "concept_name": "DOM tree & traversal",
+              "evidence_count": 6,
+              "mastery": 0.166778869699,
+              "position": 3,
+              "root_gap": true,
+              "weak": true
+            }
+          ],
+          "ordered_concepts": [
+            {
+              "concept_id": "C07",
+              "concept_name": "Box model",
+              "evidence_count": 5,
+              "mastery": 0.399904973121,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C13",
+              "concept_name": "CSS units & sizing",
+              "evidence_count": 6,
+              "mastery": 0.196481987447,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C21",
+              "concept_name": "DOM tree & traversal",
+              "evidence_count": 6,
+              "mastery": 0.166778869699,
+              "position": 3,
+              "root_gap": true,
+              "weak": true
+            }
+          ],
+          "path_label": "Path C",
+          "path_length": 3
+        }
+      ],
+      "case_id": "SYN2-083",
+      "disclosure": "Controlled simulated learner profile; not a real learner outcome.",
+      "no_path_needed_response": null,
+      "null_empty_path_control": false,
+      "root_gap_concept_ids": [
+        "C07",
+        "C21"
+      ],
+      "same_membership_across_paths": true,
+      "synthetic": true,
+      "weak_concepts": [
+        {
+          "concept_id": "C07",
+          "concept_name": "Box model",
+          "evidence_count": 5,
+          "mastery": 0.399904973121,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C13",
+          "concept_name": "CSS units & sizing",
+          "evidence_count": 6,
+          "mastery": 0.196481987447,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C21",
+          "concept_name": "DOM tree & traversal",
+          "evidence_count": 6,
+          "mastery": 0.166778869699,
+          "root_gap": true
+        }
+      ],
+      "weak_threshold": "mastery < 0.50"
+    },
+    {
+      "allowed_preference_for_empty_control": null,
+      "candidate_paths": [
+        {
+          "common_trace_sample": [
+            {
+              "concept_id": "C23",
+              "concept_name": "Events & propagation",
+              "evidence_count": 7,
+              "mastery": 0.102868516104,
+              "position": 1,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C28",
+              "concept_name": "Fetch API",
+              "evidence_count": 5,
+              "mastery": 0.104448982528,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C16",
+              "concept_name": "Control flow",
+              "evidence_count": 5,
+              "mastery": 0.125139251049,
+              "position": 3,
+              "root_gap": true,
+              "weak": true
+            }
+          ],
+          "ordered_concepts": [
+            {
+              "concept_id": "C23",
+              "concept_name": "Events & propagation",
+              "evidence_count": 7,
+              "mastery": 0.102868516104,
+              "position": 1,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C28",
+              "concept_name": "Fetch API",
+              "evidence_count": 5,
+              "mastery": 0.104448982528,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C16",
+              "concept_name": "Control flow",
+              "evidence_count": 5,
+              "mastery": 0.125139251049,
+              "position": 3,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C22",
+              "concept_name": "DOM manipulation",
+              "evidence_count": 5,
+              "mastery": 0.131952549629,
+              "position": 4,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C24",
+              "concept_name": "Browser APIs basics",
+              "evidence_count": 3,
+              "mastery": 0.133704636222,
+              "position": 5,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C19",
+              "concept_name": "Error handling",
+              "evidence_count": 5,
+              "mastery": 0.160310703264,
+              "position": 6,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C26",
+              "concept_name": "Promises",
+              "evidence_count": 7,
+              "mastery": 0.399709640119,
+              "position": 7,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C12",
+              "concept_name": "Specificity & cascade",
+              "evidence_count": 7,
+              "mastery": 0.454331755604,
+              "position": 8,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C01",
+              "concept_name": "HTML document structure",
+              "evidence_count": 4,
+              "mastery": 0.462978938713,
+              "position": 9,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C21",
+              "concept_name": "DOM tree & traversal",
+              "evidence_count": 6,
+              "mastery": 0.478484410131,
+              "position": 10,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C09",
+              "concept_name": "Flexbox",
+              "evidence_count": 7,
+              "mastery": 0.483475226726,
+              "position": 11,
+              "root_gap": true,
+              "weak": true
+            }
+          ],
+          "path_label": "Path A",
+          "path_length": 11
+        },
+        {
+          "common_trace_sample": [
+            {
+              "concept_id": "C01",
+              "concept_name": "HTML document structure",
+              "evidence_count": 4,
+              "mastery": 0.462978938713,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C09",
+              "concept_name": "Flexbox",
+              "evidence_count": 7,
+              "mastery": 0.483475226726,
+              "position": 2,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C12",
+              "concept_name": "Specificity & cascade",
+              "evidence_count": 7,
+              "mastery": 0.454331755604,
+              "position": 3,
+              "root_gap": true,
+              "weak": true
+            }
+          ],
+          "ordered_concepts": [
+            {
+              "concept_id": "C01",
+              "concept_name": "HTML document structure",
+              "evidence_count": 4,
+              "mastery": 0.462978938713,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C09",
+              "concept_name": "Flexbox",
+              "evidence_count": 7,
+              "mastery": 0.483475226726,
+              "position": 2,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C12",
+              "concept_name": "Specificity & cascade",
+              "evidence_count": 7,
+              "mastery": 0.454331755604,
+              "position": 3,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C16",
+              "concept_name": "Control flow",
+              "evidence_count": 5,
+              "mastery": 0.125139251049,
+              "position": 4,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C19",
+              "concept_name": "Error handling",
+              "evidence_count": 5,
+              "mastery": 0.160310703264,
+              "position": 5,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C21",
+              "concept_name": "DOM tree & traversal",
+              "evidence_count": 6,
+              "mastery": 0.478484410131,
+              "position": 6,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C22",
+              "concept_name": "DOM manipulation",
+              "evidence_count": 5,
+              "mastery": 0.131952549629,
+              "position": 7,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C23",
+              "concept_name": "Events & propagation",
+              "evidence_count": 7,
+              "mastery": 0.102868516104,
+              "position": 8,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C24",
+              "concept_name": "Browser APIs basics",
+              "evidence_count": 3,
+              "mastery": 0.133704636222,
+              "position": 9,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C26",
+              "concept_name": "Promises",
+              "evidence_count": 7,
+              "mastery": 0.399709640119,
+              "position": 10,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C28",
+              "concept_name": "Fetch API",
+              "evidence_count": 5,
+              "mastery": 0.104448982528,
+              "position": 11,
+              "root_gap": false,
+              "weak": true
+            }
+          ],
+          "path_label": "Path B",
+          "path_length": 11
+        },
+        {
+          "common_trace_sample": [
+            {
+              "concept_id": "C16",
+              "concept_name": "Control flow",
+              "evidence_count": 5,
+              "mastery": 0.125139251049,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C19",
+              "concept_name": "Error handling",
+              "evidence_count": 5,
+              "mastery": 0.160310703264,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C26",
+              "concept_name": "Promises",
+              "evidence_count": 7,
+              "mastery": 0.399709640119,
+              "position": 3,
+              "root_gap": false,
+              "weak": true
+            }
+          ],
+          "ordered_concepts": [
+            {
+              "concept_id": "C16",
+              "concept_name": "Control flow",
+              "evidence_count": 5,
+              "mastery": 0.125139251049,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C19",
+              "concept_name": "Error handling",
+              "evidence_count": 5,
+              "mastery": 0.160310703264,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C26",
+              "concept_name": "Promises",
+              "evidence_count": 7,
+              "mastery": 0.399709640119,
+              "position": 3,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C28",
+              "concept_name": "Fetch API",
+              "evidence_count": 5,
+              "mastery": 0.104448982528,
+              "position": 4,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C12",
+              "concept_name": "Specificity & cascade",
+              "evidence_count": 7,
+              "mastery": 0.454331755604,
+              "position": 5,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C01",
+              "concept_name": "HTML document structure",
+              "evidence_count": 4,
+              "mastery": 0.462978938713,
+              "position": 6,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C21",
+              "concept_name": "DOM tree & traversal",
+              "evidence_count": 6,
+              "mastery": 0.478484410131,
+              "position": 7,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C22",
+              "concept_name": "DOM manipulation",
+              "evidence_count": 5,
+              "mastery": 0.131952549629,
+              "position": 8,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C23",
+              "concept_name": "Events & propagation",
+              "evidence_count": 7,
+              "mastery": 0.102868516104,
+              "position": 9,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C24",
+              "concept_name": "Browser APIs basics",
+              "evidence_count": 3,
+              "mastery": 0.133704636222,
+              "position": 10,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C09",
+              "concept_name": "Flexbox",
+              "evidence_count": 7,
+              "mastery": 0.483475226726,
+              "position": 11,
+              "root_gap": true,
+              "weak": true
+            }
+          ],
+          "path_label": "Path C",
+          "path_length": 11
+        }
+      ],
+      "case_id": "SYN2-094",
+      "disclosure": "Controlled simulated learner profile; not a real learner outcome.",
+      "no_path_needed_response": null,
+      "null_empty_path_control": false,
+      "root_gap_concept_ids": [
+        "C01",
+        "C09",
+        "C12",
+        "C16",
+        "C21"
+      ],
+      "same_membership_across_paths": true,
+      "synthetic": true,
+      "weak_concepts": [
+        {
+          "concept_id": "C01",
+          "concept_name": "HTML document structure",
+          "evidence_count": 4,
+          "mastery": 0.462978938713,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C09",
+          "concept_name": "Flexbox",
+          "evidence_count": 7,
+          "mastery": 0.483475226726,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C12",
+          "concept_name": "Specificity & cascade",
+          "evidence_count": 7,
+          "mastery": 0.454331755604,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C16",
+          "concept_name": "Control flow",
+          "evidence_count": 5,
+          "mastery": 0.125139251049,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C19",
+          "concept_name": "Error handling",
+          "evidence_count": 5,
+          "mastery": 0.160310703264,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C21",
+          "concept_name": "DOM tree & traversal",
+          "evidence_count": 6,
+          "mastery": 0.478484410131,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C22",
+          "concept_name": "DOM manipulation",
+          "evidence_count": 5,
+          "mastery": 0.131952549629,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C23",
+          "concept_name": "Events & propagation",
+          "evidence_count": 7,
+          "mastery": 0.102868516104,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C24",
+          "concept_name": "Browser APIs basics",
+          "evidence_count": 3,
+          "mastery": 0.133704636222,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C26",
+          "concept_name": "Promises",
+          "evidence_count": 7,
+          "mastery": 0.399709640119,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C28",
+          "concept_name": "Fetch API",
+          "evidence_count": 5,
+          "mastery": 0.104448982528,
+          "root_gap": false
+        }
+      ],
+      "weak_threshold": "mastery < 0.50"
+    },
+    {
+      "allowed_preference_for_empty_control": null,
+      "candidate_paths": [
+        {
+          "common_trace_sample": [
+            {
+              "concept_id": "C26",
+              "concept_name": "Promises",
+              "evidence_count": 7,
+              "mastery": 0.449752577827,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            }
+          ],
+          "ordered_concepts": [
+            {
+              "concept_id": "C26",
+              "concept_name": "Promises",
+              "evidence_count": 7,
+              "mastery": 0.449752577827,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            }
+          ],
+          "path_label": "Path A",
+          "path_length": 1
+        },
+        {
+          "common_trace_sample": [
+            {
+              "concept_id": "C26",
+              "concept_name": "Promises",
+              "evidence_count": 7,
+              "mastery": 0.449752577827,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            }
+          ],
+          "ordered_concepts": [
+            {
+              "concept_id": "C26",
+              "concept_name": "Promises",
+              "evidence_count": 7,
+              "mastery": 0.449752577827,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            }
+          ],
+          "path_label": "Path B",
+          "path_length": 1
+        },
+        {
+          "common_trace_sample": [
+            {
+              "concept_id": "C26",
+              "concept_name": "Promises",
+              "evidence_count": 7,
+              "mastery": 0.449752577827,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            }
+          ],
+          "ordered_concepts": [
+            {
+              "concept_id": "C26",
+              "concept_name": "Promises",
+              "evidence_count": 7,
+              "mastery": 0.449752577827,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            }
+          ],
+          "path_label": "Path C",
+          "path_length": 1
+        }
+      ],
+      "case_id": "SYN2-057",
+      "disclosure": "Controlled simulated learner profile; not a real learner outcome.",
+      "no_path_needed_response": null,
+      "null_empty_path_control": false,
+      "root_gap_concept_ids": [
+        "C26"
+      ],
+      "same_membership_across_paths": true,
+      "synthetic": true,
+      "weak_concepts": [
+        {
+          "concept_id": "C26",
+          "concept_name": "Promises",
+          "evidence_count": 7,
+          "mastery": 0.449752577827,
+          "root_gap": true
+        }
+      ],
+      "weak_threshold": "mastery < 0.50"
+    },
+    {
+      "allowed_preference_for_empty_control": null,
+      "candidate_paths": [
+        {
+          "common_trace_sample": [
+            {
+              "concept_id": "C12",
+              "concept_name": "Specificity & cascade",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C26",
+              "concept_name": "Promises",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C21",
+              "concept_name": "DOM tree & traversal",
+              "evidence_count": 6,
+              "mastery": 0.102858840145,
+              "position": 3,
+              "root_gap": true,
+              "weak": true
+            }
+          ],
+          "ordered_concepts": [
+            {
+              "concept_id": "C12",
+              "concept_name": "Specificity & cascade",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C26",
+              "concept_name": "Promises",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C21",
+              "concept_name": "DOM tree & traversal",
+              "evidence_count": 6,
+              "mastery": 0.102858840145,
+              "position": 3,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C22",
+              "concept_name": "DOM manipulation",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 4,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C15",
+              "concept_name": "Data types & coercion",
+              "evidence_count": 5,
+              "mastery": 0.103459509673,
+              "position": 5,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C17",
+              "concept_name": "Functions & closures",
+              "evidence_count": 7,
+              "mastery": 0.104013885778,
+              "position": 6,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C13",
+              "concept_name": "CSS units & sizing",
+              "evidence_count": 6,
+              "mastery": 0.111210591769,
+              "position": 7,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C28",
+              "concept_name": "Fetch API",
+              "evidence_count": 5,
+              "mastery": 0.111587043263,
+              "position": 8,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C09",
+              "concept_name": "Flexbox",
+              "evidence_count": 7,
+              "mastery": 0.150278061435,
+              "position": 9,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C03",
+              "concept_name": "Forms & input types",
+              "evidence_count": 5,
+              "mastery": 0.160310703264,
+              "position": 10,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C20",
+              "concept_name": "Modular JavaScript",
+              "evidence_count": 5,
+              "mastery": 0.160310703264,
+              "position": 11,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C06",
+              "concept_name": "HTML validation",
+              "evidence_count": 4,
+              "mastery": 0.16275076059,
+              "position": 12,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C11",
+              "concept_name": "Responsive design",
+              "evidence_count": 5,
+              "mastery": 0.164142610436,
+              "position": 13,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C23",
+              "concept_name": "Events & propagation",
+              "evidence_count": 7,
+              "mastery": 0.206417038345,
+              "position": 14,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C18",
+              "concept_name": "Arrays & objects",
+              "evidence_count": 5,
+              "mastery": 0.207412501993,
+              "position": 15,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C01",
+              "concept_name": "HTML document structure",
+              "evidence_count": 4,
+              "mastery": 0.243183518159,
+              "position": 16,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C16",
+              "concept_name": "Control flow",
+              "evidence_count": 5,
+              "mastery": 0.399904973121,
+              "position": 17,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C19",
+              "concept_name": "Error handling",
+              "evidence_count": 5,
+              "mastery": 0.399904973121,
+              "position": 18,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C04",
+              "concept_name": "Accessibility basics",
+              "evidence_count": 4,
+              "mastery": 0.401152250655,
+              "position": 19,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C02",
+              "concept_name": "Semantic elements",
+              "evidence_count": 5,
+              "mastery": 0.409266538246,
+              "position": 20,
+              "root_gap": false,
+              "weak": true
+            }
+          ],
+          "path_label": "Path A",
+          "path_length": 20
+        },
+        {
+          "common_trace_sample": [
+            {
+              "concept_id": "C01",
+              "concept_name": "HTML document structure",
+              "evidence_count": 4,
+              "mastery": 0.243183518159,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C02",
+              "concept_name": "Semantic elements",
+              "evidence_count": 5,
+              "mastery": 0.409266538246,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C03",
+              "concept_name": "Forms & input types",
+              "evidence_count": 5,
+              "mastery": 0.160310703264,
+              "position": 3,
+              "root_gap": false,
+              "weak": true
+            }
+          ],
+          "ordered_concepts": [
+            {
+              "concept_id": "C01",
+              "concept_name": "HTML document structure",
+              "evidence_count": 4,
+              "mastery": 0.243183518159,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C02",
+              "concept_name": "Semantic elements",
+              "evidence_count": 5,
+              "mastery": 0.409266538246,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C03",
+              "concept_name": "Forms & input types",
+              "evidence_count": 5,
+              "mastery": 0.160310703264,
+              "position": 3,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C04",
+              "concept_name": "Accessibility basics",
+              "evidence_count": 4,
+              "mastery": 0.401152250655,
+              "position": 4,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C06",
+              "concept_name": "HTML validation",
+              "evidence_count": 4,
+              "mastery": 0.16275076059,
+              "position": 5,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C09",
+              "concept_name": "Flexbox",
+              "evidence_count": 7,
+              "mastery": 0.150278061435,
+              "position": 6,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C11",
+              "concept_name": "Responsive design",
+              "evidence_count": 5,
+              "mastery": 0.164142610436,
+              "position": 7,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C12",
+              "concept_name": "Specificity & cascade",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 8,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C13",
+              "concept_name": "CSS units & sizing",
+              "evidence_count": 6,
+              "mastery": 0.111210591769,
+              "position": 9,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C15",
+              "concept_name": "Data types & coercion",
+              "evidence_count": 5,
+              "mastery": 0.103459509673,
+              "position": 10,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C16",
+              "concept_name": "Control flow",
+              "evidence_count": 5,
+              "mastery": 0.399904973121,
+              "position": 11,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C17",
+              "concept_name": "Functions & closures",
+              "evidence_count": 7,
+              "mastery": 0.104013885778,
+              "position": 12,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C18",
+              "concept_name": "Arrays & objects",
+              "evidence_count": 5,
+              "mastery": 0.207412501993,
+              "position": 13,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C19",
+              "concept_name": "Error handling",
+              "evidence_count": 5,
+              "mastery": 0.399904973121,
+              "position": 14,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C20",
+              "concept_name": "Modular JavaScript",
+              "evidence_count": 5,
+              "mastery": 0.160310703264,
+              "position": 15,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C21",
+              "concept_name": "DOM tree & traversal",
+              "evidence_count": 6,
+              "mastery": 0.102858840145,
+              "position": 16,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C22",
+              "concept_name": "DOM manipulation",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 17,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C23",
+              "concept_name": "Events & propagation",
+              "evidence_count": 7,
+              "mastery": 0.206417038345,
+              "position": 18,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C26",
+              "concept_name": "Promises",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 19,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C28",
+              "concept_name": "Fetch API",
+              "evidence_count": 5,
+              "mastery": 0.111587043263,
+              "position": 20,
+              "root_gap": false,
+              "weak": true
+            }
+          ],
+          "path_label": "Path B",
+          "path_length": 20
+        },
+        {
+          "common_trace_sample": [
+            {
+              "concept_id": "C09",
+              "concept_name": "Flexbox",
+              "evidence_count": 7,
+              "mastery": 0.150278061435,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C11",
+              "concept_name": "Responsive design",
+              "evidence_count": 5,
+              "mastery": 0.164142610436,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C13",
+              "concept_name": "CSS units & sizing",
+              "evidence_count": 6,
+              "mastery": 0.111210591769,
+              "position": 3,
+              "root_gap": true,
+              "weak": true
+            }
+          ],
+          "ordered_concepts": [
+            {
+              "concept_id": "C09",
+              "concept_name": "Flexbox",
+              "evidence_count": 7,
+              "mastery": 0.150278061435,
+              "position": 1,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C11",
+              "concept_name": "Responsive design",
+              "evidence_count": 5,
+              "mastery": 0.164142610436,
+              "position": 2,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C13",
+              "concept_name": "CSS units & sizing",
+              "evidence_count": 6,
+              "mastery": 0.111210591769,
+              "position": 3,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C18",
+              "concept_name": "Arrays & objects",
+              "evidence_count": 5,
+              "mastery": 0.207412501993,
+              "position": 4,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C12",
+              "concept_name": "Specificity & cascade",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 5,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C21",
+              "concept_name": "DOM tree & traversal",
+              "evidence_count": 6,
+              "mastery": 0.102858840145,
+              "position": 6,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C22",
+              "concept_name": "DOM manipulation",
+              "evidence_count": 5,
+              "mastery": 0.102869498966,
+              "position": 7,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C23",
+              "concept_name": "Events & propagation",
+              "evidence_count": 7,
+              "mastery": 0.206417038345,
+              "position": 8,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C15",
+              "concept_name": "Data types & coercion",
+              "evidence_count": 5,
+              "mastery": 0.103459509673,
+              "position": 9,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C16",
+              "concept_name": "Control flow",
+              "evidence_count": 5,
+              "mastery": 0.399904973121,
+              "position": 10,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C17",
+              "concept_name": "Functions & closures",
+              "evidence_count": 7,
+              "mastery": 0.104013885778,
+              "position": 11,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C20",
+              "concept_name": "Modular JavaScript",
+              "evidence_count": 5,
+              "mastery": 0.160310703264,
+              "position": 12,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C26",
+              "concept_name": "Promises",
+              "evidence_count": 7,
+              "mastery": 0.102857376001,
+              "position": 13,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C19",
+              "concept_name": "Error handling",
+              "evidence_count": 5,
+              "mastery": 0.399904973121,
+              "position": 14,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C28",
+              "concept_name": "Fetch API",
+              "evidence_count": 5,
+              "mastery": 0.111587043263,
+              "position": 15,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C01",
+              "concept_name": "HTML document structure",
+              "evidence_count": 4,
+              "mastery": 0.243183518159,
+              "position": 16,
+              "root_gap": true,
+              "weak": true
+            },
+            {
+              "concept_id": "C03",
+              "concept_name": "Forms & input types",
+              "evidence_count": 5,
+              "mastery": 0.160310703264,
+              "position": 17,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C06",
+              "concept_name": "HTML validation",
+              "evidence_count": 4,
+              "mastery": 0.16275076059,
+              "position": 18,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C02",
+              "concept_name": "Semantic elements",
+              "evidence_count": 5,
+              "mastery": 0.409266538246,
+              "position": 19,
+              "root_gap": false,
+              "weak": true
+            },
+            {
+              "concept_id": "C04",
+              "concept_name": "Accessibility basics",
+              "evidence_count": 4,
+              "mastery": 0.401152250655,
+              "position": 20,
+              "root_gap": false,
+              "weak": true
+            }
+          ],
+          "path_label": "Path C",
+          "path_length": 20
+        }
+      ],
+      "case_id": "SYN2-010",
+      "disclosure": "Controlled simulated learner profile; not a real learner outcome.",
+      "no_path_needed_response": null,
+      "null_empty_path_control": false,
+      "root_gap_concept_ids": [
+        "C01",
+        "C09",
+        "C12",
+        "C13",
+        "C15",
+        "C18",
+        "C21"
+      ],
+      "same_membership_across_paths": true,
+      "synthetic": true,
+      "weak_concepts": [
+        {
+          "concept_id": "C01",
+          "concept_name": "HTML document structure",
+          "evidence_count": 4,
+          "mastery": 0.243183518159,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C02",
+          "concept_name": "Semantic elements",
+          "evidence_count": 5,
+          "mastery": 0.409266538246,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C03",
+          "concept_name": "Forms & input types",
+          "evidence_count": 5,
+          "mastery": 0.160310703264,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C04",
+          "concept_name": "Accessibility basics",
+          "evidence_count": 4,
+          "mastery": 0.401152250655,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C06",
+          "concept_name": "HTML validation",
+          "evidence_count": 4,
+          "mastery": 0.16275076059,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C09",
+          "concept_name": "Flexbox",
+          "evidence_count": 7,
+          "mastery": 0.150278061435,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C11",
+          "concept_name": "Responsive design",
+          "evidence_count": 5,
+          "mastery": 0.164142610436,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C12",
+          "concept_name": "Specificity & cascade",
+          "evidence_count": 7,
+          "mastery": 0.102857376001,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C13",
+          "concept_name": "CSS units & sizing",
+          "evidence_count": 6,
+          "mastery": 0.111210591769,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C15",
+          "concept_name": "Data types & coercion",
+          "evidence_count": 5,
+          "mastery": 0.103459509673,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C16",
+          "concept_name": "Control flow",
+          "evidence_count": 5,
+          "mastery": 0.399904973121,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C17",
+          "concept_name": "Functions & closures",
+          "evidence_count": 7,
+          "mastery": 0.104013885778,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C18",
+          "concept_name": "Arrays & objects",
+          "evidence_count": 5,
+          "mastery": 0.207412501993,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C19",
+          "concept_name": "Error handling",
+          "evidence_count": 5,
+          "mastery": 0.399904973121,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C20",
+          "concept_name": "Modular JavaScript",
+          "evidence_count": 5,
+          "mastery": 0.160310703264,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C21",
+          "concept_name": "DOM tree & traversal",
+          "evidence_count": 6,
+          "mastery": 0.102858840145,
+          "root_gap": true
+        },
+        {
+          "concept_id": "C22",
+          "concept_name": "DOM manipulation",
+          "evidence_count": 5,
+          "mastery": 0.102869498966,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C23",
+          "concept_name": "Events & propagation",
+          "evidence_count": 7,
+          "mastery": 0.206417038345,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C26",
+          "concept_name": "Promises",
+          "evidence_count": 7,
+          "mastery": 0.102857376001,
+          "root_gap": false
+        },
+        {
+          "concept_id": "C28",
+          "concept_name": "Fetch API",
+          "evidence_count": 5,
+          "mastery": 0.111587043263,
+          "root_gap": false
+        }
+      ],
+      "weak_threshold": "mastery < 0.50"
+    }
+  ],
+  "evidence_class": "CONTROLLED_SYNTHETIC_ALGORITHMIC_EVIDENCE",
+  "mastery_scale": {
+    "developing": "0.50 <= mastery < 0.80",
+    "strong": "0.80 <= mastery <= 1.00",
+    "weak": "0.00 <= mastery < 0.50"
+  },
+  "package_version": "rq2-synthetic-v2-expert-review-1.0.0",
+  "paths_per_case": 3,
+  "total_candidate_paths": 30
+}

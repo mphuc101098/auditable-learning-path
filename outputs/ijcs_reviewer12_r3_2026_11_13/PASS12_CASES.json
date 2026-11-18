@@ -1,0 +1,1689 @@
+{
+  "schema": "pass12-read-only-cases-v1",
+  "seeds": [
+    20261118,
+    20261119
+  ],
+  "tie_rule": "lowest graph, replication, learner index",
+  "parent_readiness_definition": "mean of direct-parent pre-action mastery within each studied non-root concept, then mean across such concepts; steps store POST-action state, so pre-action is baseline or preceding step state",
+  "true_weak_definition": "baseline true mastery < 0.5; mastery field is fixed BKT estimate",
+  "graph_source": {
+    "file": ".\\final_research\\rq2\\adjudicated\\knowledge_graph_adjudicated.json",
+    "sha256": "baa46bb6dd54ac09a28dd5ea82d4745da86167a8433969bcc6d53b3a371b7769"
+  },
+  "candidate_archives": [
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g01-r01.json",
+      "sha256": "2f1b2d00e303580bda3520e1314c478db6ec26321bac1577a69c605289ee7451"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g01-r02.json",
+      "sha256": "c9ee0a58081771c081df9b240ca8d5683acc9d198add3e8ac93dcb60f458e725"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g01-r03.json",
+      "sha256": "d111d6c6bfa9686c712bd26b8b5bdd0ea7a386434f9171b7242af11b04420cf3"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g01-r04.json",
+      "sha256": "9ab4ce8ee624e98ace0e8c3f9668f7df9635e8dc9cd797b68a0c3846897fcf36"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g02-r01.json",
+      "sha256": "3da3166b9d178f9dabb92cd04cebc0c1f3cee4dbcd2ecb09657140adc9db8e37"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g02-r02.json",
+      "sha256": "bfa7414dd115f015197bcaacb23c64ea8148562b69a8144db2b7cb130778c247"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g02-r03.json",
+      "sha256": "5680f385c30529058e820768e42061987e95d7e5a26b3733e23878e1f21c21d2"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g02-r04.json",
+      "sha256": "133312f6967c92c383603c9fdbe6e632eb0e2367d227677457a78a78151b1993"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g03-r01.json",
+      "sha256": "e4669bd5f685ba1c664673d086e37be5e3c16a8462b3324a9b4bfd624913ebeb"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g03-r02.json",
+      "sha256": "8216910909249ede2da90223c8f5cd43ad7a7d062b317420391919d5fe069f0b"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g03-r03.json",
+      "sha256": "dc1918f471be7436af4c16362d4d1d2748f9a5387e7167153fca99f03bf1227b"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g03-r04.json",
+      "sha256": "0da30c888fcd11f77eb4641834dc915899c728cfc9617624a8eae7885bc366f5"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g04-r01.json",
+      "sha256": "df8a835486ebafde5b1dee85db73ad4f8d5b1779aa968332fbeeec5e254a3f5f"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g04-r02.json",
+      "sha256": "2993b1d549b59e26b12c714f8b933160e998275bfdb98ba8f113a29998d3eba2"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g04-r03.json",
+      "sha256": "3acaeaed540e91e8064341a7a184ae0e55e1f9e05ac25f027f45f2a385197767"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g04-r04.json",
+      "sha256": "77f9b816b7402e26a97e9507202ff8b7714386f77b531ee0f2309a9b8b59fce6"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g05-r01.json",
+      "sha256": "9c829c9647840da4335608cddf94836b6888e35dc8a9c2db81582f2f85b57fef"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g05-r02.json",
+      "sha256": "51140710bc5d8381dacd3adbb146d504f1dce25c2f4883ed9ba6a92a1d130660"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g05-r03.json",
+      "sha256": "e4a443b5ac87c18a5c898c2c541e6e13ebfced37853f75b1df17e2d21ba54ce6"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g05-r04.json",
+      "sha256": "db21c406f5b10116b4f2e0dd62dc93bb1168bf6ed19b267c2851973ca1675891"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g06-r01.json",
+      "sha256": "6a9b29c517b080325c74895d48bbdf5369c19227db2ab94f2b00fe14c59f1b39"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g06-r02.json",
+      "sha256": "6f2c1099d8797e546c627ea2516460d4e50a7fac0774084ef2188ee57917a950"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g06-r03.json",
+      "sha256": "a2434867ce4460c150ae51c067fa2a7e045f91d7695d6c2a31ca8f1beb2434cc"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g06-r04.json",
+      "sha256": "cb95bb6267e68dfeb2abda05a6529d1c5845532d1f98356e9c1071f6963d0749"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g07-r01.json",
+      "sha256": "ada57e5154e72579b167540fe93f0c612bd8589f75d59128cf534b9e02ab7405"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g07-r02.json",
+      "sha256": "bf5352a9680918a2f509f1d09281a2f9980e87c1015200ad846e12ebc1adf904"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g07-r03.json",
+      "sha256": "92af20ec41d9dbe47f377db51bd8774de1e8153dbe7f23eb783310bcb5d57212"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g07-r04.json",
+      "sha256": "5b3d65dd5787c07b5b8e9193a9ccf0ec2f1d92949d24cfbe8067e0fee27128bf"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g08-r01.json",
+      "sha256": "4571393edbdf106b78eb34e556a62f546c040fca8f185dfb23bc99144ca1d106"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g08-r02.json",
+      "sha256": "12fc87a480da584ee0c9b76f4724a7a03c1046221fdc6464ed14d8f962e2831e"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g08-r03.json",
+      "sha256": "342af0b89eb0530574682b5ac383777392526a67317e404127f1eadf3b7fb65a"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g08-r04.json",
+      "sha256": "9da4896810dadc7265c0a28cba14ef15ff5afdfda0489cfdeb8ba4c5c1d73e24"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g09-r01.json",
+      "sha256": "514998285252debfdbf3b2a8ba54171cf1bb6fa71def4b3896c0aa087f6eebc5"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g09-r02.json",
+      "sha256": "f0da1fd5f3e2847dd0505792ff7961eb78c13dc4e715f91fa5f9f7f116e70180"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g09-r03.json",
+      "sha256": "6d4ed1823a8d3d4be5b4bc93050236973759d77e92c1467de758c96c12d3c171"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g09-r04.json",
+      "sha256": "6e23a3be24a4890304c92d9d365bb895550752f32d2005a4baed36c864cfc7dd"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g10-r01.json",
+      "sha256": "9718092dca8797d7ec1e979b88d3835710bd691cebf0bb6398464d78b3b90372"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g10-r02.json",
+      "sha256": "0aa924ddb545e2245493c61f8ddee5fbfbd9c3dbc3fbd825bc1d6d6f66f63175"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g10-r03.json",
+      "sha256": "057ea32393eb4beb5b2223af04c229133a14f460af888364ce47a17ab69373b3"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g10-r04.json",
+      "sha256": "7d528fcf9b8ba25020902157eb7975db59fe1fad8f34538143ea9b38df7d71d6"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g11-r01.json",
+      "sha256": "24f60b2fb8025fd94641dc85081af27fd1231bc28e524bc1276833f7dc24e089"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g11-r02.json",
+      "sha256": "f90d62853c3c52d39a4130c2c4b5c453e45c57d5f023c3323beb9cefc91f2702"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g11-r03.json",
+      "sha256": "51c320d49cefe7e16b4ff52e1c5355aceb00e3809a306efa6e99c27eae93323f"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g11-r04.json",
+      "sha256": "0575e5185ad5304e10e0a13d6a12c6f1104dfa3f48c7e0d75aafed706739162b"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g12-r01.json",
+      "sha256": "220d04e49ba0eb18b6a381e465f3482b2cc1c13a74273883d2b9c592af453e8c"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g12-r02.json",
+      "sha256": "75769395857a79b14a7c4232ef9a5a902ec712c3b9ce387d6d8c2a56731907c1"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g12-r03.json",
+      "sha256": "c58c4ac731487a190173c5ee6ea6c03fb9287145827be78eae2a667e62570a53"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g12-r04.json",
+      "sha256": "9ac6a97f01ac55ba0260caff746ba54ab76a5c289957af9f3c67495a0710a10a"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g13-r01.json",
+      "sha256": "5785a87b40b6ab89270eb6e3707d828212a676dee65acde675d43d5f62e55bb7"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g13-r02.json",
+      "sha256": "80b77857cafc883a8bb84f309033f01677fef1ffc65a1d7f9ab7aa6ef904cd0c"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g13-r03.json",
+      "sha256": "89edd7be6db16b68deb33760ab0ca044bed0efae71091a6fbd94b0287a6dd573"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g13-r04.json",
+      "sha256": "076c40909e6f1ab4087baf261c9a784908a406c0ec5152d147ae05d457d8968a"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g14-r01.json",
+      "sha256": "e7b6caa6a5bfae22ec7be37e607e85dbf9326de50bad83f37168477db2ba26ae"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g14-r02.json",
+      "sha256": "c1af70aaff54cc1abf31fcf90e7e9fe8d641e4849f7e50db39cd5f0e233b8c72"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g14-r03.json",
+      "sha256": "51526b69b90496c216e4412c23c1cfeb55c9fe52929c7ab64145d8cc9d9d0645"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g14-r04.json",
+      "sha256": "32f5116716d00c69d489a5486a294c05a13b2f058a745f0f69e428769f3ede75"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g15-r01.json",
+      "sha256": "69cbb893bd1278c997c16f8b25f47525b2dc4986e96a7c72e83cc8169fcb9a5f"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g15-r02.json",
+      "sha256": "b98b80dfb41341a3328b98ed3df3e5452c454b5f28bfbe010b3f5ad8e6372efe"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g15-r03.json",
+      "sha256": "1bb64c10cce2dc9d39fbb614e92d7cc0f4476e7f5453980bae5aa1b070909ede"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g15-r04.json",
+      "sha256": "130ba46dc18bd5e81b660c3e8df9a2523926d4fefe3e21de887b79b81387f84e"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g16-r01.json",
+      "sha256": "b6eea5eb1309abe3ef7f29b8ec40223d0745afe97451ba4e66c745c84e392c04"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g16-r02.json",
+      "sha256": "77cd681ca7f89ff5f342acb319059353ca52f397c8defb00460478377292758b"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g16-r03.json",
+      "sha256": "3f5dd9a4d6328b7438447110b1037479966a53ed2d7ab11cf9594206f2105f49"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g16-r04.json",
+      "sha256": "1cb5204665749777eabb6b21e62023aa4661fdb65da1ee9ccb238d9bf70b29d6"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g17-r01.json",
+      "sha256": "1d15380c6b6a5ebb6ba3cdda8fc85209968d632af577a01e96901e535631033b"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g17-r02.json",
+      "sha256": "b2f1df0b098ef8bc0bcb8fd01262972f03ad9c06aa6f94e96232c7c09e47964a"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g17-r03.json",
+      "sha256": "4f954b8d2d5cd735afd3533bd7b930bbad2f3dd50ab3d0bba0be9a00f209a670"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g17-r04.json",
+      "sha256": "ea1f24f8bd4f032bb4316d5719488667bb5a0e3f0eff702a547cba3134faecf9"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g18-r01.json",
+      "sha256": "1951b81ad02b80d4c3a7cc75b29447e9d1675407cb684bba04e82aafbe54c8d9"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g18-r02.json",
+      "sha256": "1b786007bd0331ba803371f823223a201d08c0e1d96ee086a02e24fd5b699e6a"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g18-r03.json",
+      "sha256": "a5d25f147bff299393293edb9d8b88432213b7c5568f4d4bd02894be63e93e77"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g18-r04.json",
+      "sha256": "e42cf551270e319a3230ba84b8f51979e1ac68ebb58c6fd46a2471b9befadc72"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g19-r01.json",
+      "sha256": "a55b9d0bf7c9185bde927dc0c711f71c1d04b825840b2999fb41f4f6c2087048"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g19-r02.json",
+      "sha256": "f8536fd740db0b752311705102b99113af45a4aa3cf8ef507c59dde214b75188"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g19-r03.json",
+      "sha256": "36a23ff94585dfa67a534bc8bcad424793d9bdb7bc3747a930f854ecf50a3e8a"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g19-r04.json",
+      "sha256": "d8fe8edc35fd17412c8d2c5ed5220a992c8b741d904a524fbbe6ddfd2b54deeb"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g20-r01.json",
+      "sha256": "0861b6ed2f3c9f4116817d2c750adee437794b2ec2cd7a14563b306221a149ec"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g20-r02.json",
+      "sha256": "5448c7410535dfd1aa13bde4f40523e841beb0289b6592134dce2defc0b8af3a"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g20-r03.json",
+      "sha256": "dbfd8a1097f2b1cf672b9f46b700e834eaa214b4589e78c9c0e81cec28bbbffd"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g20-r04.json",
+      "sha256": "b3ecefd8f8989edef75301b8a6857f99d958619c4828adaffd306eb0ae0e8fb5"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g01-r01.json",
+      "sha256": "b238e1d854313e46e083bc5464e8448edac07e49fab764ee4ab5ef10a3b845ff"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g01-r02.json",
+      "sha256": "e33f36464431284eaa06bc4f55beb26330ab53afbfa1655b6498ca5eb7c87f80"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g01-r03.json",
+      "sha256": "4fbd8b540e24f68b5f7c4ba9f8afe9d20b7b022710dd08876d2360a7c4264037"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g01-r04.json",
+      "sha256": "05c7f3eb5c6c28ab562ad090aa60532f5e30c4b7ce9a5ec9e45043ec02277140"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g02-r01.json",
+      "sha256": "afa045f95bbd98d929ccbe3306d0c6d9e89b630d86cd23f366f6f8ff8744e4f9"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g02-r02.json",
+      "sha256": "cdeff3c0f46c61f8cb5371ff90c5fc75818dd9543ea3bdeac316483d70afca5e"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g02-r03.json",
+      "sha256": "c9350cdd2fc0a560c33e22573a720aafcb236ed6ab6a28708fa26751305a4789"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g02-r04.json",
+      "sha256": "267a02f0a059a3f0f787c713088719b74244fcd2e61b0edf33006ebf97ecb289"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g03-r01.json",
+      "sha256": "32972c66ac0802f52d017dc4b6a0399e95e7777ab50451cfebcdadfecf968fb0"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g03-r02.json",
+      "sha256": "d5b88d6cf87ad07279bb1e5e800f01944650a81d914cb9227c36d6ae668756b4"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g03-r03.json",
+      "sha256": "19ccce0611b7a6c32491091c2fa839b8516db0f0d30261d0bc059ce9c1a31902"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g03-r04.json",
+      "sha256": "0190a23e3cf96ca21ded7a9708c12cdf1aa13899f929f59d2e7ea593b6be1828"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g04-r01.json",
+      "sha256": "42352eb9c4d312bb0024464082c82875c3c05e2f6fb148c004d8e3aad0ac7082"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g04-r02.json",
+      "sha256": "63fd48548dca5bff86e7b3460dcf31f08e3604d5b37700fcdec97892d0d03e42"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g04-r03.json",
+      "sha256": "f46eed6921290608757f4dbbd134dc12ad50e192d6e6227f28209ab38b8a2faa"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g04-r04.json",
+      "sha256": "7b5b28cb08c6fd1651e83379b10d91e49105dac7eb4e63ec0d4cc69a8227e83b"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g05-r01.json",
+      "sha256": "f5d64069cb721a4b06fc6259eea44d2f4c4cb14364a61404b15b0a8ef93a6522"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g05-r02.json",
+      "sha256": "d10e44c634e094c28cbad4406bc9f01bf143ae11d31c1acd6082042a4df909ea"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g05-r03.json",
+      "sha256": "8f2d256296a4a0bdbe76b18e5a052584555267f4b44753a9ce3f7ccc05e1c94e"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g05-r04.json",
+      "sha256": "3d21319e3f3e0e355c5227698d2933dab18b0594c708decd8b12e9486bea033e"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g06-r01.json",
+      "sha256": "56e832f20c2628774b26a00dfcfcb779300d579bdfa73a8d4b2a39afdb77e075"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g06-r02.json",
+      "sha256": "20086d4c7789219904b764055b620bd0b39f60fa42fe7c862e6955dc83e78e4f"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g06-r03.json",
+      "sha256": "0b581234c9ae38226d6c3e682f23dc25c4491ae293f36fa05b86ed924b9bd4f0"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g06-r04.json",
+      "sha256": "0333c8d5865e4f5e5f4a803f8356e239aa69b0e0b871537cec92ca7925adb4f9"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g07-r01.json",
+      "sha256": "b27579375e54b8eb9548aa1cc1e1fb1b6b30afd5f1a1385faa28276a6903b314"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g07-r02.json",
+      "sha256": "e0d8c5665e9946edda971ce8691838d09d093d3eb6e1b5bca2c5efb36184d2fa"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g07-r03.json",
+      "sha256": "7dd2f1b0100dd308a2d7f83caf9ee1ddcfe6cb122690aa892d87d40293a8f6d2"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g07-r04.json",
+      "sha256": "954094869a06e3a56761777b0dfca812801084b11c2d13fa5421f41d5f8214d2"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g08-r01.json",
+      "sha256": "175c3c237f264669f2ddb01c51e5fa89f82f3c8357b23eb303038c28aed7ee02"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g08-r02.json",
+      "sha256": "94eed073e1874a7901ff285d209fef4fa1e859540f5bc38e81a006e11cb1b9c2"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g08-r03.json",
+      "sha256": "0f826d6373d0ca90e6a95c9835834addc8faac3dfd7ce53673de13ee917913bb"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g08-r04.json",
+      "sha256": "8814a97ab953458a5c7fde342bc7d5634ac51c1e3b6db68399ee765c50e555d9"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g09-r01.json",
+      "sha256": "0d9c7d47c71bbeb524f3e5fb492f8f1d82b9cb42c478f75b625358f66dbc6fad"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g09-r02.json",
+      "sha256": "5aea3594971d796e46393fa6116fc0de9bcf99350671d66fd26c8f795a428cda"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g09-r03.json",
+      "sha256": "e1900dde2c174d0e81954a19d504d01829cb04f01512c1a9a6fda8f0bb2c89eb"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g09-r04.json",
+      "sha256": "d28169fdfcee8eecb9c8df15a56d0d382c18e3f96524ee1776b5f66a94efa6ea"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g10-r01.json",
+      "sha256": "9a73b91de983928cd9e0e62b72a4fccac4556cb20a405ace82101dae8a940f70"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g10-r02.json",
+      "sha256": "0f7319134f207810f3ae68638c0b13f17c720ce0d57e985f3b578375a1c6bf45"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g10-r03.json",
+      "sha256": "82f53cafd0a88e5a5ccaac010b6a9e9da6caa78c68b9e9329d08e04f5f48c262"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g10-r04.json",
+      "sha256": "a51c967b927206ec80a9a6312b933913dfcdc84806542d1d03c3554ed1ad2f45"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g11-r01.json",
+      "sha256": "25536f44be4cf64c43cbb793e1906a7b0110b215fc6fdc0aee472e0a979158bc"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g11-r02.json",
+      "sha256": "505536b0d19ab1f5fe303cb63602a50cf9026810167eeb6fd7ac7b26b1601296"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g11-r03.json",
+      "sha256": "24c10d7c0a81333161b7a39b36bdb1c7c7a22c17bb25c03f8e54e3a3c0faae37"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g11-r04.json",
+      "sha256": "8d9b897b1e0492ba1c54f649ed7ecb8e771877ac293a1ca867c8828c549e03e3"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g12-r01.json",
+      "sha256": "a7a1646d3d8fd4915406e702fc1840dde9ea976fa5cce5c31763dd5aba44983b"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g12-r02.json",
+      "sha256": "f51b8b70787c626b5ad8467d0ba804aba58de05bb5ceddcf8ea8abe8bd9e6f63"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g12-r03.json",
+      "sha256": "f1fe7174cab4cf09c48e9105845792756e42d29c1dbd104613531b6a1c45ec9b"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g12-r04.json",
+      "sha256": "9c37483f6ccf37a545a4c62d3c5cd2503151f61986550e097e51f7d1609da954"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g13-r01.json",
+      "sha256": "668a30dc34efe62e1f985d46ff16bde6ac73295a52c4ba95d8e496ef7b20398e"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g13-r02.json",
+      "sha256": "a2eca22edaaf1fb052451e7c83277569ab244fcdaf7a282d78a8e75ff7f1450a"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g13-r03.json",
+      "sha256": "1c67ea428de98da86ed31664e0e351812e921a271e635d035e27dc6c266a0902"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g13-r04.json",
+      "sha256": "bd4b7b46d5ee2cc421ae1dd0051d297604273e1565c548aeafd76036518e353c"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g14-r01.json",
+      "sha256": "517c8b1ea4a072f5891934b99eabc03ba8cffa7173616eadeee3b0d9a2d0f080"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g14-r02.json",
+      "sha256": "dc8b1cc32ac63c0c6064093e29b590cf86416bfa7f34f949b9b9a04865d7ed0a"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g14-r03.json",
+      "sha256": "54b5d85d9a17d515551b5a8f9a66d05d39a0fbf1f3cf46377d71d02434b15d58"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g14-r04.json",
+      "sha256": "e645c2c36cb284efedecac37993d2d96d72a0d87078750a7529d9f35e52caefc"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g15-r01.json",
+      "sha256": "ccb34e7e564a30b4b5c4891bad51948cff76d882391c13c850876eeed65b227d"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g15-r02.json",
+      "sha256": "43102eda0701c7e56645ab6212b6994958135c22360634c68bbc1ad8863ec0a9"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g15-r03.json",
+      "sha256": "a2e5152bd926ddb9cc946e5dd3739e727787fee16f1bc4954a8bc9deb1941865"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g15-r04.json",
+      "sha256": "367b3e3e7b678616679aa2b49da0c15c283da3437e3e82ba7f06851fa030d523"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g16-r01.json",
+      "sha256": "e557234597e098c78129dbdad2e820dbd1e522d779682110605b93bf3b43bdc6"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g16-r02.json",
+      "sha256": "1af6a62117290fbb6838cd623de1294cb25a778c66867a23af8807d6a989ed50"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g16-r03.json",
+      "sha256": "d85eb04b27c821fb60d7cf83a43df5f147d901b0e93b8e83470faafc53bf8444"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g16-r04.json",
+      "sha256": "fe0cac4303df0373bec87313c9c797bbdcdb29f7a7e8429fe4d4212dfcec717a"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g17-r01.json",
+      "sha256": "01fb515b1d4cc7fe6112b14551c50f9c1a247aad89f0b157a48f28c4f64fc92a"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g17-r02.json",
+      "sha256": "b88d7d1d3be8b012572322589c8629195f8042a48ae44b9fc0ae859eeb7bacc6"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g17-r03.json",
+      "sha256": "3452d9c02810052becb4bb020d3b39786110b9cdeb043a0dc88814e684add83c"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g17-r04.json",
+      "sha256": "fd4ed09f42f26eee6d9561b1fb8f968a46f4e127839993c5f61475c085c0a4a7"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g18-r01.json",
+      "sha256": "7a0b7969d18952ab9f3815c76c5189a9a3008cad3a026942de1999ddfffe42f4"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g18-r02.json",
+      "sha256": "8df015cfed6d96f203bd75a026c7b5e4c77cf105da59f672010b8afce749c35b"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g18-r03.json",
+      "sha256": "8ab6de9919661211610c1e39c69d366dadd63d83e38daa95d49a88ec43aa6888"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g18-r04.json",
+      "sha256": "67e14e1de47fa50f7282dc656e6bb1214e98c2707da4d320015c73f8841b09bf"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g19-r01.json",
+      "sha256": "b798e54fe56f2cdabe155541c7fdd0a92950e649be07598e5a81c0538d65ac4e"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g19-r02.json",
+      "sha256": "59aabb00b4557c7d247f4dd49921eee92b613bff061785d69b5744586bc004bf"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g19-r03.json",
+      "sha256": "04cf8252e6077fc30ecdd6397573aa649be375205daae196bc4dd3fbd9e45ebc"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g19-r04.json",
+      "sha256": "c7a76cac95b2933dedf960e497a5831e9abc25eac659cd045a4a86c64f77998e"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g20-r01.json",
+      "sha256": "f5694943b1a2ad512f35c7bb15d5507dd3b7cd65b750b4edb74adff6dfc31669"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g20-r02.json",
+      "sha256": "22f2916525db2ff80ea3aa5c3c00f4b2e2fa56f9c4e3bd64b74e0be9ddfd295b"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g20-r03.json",
+      "sha256": "d82ea70ae6d76ae1ea9ff9e3aa1a4d59ddd448d1f9ccf3383651a7b669192386"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g20-r04.json",
+      "sha256": "51769efb758f99d0105b667e8d11350492a9f08fdd481f59514e4c17d8523a27"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g01-r01.json",
+      "sha256": "ddabfa4de39646abac4a34097539f4cc87c70c93db408ea2d3cf8f9027a5fab1"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g01-r02.json",
+      "sha256": "37116467db450854f00c5c86bbc9e7019c69a6810b099182c9dd22ba48ce1c1e"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g01-r03.json",
+      "sha256": "9eb92bc1ba855c5957b62e17a57c116754fbd429b1e9d28679d7b7f90e4b5d7b"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g01-r04.json",
+      "sha256": "2aedfa1a44573f95a150d44f63a150c7fc24dcaddff45efcaebd870031393aca"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g02-r01.json",
+      "sha256": "e1ab319a733caf0ad79f30f4f6a4a1187016cd8290b85687387cc00afc5a928f"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g02-r02.json",
+      "sha256": "7941892bd3a9879ad47b56ad71f76f1f02b13ba93dc74960b93f91d8313ca4e7"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g02-r03.json",
+      "sha256": "e1aa264f834dd1f35506403363ddca45be27da990b465254937a4459e81c9208"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g02-r04.json",
+      "sha256": "f482dd5bb4ce877b78db2e0832d953ad797b8b38f317eab66a30f467365ca13d"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g03-r01.json",
+      "sha256": "1a065fcd0247a9baf946585cf5262922a35f8e6c2c07c69aa2307290bb3b3da9"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g03-r02.json",
+      "sha256": "f3b123171a330cdeef17168141fa66e75751a108b388854f36404f0785802892"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g03-r03.json",
+      "sha256": "71beea66a8dfec334cfebcda0a366e6e2f0060f41a0ff892f0bdb463be0cba4d"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g03-r04.json",
+      "sha256": "0c9f1ed65b3c582de2d5fc9d9023bd8dcddea8d7caa885211e9d431d74aafdcf"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g04-r01.json",
+      "sha256": "3102d214ca92da7cf736dfd8b426804620ed9c4fee6419e1aa10d054e71e520f"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g04-r02.json",
+      "sha256": "5f19167c84aec1fa24435cdc0e11a534d0c0caf90eea1b17504a8a499a02efbb"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g04-r03.json",
+      "sha256": "aab36310385448bac99a71ed51b60b3790548e765e98b069a71090d80e005b5b"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g04-r04.json",
+      "sha256": "c8ad6c29b1fd60fb5a676847f449f6918133abe97a41f347b1a2a03d5432cb9b"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g05-r01.json",
+      "sha256": "e7a2ca8fd19ce1d9737ca08289762359978867e66e6cd5399dd7c8226f8b48b5"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g05-r02.json",
+      "sha256": "1ab07998ac292d41716b60ffe6921223b25cbc2b77b53f7a40daf40ad6c0fd13"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g05-r03.json",
+      "sha256": "d74b84f1f527e24429c18dd98d01167e80e26006dd2db18c015e553aedf2064c"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g05-r04.json",
+      "sha256": "9dcfcd82b7e3075607a0e8765e6369d24478fa20afa1ff1409035f672749c013"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g06-r01.json",
+      "sha256": "f47288b1178a5ec777b393f336fb9738104ce9c70ef5d45cabbb172e73038fdc"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g06-r02.json",
+      "sha256": "cfcfe0f0bd506048ee2f464f65d32eb430fec6311c853e876094571ea533c97b"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g06-r03.json",
+      "sha256": "e5d533e85adc4057c4c511532ec558f2b89a3587badc02c2061fa462980ac024"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g06-r04.json",
+      "sha256": "e08b06dbd71ca02f4c5231a0aab55d3e7387c8d26a443db057cb7bad6c61c32e"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g07-r01.json",
+      "sha256": "9c9b60e72627fded6489a433b64b109b4d261c0b0f3d76b5edcb096619fdab23"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g07-r02.json",
+      "sha256": "2289b309fb6941815308fd65c381cbb4f19043b30b64a0a09399b75ea3a81c66"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g07-r03.json",
+      "sha256": "1e6f85bec70f5f4a68c06f0899051bab42a0306306ff4c573f49c34a5877fd6d"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g07-r04.json",
+      "sha256": "b2efc0a8910fb33cacb4b6f287190f5fa260c5046223e0348d233e088b7b6a94"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g08-r01.json",
+      "sha256": "d9eb5e8b4439fb4d69651b303e570c41b3098d9896a6ec9191524a1e8f5cb04a"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g08-r02.json",
+      "sha256": "716733ee53487df9addde8f88e6b06e48018216d3a91cc613e1e79bbe2f4fdc1"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g08-r03.json",
+      "sha256": "c63873b3f11b1d6a9b389ed2f9f584552dbd0d10ad7ac243f28577e670779420"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g08-r04.json",
+      "sha256": "87d3e89730be50e5a21d2dd673fead84ee1578449cfaf42f7ead9b05f7989704"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g09-r01.json",
+      "sha256": "85da0342114efc1ae4571c11876afb639e85faa613940e7c7e71dd0b5c8a97a8"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g09-r02.json",
+      "sha256": "6f0d5aa60836a4b9052002909a849f3480540ce7ef7986fc65e77b1a265a618b"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g09-r03.json",
+      "sha256": "20995d432c80b7f1d6e3f09ebf59962f5ed2dbee89641b0644baf0bc106c4d25"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g09-r04.json",
+      "sha256": "bd57689ada2e97e0b9276a5c2978c48245027d810e629d1815f809b21d723223"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g10-r01.json",
+      "sha256": "5ad1ca4e5ca9a680f0372d18b412e2da843b409d40cac7402e9e14320a32a78f"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g10-r02.json",
+      "sha256": "d333445e90803bebb5ab643f148468ab03cbd3ea64803310291c0dec918f75a2"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g10-r03.json",
+      "sha256": "2eb21acacbd4445e82c7f3d07acb6a60ede257161ec4b2d0f0b62d0532703aaa"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g10-r04.json",
+      "sha256": "90b4434f65329b55b15fed581144faf68477bf5e2b48bbe45f8298f8cd9affeb"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g11-r01.json",
+      "sha256": "4cc00ae55d6d0599bd52b00d0339f112c7527c8812d81db5119ad99bf4383779"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g11-r02.json",
+      "sha256": "e8d07ee70271778c385e47b52046fea946b148040d0684eb668a210faadcf049"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g11-r03.json",
+      "sha256": "27f9da5358865bf6cccce954f686743ebbde90d6f82ea6b737a3f62cbbeb8244"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g11-r04.json",
+      "sha256": "e425bd81012c8512c9a5bae834c8b4ee81cc803e9170e4dd81436fc0b015f3cd"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g12-r01.json",
+      "sha256": "d6bcc7701b98167ca38c083015fa348dd371d860d952f2842b584c18445f88d0"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g12-r02.json",
+      "sha256": "9a7bcb8c877617a25a312e9168bc898f6da6d8da7a4f72716069926215745f89"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g12-r03.json",
+      "sha256": "1d7a048127c7a4951cd20bb407aa5c3ce25424981c2ee105c548a34024c5a901"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g12-r04.json",
+      "sha256": "d6a6c134308875c899510ba1d673ffa2faa21198506d266eb3ff9332bd3e2b6f"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g13-r01.json",
+      "sha256": "67f1072ad9feac4a76eb3efbf6edbf8c3914a0d186edc89f95d2a9f5356fb04e"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g13-r02.json",
+      "sha256": "e441be679628b9a578274ec30c09a5c9acb7586d41a4306dcdc8cc0d8ed510a1"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g13-r03.json",
+      "sha256": "151f42f056d7af9664027d2d4d1688c5279cc8da5caa20f38ee1be13c007925d"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g13-r04.json",
+      "sha256": "d70bbd07a6f08393171d779c65ff373cd5500544312c85f9b44d33b00b0d9639"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g14-r01.json",
+      "sha256": "51bc98d692daae9dd3626e3185773eeb7f8a35ea18de392da4b2ffc258223c2e"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g14-r02.json",
+      "sha256": "71f41dd8e5f08b9edf5c2a6e5c3ea37a928ef27a03e9fb85db9b32d9aff7594b"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g14-r03.json",
+      "sha256": "4a15715b83b1b4de884efa4e91c04be8d1b9ba95d2350ffa4e9b6af57e1c383b"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g14-r04.json",
+      "sha256": "723e8fe88db7e352bafefa5445a5450c38b70fa0614cbcaaf8614b03b8e16fcd"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g15-r01.json",
+      "sha256": "17caa2e1b0055861d9248d2d413275d98b9446ced47a9149794a1ee823e8316d"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g15-r02.json",
+      "sha256": "637436fc6e24e78c6b8131f65b16afe19211cff9bc8fcdbaacfd5eabb7cf04f8"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g15-r03.json",
+      "sha256": "b96d8f199d67808b592ed04b843e8dc58b2681b828047ebfa2bf038687f6a358"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g15-r04.json",
+      "sha256": "8324b4927c5c38ab21bf1d7f53dcc754dd8abfa07437fc54f7bb8137457d8fd4"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g16-r01.json",
+      "sha256": "621caff6eb890298df50ddc1a4ffb3d823bddc090533bd6bd73f91e8830645dc"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g16-r02.json",
+      "sha256": "49a6b88119b6e98ee2117c562707e13139eaaa2b60596cb37e6324ba31bf6f39"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g16-r03.json",
+      "sha256": "4a15c705b5b4124c543c042a166156dd6942eb7c8c784b78ebdefab4a1470e80"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g16-r04.json",
+      "sha256": "4a0afe41c2956c83996902d225c833562654e31ddfabfa2083cc11187be0b19c"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g17-r01.json",
+      "sha256": "3eac362628f60323e88b16ba65b1e08b2e2259c7b9b1557ac092ca05cdc28619"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g17-r02.json",
+      "sha256": "46197d6004f38b42e7e641832a123790c3c8db87b1584f701e76584c41748ee9"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g17-r03.json",
+      "sha256": "60aebe6ee4877c561a25fa4ca64d5d80a235521534ad3ad41918f64939319db6"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g17-r04.json",
+      "sha256": "b586114b9a55865a15203c7f1d12a78a176a0ec3f99006021266c14974015165"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g18-r01.json",
+      "sha256": "574a9952bd6862fd2b6ae1746b68b60dc444067a2e0a4bf188731a3cea58eda2"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g18-r02.json",
+      "sha256": "39b2ba67389f73b180b9cf7a463c68c0428b6a3b2ddeeb115f9ff67f637df32e"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g18-r03.json",
+      "sha256": "42c5f94033813591aed386aa92eb3caa333299665a1a435fdccd8d597668c71d"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g18-r04.json",
+      "sha256": "6ce633656e267e94d836ef9fcf600eee4ed8a5c9e32220b302d4229e76eb5a71"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g19-r01.json",
+      "sha256": "ca4461c98ec88aec416ef321263f95833d9a806a7d7c8f63e7e31ecd3f6d8f9a"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g19-r02.json",
+      "sha256": "51ae4776336819d8385366b7059f93c81c2c9d87391f59272bcd377b7cf6bac8"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g19-r03.json",
+      "sha256": "25b50cb1bac4f24f3bf089cc84d8e8007754b18cf68d54ab1db0ff15683aa450"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g19-r04.json",
+      "sha256": "071bbdd92f423113902678a644dfc52d55cdfaeb20c1aed03ba3fa3ee21f252b"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g20-r01.json",
+      "sha256": "c873abb678c511bbd642b425775db3c2d39857dab333b17eb1df133dc8c5d9dc"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g20-r02.json",
+      "sha256": "ea55621f6adfb06e57a66c1c718a9277ccc38225a5d72d7a42c07b62d36139a6"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g20-r03.json",
+      "sha256": "ff6f655f97503175e337213d16a0dd5e8f6d9d9694f59dc831dd50c38cab12a5"
+    },
+    {
+      "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g20-r04.json",
+      "sha256": "a7504cb9da742f68a4cb88e0d888a72848f214707f91b0f1bc31500fd4cc9224"
+    }
+  ],
+  "prediction_panel_sources": [
+    {
+      "file": ".\\final_research\\rq1_llm_baseline\\heldout_balanced_5000\\claude-sonnet-4-6_predictions.csv",
+      "sha256": "d677d35eb1e742e867864cfd631b5283b435502f9ae7df47b9ca80649932f163"
+    },
+    {
+      "file": ".\\final_research\\rq1_llm_baseline\\heldout_balanced_5000\\gemini-3.7-flash_predictions.csv",
+      "sha256": "e6618f2da3c2b2a96cf9c36aa16ffba7d74effd32e39d45126a7abb47c64ed71"
+    }
+  ],
+  "cases": [
+    {
+      "case": "S-a",
+      "rule": "maximum G-M minus B1",
+      "cell": "V2-015",
+      "learner_key": {
+        "graph": 4,
+        "replication": 3,
+        "learner_index": 7
+      },
+      "source": {
+        "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g04-r03.json",
+        "sha256": "aab36310385448bac99a71ed51b60b3790548e765e98b069a71090d80e005b5b"
+      },
+      "environment": "B_STRONG",
+      "budget": 5,
+      "values": {
+        "prefixes": {
+          "B1": [
+            "C17",
+            "C15",
+            "C16",
+            "C26",
+            "C10"
+          ],
+          "G-M": [
+            "C15",
+            "C16",
+            "C17",
+            "C10",
+            "C01"
+          ]
+        },
+        "outcomes": {
+          "B1": -0.0004324807733592506,
+          "G-M": 0.048659866535949794
+        },
+        "true_weak_labels": [
+          "C01",
+          "C17"
+        ],
+        "true_weak_count": 2,
+        "estimated_weak_count": 9,
+        "studied_truly_weak": {
+          "B1": [
+            "C17"
+          ],
+          "G-M": [
+            "C17",
+            "C01"
+          ]
+        },
+        "focused_concept": "C17",
+        "focused_trace": {
+          "B1": {
+            "step_1_based": 1,
+            "true_pre_action": 0.4407825487594322,
+            "environment_parents_true_pre_action": {
+              "C16": 0.6856156414567515
+            },
+            "disturbance": -0.024732264558040746,
+            "deterministic_gain": 0.02386730301132222,
+            "final_minus_baseline": {
+              "C17": -0.0008649615467185012,
+              "C01": 0.0
+            }
+          },
+          "G-M": {
+            "step_1_based": 3,
+            "true_pre_action": 0.4407825487594322,
+            "environment_parents_true_pre_action": {
+              "C16": 0.6868530453756461
+            },
+            "disturbance": -0.003300803075750876,
+            "deterministic_gain": 0.023975138514215545,
+            "final_minus_baseline": {
+              "C17": 0.020674335438464697,
+              "C01": 0.07664539763343489
+            }
+          }
+        },
+        "action_details": {
+          "B1": [
+            {
+              "concept": "C17",
+              "estimated_deficit": 0.8881973817186948,
+              "parents_true_pre_action": {
+                "C16": 0.6856156414567515
+              }
+            },
+            {
+              "concept": "C15",
+              "estimated_deficit": 0.8035180125528458,
+              "parents_true_pre_action": {}
+            },
+            {
+              "concept": "C16",
+              "estimated_deficit": 0.7272110652015493,
+              "parents_true_pre_action": {
+                "C14": 0.5537242417610675,
+                "C15": 0.5393661296177833
+              }
+            },
+            {
+              "concept": "C26",
+              "estimated_deficit": 0.7272110652015493,
+              "parents_true_pre_action": {
+                "C25": 0.6244759363097268
+              }
+            },
+            {
+              "concept": "C10",
+              "estimated_deficit": 0.6379550403831825,
+              "parents_true_pre_action": {
+                "C07": 0.6725839377710044,
+                "C08": 0.6106512523137432
+              }
+            }
+          ],
+          "G-M": [
+            {
+              "concept": "C15",
+              "estimated_deficit": 0.8035180125528458,
+              "parents_true_pre_action": {}
+            },
+            {
+              "concept": "C16",
+              "estimated_deficit": 0.7272110652015493,
+              "parents_true_pre_action": {
+                "C14": 0.5537242417610675,
+                "C15": 0.5457165362222826
+              }
+            },
+            {
+              "concept": "C17",
+              "estimated_deficit": 0.8881973817186948,
+              "parents_true_pre_action": {
+                "C16": 0.6868530453756461
+              }
+            },
+            {
+              "concept": "C10",
+              "estimated_deficit": 0.6379550403831825,
+              "parents_true_pre_action": {
+                "C07": 0.6725839377710044,
+                "C08": 0.6106512523137432
+              }
+            },
+            {
+              "concept": "C01",
+              "estimated_deficit": 0.5813908786710347,
+              "parents_true_pre_action": {}
+            }
+          ]
+        },
+        "mean_parent_readiness": {
+          "B1": 0.6245635896245694,
+          "G-M": 0.6260636764698982
+        }
+      }
+    },
+    {
+      "case": "S-b",
+      "rule": "minimum G-M minus B1",
+      "cell": "V2-001",
+      "learner_key": {
+        "graph": 3,
+        "replication": 1,
+        "learner_index": 5
+      },
+      "source": {
+        "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-001//g03-r01.json",
+        "sha256": "e4669bd5f685ba1c664673d086e37be5e3c16a8462b3324a9b4bfd624913ebeb"
+      },
+      "environment": "A0",
+      "budget": 5,
+      "values": {
+        "prefixes": {
+          "B1": [
+            "C20",
+            "C08",
+            "C09",
+            "C14",
+            "C23"
+          ],
+          "G-M": [
+            "C08",
+            "C09",
+            "C14",
+            "C23",
+            "C16"
+          ]
+        },
+        "outcomes": {
+          "B1": 0.05159360876159513,
+          "G-M": 0.0
+        },
+        "true_weak_labels": [
+          "C20"
+        ],
+        "true_weak_count": 1,
+        "estimated_weak_count": 6,
+        "studied_truly_weak": {
+          "B1": [
+            "C20"
+          ],
+          "G-M": []
+        },
+        "B1_studied_GM_postponed": {
+          "C20": 0.8971411598549671
+        }
+      }
+    },
+    {
+      "case": "S-c",
+      "rule": "minimum P minus G-M",
+      "cell": "V2-015",
+      "learner_key": {
+        "graph": 4,
+        "replication": 3,
+        "learner_index": 7
+      },
+      "source": {
+        "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g04-r03.json",
+        "sha256": "aab36310385448bac99a71ed51b60b3790548e765e98b069a71090d80e005b5b"
+      },
+      "environment": "B_STRONG",
+      "budget": 5,
+      "values": {
+        "prefixes": {
+          "G-M": [
+            "C15",
+            "C16",
+            "C17",
+            "C10",
+            "C01"
+          ],
+          "P": [
+            "C15",
+            "C16",
+            "C17",
+            "C25",
+            "C26"
+          ]
+        },
+        "outcomes": {
+          "G-M": 0.048659866535949794,
+          "P": 0.010337167719232349
+        },
+        "true_weak_labels": [
+          "C01",
+          "C17"
+        ],
+        "true_weak_count": 2,
+        "estimated_weak_count": 9,
+        "studied_truly_weak": {
+          "G-M": [
+            "C17",
+            "C01"
+          ],
+          "P": [
+            "C17"
+          ]
+        },
+        "action_details": {
+          "G-M": [
+            {
+              "concept": "C15",
+              "estimated_deficit": 0.8035180125528458,
+              "parents_true_pre_action": {}
+            },
+            {
+              "concept": "C16",
+              "estimated_deficit": 0.7272110652015493,
+              "parents_true_pre_action": {
+                "C14": 0.5537242417610675,
+                "C15": 0.5457165362222826
+              }
+            },
+            {
+              "concept": "C17",
+              "estimated_deficit": 0.8881973817186948,
+              "parents_true_pre_action": {
+                "C16": 0.6868530453756461
+              }
+            },
+            {
+              "concept": "C10",
+              "estimated_deficit": 0.6379550403831825,
+              "parents_true_pre_action": {
+                "C07": 0.6725839377710044,
+                "C08": 0.6106512523137432
+              }
+            },
+            {
+              "concept": "C01",
+              "estimated_deficit": 0.5813908786710347,
+              "parents_true_pre_action": {}
+            }
+          ],
+          "P": [
+            {
+              "concept": "C15",
+              "estimated_deficit": 0.8035180125528458,
+              "parents_true_pre_action": {}
+            },
+            {
+              "concept": "C16",
+              "estimated_deficit": 0.7272110652015493,
+              "parents_true_pre_action": {
+                "C14": 0.5537242417610675,
+                "C15": 0.5457165362222826
+              }
+            },
+            {
+              "concept": "C17",
+              "estimated_deficit": 0.8881973817186948,
+              "parents_true_pre_action": {
+                "C16": 0.6868530453756461
+              }
+            },
+            {
+              "concept": "C25",
+              "estimated_deficit": 0.5536371830191853,
+              "parents_true_pre_action": {
+                "C17": 0.4614568841978969
+              }
+            },
+            {
+              "concept": "C26",
+              "estimated_deficit": 0.7272110652015493,
+              "parents_true_pre_action": {
+                "C25": 0.6403675514756142
+              }
+            }
+          ]
+        },
+        "only_P_studied": [
+          {
+            "concept": "C25",
+            "estimated_deficit": 0.5536371830191853,
+            "parents_true_pre_action": {
+              "C17": 0.4614568841978969
+            }
+          },
+          {
+            "concept": "C26",
+            "estimated_deficit": 0.7272110652015493,
+            "parents_true_pre_action": {
+              "C25": 0.6403675514756142
+            }
+          }
+        ]
+      }
+    },
+    {
+      "case": "S-d",
+      "rule": "maximum P minus G-M",
+      "cell": "V2-015",
+      "learner_key": {
+        "graph": 6,
+        "replication": 2,
+        "learner_index": 2
+      },
+      "source": {
+        "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-015//g06-r02.json",
+        "sha256": "cfcfe0f0bd506048ee2f464f65d32eb430fec6311c853e876094571ea533c97b"
+      },
+      "environment": "B_STRONG",
+      "budget": 5,
+      "values": {
+        "prefixes": {
+          "G-M": [
+            "C01",
+            "C22",
+            "C17",
+            "C10",
+            "C23"
+          ],
+          "P": [
+            "C22",
+            "C23",
+            "C01",
+            "C17",
+            "C10"
+          ]
+        },
+        "outcomes": {
+          "G-M": 0.040643828065730914,
+          "P": 0.06910063949911588
+        },
+        "true_weak_labels": [
+          "C01"
+        ],
+        "true_weak_count": 1,
+        "estimated_weak_count": 5,
+        "studied_truly_weak": {
+          "G-M": [
+            "C01"
+          ],
+          "P": [
+            "C01"
+          ]
+        },
+        "focused_concept": "C01",
+        "focused_trace": {
+          "G-M": {
+            "step_1_based": 1,
+            "true_pre_action": 0.4350799141863328,
+            "environment_parents_true_pre_action": {},
+            "disturbance": -0.005816295309044804,
+            "deterministic_gain": 0.04646012337477574,
+            "final_minus_baseline": {
+              "C01": 0.040643828065730914
+            }
+          },
+          "P": {
+            "step_1_based": 3,
+            "true_pre_action": 0.4350799141863328,
+            "environment_parents_true_pre_action": {},
+            "disturbance": 0.022640516124340183,
+            "deterministic_gain": 0.04646012337477574,
+            "final_minus_baseline": {
+              "C01": 0.06910063949911588
+            }
+          }
+        },
+        "deterministic_gain_identical": true,
+        "action_details": {
+          "G-M": [
+            {
+              "concept": "C01",
+              "estimated_deficit": 0.881175605609115,
+              "parents_true_pre_action": {}
+            },
+            {
+              "concept": "C22",
+              "estimated_deficit": 0.881175605609115,
+              "parents_true_pre_action": {
+                "C18": 0.9127390829451772,
+                "C21": 0.7569663901937864
+              }
+            },
+            {
+              "concept": "C17",
+              "estimated_deficit": 0.8480231047037716,
+              "parents_true_pre_action": {
+                "C16": 0.6785540303142679
+              }
+            },
+            {
+              "concept": "C10",
+              "estimated_deficit": 0.7902408457961102,
+              "parents_true_pre_action": {
+                "C07": 0.739339518779057,
+                "C08": 0.6286318262072093
+              }
+            },
+            {
+              "concept": "C23",
+              "estimated_deficit": 0.6271531692482631,
+              "parents_true_pre_action": {
+                "C22": 0.7454905570102853
+              }
+            }
+          ],
+          "P": [
+            {
+              "concept": "C22",
+              "estimated_deficit": 0.881175605609115,
+              "parents_true_pre_action": {
+                "C18": 0.9127390829451772,
+                "C21": 0.7569663901937864
+              }
+            },
+            {
+              "concept": "C23",
+              "estimated_deficit": 0.6271531692482631,
+              "parents_true_pre_action": {
+                "C22": 0.757618580488666
+              }
+            },
+            {
+              "concept": "C01",
+              "estimated_deficit": 0.881175605609115,
+              "parents_true_pre_action": {}
+            },
+            {
+              "concept": "C17",
+              "estimated_deficit": 0.8480231047037716,
+              "parents_true_pre_action": {
+                "C16": 0.6785540303142679
+              }
+            },
+            {
+              "concept": "C10",
+              "estimated_deficit": 0.7902408457961102,
+              "parents_true_pre_action": {
+                "C07": 0.739339518779057,
+                "C08": 0.6286318262072093
+              }
+            }
+          ]
+        },
+        "only_P_studied": []
+      }
+    },
+    {
+      "case": "S-e",
+      "rule": "maximum GM-TRUE minus G-M",
+      "cell": "V2-002",
+      "learner_key": {
+        "graph": 6,
+        "replication": 4,
+        "learner_index": 6
+      },
+      "source": {
+        "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g06-r04.json",
+        "sha256": "0333c8d5865e4f5e5f4a803f8356e239aa69b0e0b871537cec92ca7925adb4f9"
+      },
+      "environment": "A0",
+      "budget": 10,
+      "values": {
+        "prefixes": {
+          "G-M": [
+            "C10",
+            "C16",
+            "C17",
+            "C21"
+          ],
+          "GM-TRUE": [
+            "C24"
+          ]
+        },
+        "outcomes": {
+          "G-M": 0.0,
+          "GM-TRUE": 0.08054990975890791
+        },
+        "true_weak_labels": [
+          "C24"
+        ],
+        "true_weak_count": 1,
+        "estimated_weak_count": 4,
+        "studied_truly_weak": {
+          "G-M": [],
+          "GM-TRUE": [
+            "C24"
+          ]
+        },
+        "truly_weak": 1,
+        "missed": 1,
+        "GM_studied_not_truly_weak": 4,
+        "symmetric_difference": 5,
+        "GM_TRUE_minus_GM": 0.08054990975890791
+      }
+    },
+    {
+      "case": "S-f",
+      "rule": "exact weak-set match, maximum truly weak count; else minimum symmetric difference",
+      "cell": "V2-002",
+      "learner_key": {
+        "graph": 2,
+        "replication": 2,
+        "learner_index": 18
+      },
+      "source": {
+        "file": "artifacts//SimulationV2//reviewer12-ext3//f8bf74f7582c4f6c49f379ea36625155c95e3607760560d8d364331622ccc5ed//cells//V2-002//g02-r02.json",
+        "sha256": "cdeff3c0f46c61f8cb5371ff90c5fc75818dd9543ea3bdeac316483d70afca5e"
+      },
+      "environment": "A0",
+      "budget": 10,
+      "values": {
+        "prefixes": {
+          "G-M": [
+            "C01",
+            "C05",
+            "C06",
+            "C12",
+            "C14"
+          ],
+          "GM-TRUE": [
+            "C09",
+            "C19",
+            "C08",
+            "C16",
+            "C10"
+          ]
+        },
+        "outcomes": {
+          "G-M": 0.0338911620333136,
+          "GM-TRUE": 0.03456606663720591
+        },
+        "true_weak_labels": [
+          "C01",
+          "C02",
+          "C03",
+          "C04",
+          "C05",
+          "C06",
+          "C07",
+          "C08",
+          "C09",
+          "C10",
+          "C11",
+          "C12",
+          "C13",
+          "C14",
+          "C15",
+          "C16",
+          "C17",
+          "C18",
+          "C19",
+          "C20",
+          "C21",
+          "C22",
+          "C23",
+          "C24",
+          "C25",
+          "C26",
+          "C27",
+          "C28"
+        ],
+        "true_weak_count": 28,
+        "estimated_weak_count": 28,
+        "studied_truly_weak": {
+          "G-M": [
+            "C01",
+            "C05",
+            "C06",
+            "C12",
+            "C14",
+            "C21",
+            "C15",
+            "C16",
+            "C17",
+            "C19"
+          ],
+          "GM-TRUE": [
+            "C09",
+            "C19",
+            "C08",
+            "C16",
+            "C10",
+            "C17",
+            "C22",
+            "C28",
+            "C06",
+            "C04"
+          ]
+        },
+        "truly_weak": 28,
+        "missed": 0,
+        "GM_studied_not_truly_weak": 0,
+        "symmetric_difference": 0,
+        "GM_TRUE_minus_GM": 0.0006749046038923151
+      }
+    },
+    {
+      "case": "P-a",
+      "rule": "highest BKT probability among correct held-out responses with at least five earlier learner-skill attempts; ties numeric learner, skill, interaction order",
+      "cell": "RQ1 held-out test",
+      "learner_key_sha256": "2b8af4f1aad5cbcd753233ded73da49397b21fa1c902370a3683f2e4b7866268",
+      "source": {
+        "file": ".\\final_research\\rq1\\final_run\\test_predictions.csv.gz",
+        "sha256": "bbb427a34d477ce023b9305ee5a1bdc72a728c44a0c860a4f1621aa726f8138f"
+      },
+      "history_source": {
+        "file": ".\\research_plan\\assistments\\derived\\candidate_kt_dataset.csv",
+        "sha256": "0f5314ef183a7fe480f9d6f577c6a1261c48f7215827ba6388b2b0fcdb944502"
+      },
+      "values": {
+        "learner_alias": "held-out learner A",
+        "skill_label": "Mode",
+        "earlier_attempts": 11,
+        "earlier_correct": 10,
+        "predicted_probability": 0.9218212552278636,
+        "observed_response": 1
+      }
+    },
+    {
+      "case": "P-b",
+      "rule": "highest BKT probability among incorrect held-out responses with at least five earlier learner-skill attempts; ties numeric learner, skill, interaction order",
+      "cell": "RQ1 held-out test",
+      "learner_key_sha256": "24a90a0d7f957a48ea6391b4bc5668812d6d2d08e706a69cb71fb18f07e92f12",
+      "source": {
+        "file": ".\\final_research\\rq1\\final_run\\test_predictions.csv.gz",
+        "sha256": "bbb427a34d477ce023b9305ee5a1bdc72a728c44a0c860a4f1621aa726f8138f"
+      },
+      "history_source": {
+        "file": ".\\research_plan\\assistments\\derived\\candidate_kt_dataset.csv",
+        "sha256": "0f5314ef183a7fe480f9d6f577c6a1261c48f7215827ba6388b2b0fcdb944502"
+      },
+      "values": {
+        "learner_alias": "held-out learner B",
+        "skill_label": "Mode",
+        "earlier_attempts": 9,
+        "earlier_correct": 9,
+        "predicted_probability": 0.9218213441918166,
+        "observed_response": 0
+      },
+      "paired_language_model_rows": []
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "code_revision": "0ce6f0600f73ef0d0fd353176b6c38fd8f9d67d9",
+  "cohort_id": "webdev-synthetic-rq2-v2",
+  "frozen_at": "2026-09-01T06:44:27.499185Z",
+  "path_outputs_inspected_before_freeze": false,
+  "schema_version": "1.0.0",
+  "selected_cases": [
+    {
+      "gap_breadth": 0.0,
+      "learner_id": "SYN2-041",
+      "mastery_stddev": 0.100977022756,
+      "max_weak_prerequisite_depth": 0,
+      "mean_mastery": 0.955325035888,
+      "root_gap_count": 0,
+      "weak_concept_count": 0
+    },
+    {
+      "gap_breadth": 0.642857142857,
+      "learner_id": "SYN2-065",
+      "mastery_stddev": 0.374741643658,
+      "max_weak_prerequisite_depth": 6,
+      "mean_mastery": 0.43601663334,
+      "root_gap_count": 8,
+      "weak_concept_count": 18
+    },
+    {
+      "gap_breadth": 0.107142857143,
+      "learner_id": "SYN2-005",
+      "mastery_stddev": 0.264522839328,
+      "max_weak_prerequisite_depth": 6,
+      "mean_mastery": 0.82830670692,
+      "root_gap_count": 2,
+      "weak_concept_count": 3
+    },
+    {
+      "gap_breadth": 0.964285714286,
+      "learner_id": "SYN2-095",
+      "mastery_stddev": 0.187698420206,
+      "max_weak_prerequisite_depth": 6,
+      "mean_mastery": 0.188342933036,
+      "root_gap_count": 6,
+      "weak_concept_count": 27
+    },
+    {
+      "gap_breadth": 0.321428571429,
+      "learner_id": "SYN2-031",
+      "mastery_stddev": 0.327417078845,
+      "max_weak_prerequisite_depth": 2,
+      "mean_mastery": 0.715042205572,
+      "root_gap_count": 6,
+      "weak_concept_count": 9
+    },
+    {
+      "gap_breadth": 0.642857142857,
+      "learner_id": "SYN2-064",
+      "mastery_stddev": 0.271769855474,
+      "max_weak_prerequisite_depth": 4,
+      "mean_mastery": 0.376804145463,
+      "root_gap_count": 4,
+      "weak_concept_count": 18
+    },
+    {
+      "gap_breadth": 0.107142857143,
+      "learner_id": "SYN2-083",
+      "mastery_stddev": 0.24131033954,
+      "max_weak_prerequisite_depth": 1,
+      "mean_mastery": 0.834012336793,
+      "root_gap_count": 2,
+      "weak_concept_count": 3
+    },
+    {
+      "gap_breadth": 0.392857142857,
+      "learner_id": "SYN2-094",
+      "mastery_stddev": 0.323484525739,
+      "max_weak_prerequisite_depth": 6,
+      "mean_mastery": 0.613493950991,
+      "root_gap_count": 5,
+      "weak_concept_count": 11
+    },
+    {
+      "gap_breadth": 0.035714285714,
+      "learner_id": "SYN2-057",
+      "mastery_stddev": 0.161086027063,
+      "max_weak_prerequisite_depth": 4,
+      "mean_mastery": 0.918019587392,
+      "root_gap_count": 1,
+      "weak_concept_count": 1
+    },
+    {
+      "gap_breadth": 0.714285714286,
+      "learner_id": "SYN2-010",
+      "mastery_stddev": 0.273102084202,
+      "max_weak_prerequisite_depth": 6,
+      "mean_mastery": 0.347010009966,
+      "root_gap_count": 7,
+      "weak_concept_count": 20
+    }
+  ],
+  "selection_policy_path": "final_research/rq2_synthetic_v2/execution/CASE_SELECTION_POLICY.md",
+  "selection_policy_sha256": "95b02b4be16112c9a356f6599620aebe44bcee77b07264e57f49260777af5f2d",
+  "selection_rule": "standardized farthest-first traversal over permitted pre-path features",
+  "source_learner_states_sha256": "3dd53fec2de8239c570185b32c88cce77e089920dbea9b5bd49f8d81a3478148",
+  "source_root_gap_traces_sha256": "fd9d0d23dbad518ee1ee6b8707f26f74ec19e539520d6d56a3d18b97bf6ebae3",
+  "status": "FROZEN_BEFORE_PATH_GENERATION",
+  "synthetic": true,
+  "tie_break": "learner_id ascending"
+}

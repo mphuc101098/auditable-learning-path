@@ -1,0 +1,9 @@
+﻿{
+    "torch_threads":  2,
+    "memory_bytes":  17102540800,
+    "processor":  {
+                      "Name":  "Intel(R) Core(TM) i5-8400 CPU @ 2.80GHz",
+                      "NumberOfCores":  6,
+                      "NumberOfLogicalProcessors":  6
+                  }
+}

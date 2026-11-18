@@ -1,0 +1,5 @@
+# P6 technical verification pass
+
+This pass used a separate read-only implementation, `simulation_v2/gate_p_independent_audit.py`, to parse Graph record JSON and independently reconstruct SHA-256 child seeds, NumPy PCG64 candidate permutations, accepted/rejected edits, DAG/reachability, direct differences and canonical Graph hashes. It did not invoke the Graph transformer. Result: 100/100 records, 100/100 logs, 100/100 sidecars, 60/60 rejected candidate decisions and the complete marker passed. The local snapshot ZIP was independently rehashed entry-by-entry: 305/305 matched. The 39 frozen files, 16 reviewed manifest entries and 14 scientific source/requirements files also matched current workspace. The isolated runtime passed 42/42 fixture tests.
+
+This is a technical cross-check conducted in the same workspace, **not a new external independent reviewer decision** and not cross-machine bitwise validation. D03 remains pending expert review. No pedagogical or simulated-learning outcome is implied.

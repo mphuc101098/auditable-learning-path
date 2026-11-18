@@ -1,0 +1,77 @@
+{
+  "canonical_lambda": 0.35,
+  "canonical_paths_reproduced": true,
+  "grid": [
+    0.0,
+    0.2,
+    0.35,
+    0.5,
+    0.7
+  ],
+  "human_verify_required": true,
+  "inputs": {
+    "canonical_paths_sha256": "2b48c7576e4e23c3c6f684fcce2196ae15e0785dc29ba120d449287b198dd316",
+    "graph_sha256": "baa46bb6dd54ac09a28dd5ea82d4745da86167a8433969bcc6d53b3a371b7769",
+    "learner_states_sha256": "3dd53fec2de8239c570185b32c88cce77e089920dbea9b5bd49f8d81a3478148",
+    "step09_zip_sha256": "09b51cd9461bc436c858e3a5172082783b736956848c5580bb0a50edfb78317f"
+  },
+  "outputs": {
+    "PRIORITY_SENSITIVITY_REPORT.md": "6048c5b1ab9910ab0ec6c95c3dee6d6101e55a6fb2f4bdd02e12ad2d9bfa919f",
+    "priority_sensitivity.csv": "5571f663285eff2ec1f146e6ce341902ac07925e12aa27dbd0bd7827f8aadc2f"
+  },
+  "post_hoc_retuning": false,
+  "status": "PASS_SUPPLEMENTARY_DESCRIPTIVE",
+  "summary": {
+    "0.00": {
+      "hard_violation_change_count": 0,
+      "learner_count": 100,
+      "mean_normalized_order_distance": 0.13147210927195,
+      "median_normalized_order_distance": 0.095616883117,
+      "membership_change_count": 0,
+      "path_length_change_count": 0,
+      "paths_changed_count": 66,
+      "paths_changed_percentage": 66.0
+    },
+    "0.20": {
+      "hard_violation_change_count": 0,
+      "learner_count": 100,
+      "mean_normalized_order_distance": 0.02930766396298,
+      "median_normalized_order_distance": 0.0,
+      "membership_change_count": 0,
+      "path_length_change_count": 0,
+      "paths_changed_count": 37,
+      "paths_changed_percentage": 37.0
+    },
+    "0.35": {
+      "hard_violation_change_count": 0,
+      "learner_count": 100,
+      "mean_normalized_order_distance": 0.0,
+      "median_normalized_order_distance": 0.0,
+      "membership_change_count": 0,
+      "path_length_change_count": 0,
+      "paths_changed_count": 0,
+      "paths_changed_percentage": 0.0
+    },
+    "0.50": {
+      "hard_violation_change_count": 0,
+      "learner_count": 100,
+      "mean_normalized_order_distance": 0.02049715355339,
+      "median_normalized_order_distance": 0.0,
+      "membership_change_count": 0,
+      "path_length_change_count": 0,
+      "paths_changed_count": 31,
+      "paths_changed_percentage": 31.0
+    },
+    "0.70": {
+      "hard_violation_change_count": 0,
+      "learner_count": 100,
+      "mean_normalized_order_distance": 0.04046577622461,
+      "median_normalized_order_distance": 0.0,
+      "membership_change_count": 0,
+      "path_length_change_count": 0,
+      "paths_changed_count": 48,
+      "paths_changed_percentage": 48.0
+    }
+  },
+  "version": "step10c-sensitivity-1.0.0"
+}

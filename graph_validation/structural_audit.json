@@ -1,0 +1,25 @@
+{
+  "graphVersion": "webdev-concept-graph-vfinal-candidate-1",
+  "status": "CANDIDATE_NOT_FROZEN",
+  "nodes": 28,
+  "unique_nodes": 28,
+  "prerequisite_edges": 32,
+  "supports_edges": 3,
+  "total_relations": 35,
+  "missing_endpoints": [],
+  "self_loops": [],
+  "duplicate_edges": [],
+  "contradictory_relations": [],
+  "prerequisite_is_dag": true,
+  "name_mismatches": [],
+  "same_level_prerequisite_edges": [
+    "P015",
+    "P016",
+    "P025",
+    "P026",
+    "P028",
+    "P031"
+  ],
+  "reversed_level_prerequisite_edges": [],
+  "candidate_sha256": "7ac83d1bc625705dd8b9de5e5294dc666cad156897abfbe021ab17c6a928cf1b"
+}

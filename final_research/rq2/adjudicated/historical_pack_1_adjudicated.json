@@ -1,0 +1,6019 @@
+{
+  "artifactRole": "adjudicated_historical_instrument_candidate",
+  "artifactVersion": "1.0.0-step02-candidate",
+  "historicalSource": {
+    "classification": "SYNTHETIC",
+    "packPath": "artifacts/local",
+    "packSha256": "bcb4f5e012dcf95c2a88d99a97acea073cbc882b3f6dbd9923f6ecf539859f0b",
+    "simulatorPath": "artifacts/local",
+    "simulatorSha256": "5f4dfd77df54f298134ddcbf9fcfc8db281269e1b32ebc28a62c32543d92d44d"
+  },
+  "itemCount": 150,
+  "items": [
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        1
+      ],
+      "correct": "C",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C01"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C01"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q001",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bên trong <meta>"
+        },
+        {
+          "key": "B",
+          "text": "Bên trong <body> và đứng sau <footer>"
+        },
+        {
+          "key": "C",
+          "text": "Bên trong <html> và đứng trước <body>"
+        },
+        {
+          "key": "D",
+          "text": "Bên trong <title>"
+        }
+      ],
+      "position": 1,
+      "stem": "Trong tài liệu HTML hợp lệ, thẻ <head> nằm ở đâu?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        1
+      ],
+      "correct": "D",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C01"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C01"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q002",
+      "options": [
+        {
+          "key": "A",
+          "text": "<head><html><body><h1>X</h1></body></html></head>"
+        },
+        {
+          "key": "B",
+          "text": "<html><body><head><title>T</title></head></body></html>"
+        },
+        {
+          "key": "C",
+          "text": "<body><html><head></head></html></body>"
+        },
+        {
+          "key": "D",
+          "text": "<html><head><title>T</title></head><body><h1>X</h1></body></html>"
+        }
+      ],
+      "position": 2,
+      "stem": "Đoạn HTML nào sau đây có cấu trúc hợp lệ (tối thiểu)?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        1
+      ],
+      "correct": "B",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C01"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C01"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q003",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thiếu thuộc tính class"
+        },
+        {
+          "key": "B",
+          "text": "Sai thứ tự đóng thẻ (nesting)"
+        },
+        {
+          "key": "C",
+          "text": "Thiếu thẻ <head>"
+        },
+        {
+          "key": "D",
+          "text": "Thiếu DOCTYPE"
+        }
+      ],
+      "position": 3,
+      "stem": "Lỗi nào rõ ràng nhất trong đoạn HTML sau?\n<div><p>Xin chào</div></p>",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        1
+      ],
+      "correct": "C",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C01"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C01"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q004",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bên trong <meta>"
+        },
+        {
+          "key": "B",
+          "text": "Bên trong <title>"
+        },
+        {
+          "key": "C",
+          "text": "Bên trong <html> và đứng trước <body>"
+        },
+        {
+          "key": "D",
+          "text": "Bên trong <body> và đứng sau <footer>"
+        }
+      ],
+      "position": 4,
+      "stem": "Trong tài liệu HTML hợp lệ, thẻ <head> nằm ở đâu?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "CORRECT_MAPPING_BEFORE_FREEZE",
+      "adjudication_reason": "Remap C01 to C21; keep historical stem, options, and key unchanged.",
+      "concept_ids": [
+        1
+      ],
+      "correct": "B",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C21"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C01"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q005",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không tạo node nào"
+        },
+        {
+          "key": "B",
+          "text": "1 node <p>"
+        },
+        {
+          "key": "C",
+          "text": "2 node <p>"
+        },
+        {
+          "key": "D",
+          "text": "Tạo node <div>"
+        }
+      ],
+      "position": 5,
+      "stem": "Trình duyệt sẽ tạo DOM node cho thẻ nào từ đoạn sau?\n<p>Hi</p>",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        2
+      ],
+      "correct": "C",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C02"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C02"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q006",
+      "options": [
+        {
+          "key": "A",
+          "text": "<article>"
+        },
+        {
+          "key": "B",
+          "text": "<aside>"
+        },
+        {
+          "key": "C",
+          "text": "<nav>"
+        },
+        {
+          "key": "D",
+          "text": "<section>"
+        }
+      ],
+      "position": 6,
+      "stem": "Thẻ nào phù hợp nhất để chứa thanh điều hướng của trang?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        2
+      ],
+      "correct": "D",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C02"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C02"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q007",
+      "options": [
+        {
+          "key": "A",
+          "text": "<div>"
+        },
+        {
+          "key": "B",
+          "text": "<footer>"
+        },
+        {
+          "key": "C",
+          "text": "<span>"
+        },
+        {
+          "key": "D",
+          "text": "<article>"
+        }
+      ],
+      "position": 7,
+      "stem": "Bạn có một bài viết độc lập có thể chia sẻ riêng. Nên bọc nội dung bằng thẻ nào?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        2
+      ],
+      "correct": "B",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C02"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C02"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q008",
+      "options": [
+        {
+          "key": "A",
+          "text": "<aside>"
+        },
+        {
+          "key": "B",
+          "text": "<nav>"
+        },
+        {
+          "key": "C",
+          "text": "<article>"
+        },
+        {
+          "key": "D",
+          "text": "<section>"
+        }
+      ],
+      "position": 8,
+      "stem": "Thẻ nào phù hợp nhất để chứa thanh điều hướng của trang?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        2
+      ],
+      "correct": "C",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C02"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C02"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q009",
+      "options": [
+        {
+          "key": "A",
+          "text": "<main>"
+        },
+        {
+          "key": "B",
+          "text": "<nav>"
+        },
+        {
+          "key": "C",
+          "text": "<aside>"
+        },
+        {
+          "key": "D",
+          "text": "<article>"
+        }
+      ],
+      "position": 9,
+      "stem": "Trang có nội dung chính và một khối liên kết phụ bên cạnh. Khối phụ nên dùng thẻ nào?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        2
+      ],
+      "correct": "D",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C02"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C02"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q010",
+      "options": [
+        {
+          "key": "A",
+          "text": "<header> luôn dùng để bọc mọi nội dung của trang"
+        },
+        {
+          "key": "B",
+          "text": "<header> thay thế cho <title>"
+        },
+        {
+          "key": "C",
+          "text": "<header> chỉ dùng trong <head>"
+        },
+        {
+          "key": "D",
+          "text": "<header> dành cho phần đầu của trang/khối, không phải toàn bộ nội dung chính"
+        }
+      ],
+      "position": 10,
+      "stem": "Nhận định nào đúng về <header>?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        3
+      ],
+      "correct": "B",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C03"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C03"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q011",
+      "options": [
+        {
+          "key": "A",
+          "text": "date"
+        },
+        {
+          "key": "B",
+          "text": "email"
+        },
+        {
+          "key": "C",
+          "text": "text"
+        },
+        {
+          "key": "D",
+          "text": "number"
+        }
+      ],
+      "position": 11,
+      "stem": "Input type nào phù hợp nhất cho email?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        3
+      ],
+      "correct": "D",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C03"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C03"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q012",
+      "options": [
+        {
+          "key": "A",
+          "text": "autocomplete"
+        },
+        {
+          "key": "B",
+          "text": "placeholder"
+        },
+        {
+          "key": "C",
+          "text": "readonly"
+        },
+        {
+          "key": "D",
+          "text": "required"
+        }
+      ],
+      "position": 12,
+      "stem": "Thuộc tính nào bắt buộc người dùng nhập trước khi submit?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        3
+      ],
+      "correct": "C",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C03"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C03"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q013",
+      "options": [
+        {
+          "key": "A",
+          "text": "id"
+        },
+        {
+          "key": "B",
+          "text": "style"
+        },
+        {
+          "key": "C",
+          "text": "name"
+        },
+        {
+          "key": "D",
+          "text": "class"
+        }
+      ],
+      "position": 13,
+      "stem": "Trong form, thiếu thuộc tính nào khiến dữ liệu không có key khi submit?\n<input type='text'>",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        3
+      ],
+      "correct": "C",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C03"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C03"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q014",
+      "options": [
+        {
+          "key": "A",
+          "text": "text"
+        },
+        {
+          "key": "B",
+          "text": "date"
+        },
+        {
+          "key": "C",
+          "text": "email"
+        },
+        {
+          "key": "D",
+          "text": "number"
+        }
+      ],
+      "position": 14,
+      "stem": "Input type nào phù hợp nhất cho email?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        3
+      ],
+      "correct": "D",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C03"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C03"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q015",
+      "options": [
+        {
+          "key": "A",
+          "text": "text"
+        },
+        {
+          "key": "B",
+          "text": "time"
+        },
+        {
+          "key": "C",
+          "text": "month"
+        },
+        {
+          "key": "D",
+          "text": "date"
+        }
+      ],
+      "position": 15,
+      "stem": "Bạn muốn người dùng chọn ngày sinh. Nên dùng input type nào?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        4
+      ],
+      "correct": "A",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C04"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C04"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q016",
+      "options": [
+        {
+          "key": "A",
+          "text": "alt"
+        },
+        {
+          "key": "B",
+          "text": "title"
+        },
+        {
+          "key": "C",
+          "text": "aria-hidden"
+        },
+        {
+          "key": "D",
+          "text": "role"
+        }
+      ],
+      "position": 16,
+      "stem": "Thuộc tính nào mô tả văn bản thay thế cho hình ảnh?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "EXCLUDE_FROM_FINAL_SCORING",
+      "adjudication_reason": "Exclude from final scoring and evidence; preserve the historical item.",
+      "concept_ids": [
+        4
+      ],
+      "correct": "A",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C04"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C04"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": false,
+      "item_id": "Q017",
+      "options": [
+        {
+          "key": "A",
+          "text": "<label for='email'>Email</label><input id='email'>"
+        },
+        {
+          "key": "B",
+          "text": "<input><label>Email</label>"
+        },
+        {
+          "key": "C",
+          "text": "<label>Email<input></label> (không có id)"
+        },
+        {
+          "key": "D",
+          "text": "<label id='email'>Email</label><input>"
+        }
+      ],
+      "position": 17,
+      "stem": "Cách nào liên kết label với input đúng chuẩn?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        4
+      ],
+      "correct": "B",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C04"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C04"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q018",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chỉ cần position:fixed"
+        },
+        {
+          "key": "B",
+          "text": "Có thể focus bằng Tab và kích hoạt bằng Enter/Space"
+        },
+        {
+          "key": "C",
+          "text": "Chỉ cần màu sắc nổi bật"
+        },
+        {
+          "key": "D",
+          "text": "Chỉ cần hover effect"
+        }
+      ],
+      "position": 18,
+      "stem": "Để hỗ trợ dùng bàn phím, phần tử tương tác nên có gì?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        4
+      ],
+      "correct": "B",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C04"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C04"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q019",
+      "options": [
+        {
+          "key": "A",
+          "text": "pointer-events:none"
+        },
+        {
+          "key": "B",
+          "text": "aria-label (hoặc text ẩn)"
+        },
+        {
+          "key": "C",
+          "text": "tabindex=-1"
+        },
+        {
+          "key": "D",
+          "text": "z-index"
+        }
+      ],
+      "position": 19,
+      "stem": "Nút chỉ có icon, thiếu gì để hỗ trợ screen reader?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        4
+      ],
+      "correct": "D",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C04"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C04"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q020",
+      "options": [
+        {
+          "key": "A",
+          "text": "role"
+        },
+        {
+          "key": "B",
+          "text": "title"
+        },
+        {
+          "key": "C",
+          "text": "aria-hidden"
+        },
+        {
+          "key": "D",
+          "text": "alt"
+        }
+      ],
+      "position": 20,
+      "stem": "Thuộc tính nào mô tả văn bản thay thế cho hình ảnh?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        5
+      ],
+      "correct": "A",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C05"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C05"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q021",
+      "options": [
+        {
+          "key": "A",
+          "text": "<meta name='viewport' content='width=device-width, initial-scale=1.0'>"
+        },
+        {
+          "key": "B",
+          "text": "<meta http-equiv='refresh' content='5'>"
+        },
+        {
+          "key": "C",
+          "text": "<meta name='keywords' content='a,b,c'>"
+        },
+        {
+          "key": "D",
+          "text": "<meta charset='ISO-8859-1'>"
+        }
+      ],
+      "position": 21,
+      "stem": "Thẻ meta nào quan trọng cho hiển thị responsive trên mobile?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        5
+      ],
+      "correct": "B",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C05"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C05"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q022",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng tốc JS runtime"
+        },
+        {
+          "key": "B",
+          "text": "Mô tả ngắn nội dung trang cho kết quả tìm kiếm"
+        },
+        {
+          "key": "C",
+          "text": "Tự động thêm heading"
+        },
+        {
+          "key": "D",
+          "text": "Bật strict CSS"
+        }
+      ],
+      "position": 22,
+      "stem": "Meta description dùng để làm gì (mức cơ bản)?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        5
+      ],
+      "correct": "D",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C05"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C05"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q023",
+      "options": [
+        {
+          "key": "A",
+          "text": "<meta charset='ISO-8859-1'>"
+        },
+        {
+          "key": "B",
+          "text": "<meta name='keywords' content='a,b,c'>"
+        },
+        {
+          "key": "C",
+          "text": "<meta http-equiv='refresh' content='5'>"
+        },
+        {
+          "key": "D",
+          "text": "<meta name='viewport' content='width=device-width, initial-scale=1.0'>"
+        }
+      ],
+      "position": 23,
+      "stem": "Thẻ meta nào quan trọng cho hiển thị responsive trên mobile?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        5
+      ],
+      "correct": "B",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C05"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C05"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q024",
+      "options": [
+        {
+          "key": "A",
+          "text": "<meta content='utf8'>"
+        },
+        {
+          "key": "B",
+          "text": "<meta charset='utf-8'>"
+        },
+        {
+          "key": "C",
+          "text": "<meta name='utf8'>"
+        },
+        {
+          "key": "D",
+          "text": "<meta name='charset' value='utf8'>"
+        }
+      ],
+      "position": 24,
+      "stem": "Thiếu gì để khai báo charset UTF-8?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        6
+      ],
+      "correct": "B",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C06"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C06"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q025",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dùng nhiều thẻ <p>"
+        },
+        {
+          "key": "B",
+          "text": "Trùng id trên 2 phần tử"
+        },
+        {
+          "key": "C",
+          "text": "Dùng class nhiều lần"
+        },
+        {
+          "key": "D",
+          "text": "Có nhiều thẻ <div>"
+        }
+      ],
+      "position": 25,
+      "stem": "Điều nào sau đây là lỗi HTML phổ biến?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "EXCLUDE_FROM_FINAL_SCORING",
+      "adjudication_reason": "Exclude from final scoring and evidence; preserve the historical item.",
+      "concept_ids": [
+        6
+      ],
+      "correct": "D",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C06"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C06"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": false,
+      "item_id": "Q026",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thiếu <script>"
+        },
+        {
+          "key": "B",
+          "text": "Thiếu <head>"
+        },
+        {
+          "key": "C",
+          "text": "Thiếu <meta>"
+        },
+        {
+          "key": "D",
+          "text": "Thiếu </li> cho mỗi <li>"
+        }
+      ],
+      "position": 26,
+      "stem": "Đoạn nào sai do thiếu đóng thẻ?\n<ul><li>A<li>B</ul>",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        6
+      ],
+      "correct": "A",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C06"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C06"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q027",
+      "options": [
+        {
+          "key": "A",
+          "text": "<p><strong>X</strong></p>"
+        },
+        {
+          "key": "B",
+          "text": "<strong><p>X</p></strong>"
+        },
+        {
+          "key": "C",
+          "text": "<a><button>X</button></a>"
+        },
+        {
+          "key": "D",
+          "text": "<p><div>X</div></p>"
+        }
+      ],
+      "position": 27,
+      "stem": "Nesting nào hợp lệ?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        6
+      ],
+      "correct": "A",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C06"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C06"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q028",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trùng id trên 2 phần tử"
+        },
+        {
+          "key": "B",
+          "text": "Dùng class nhiều lần"
+        },
+        {
+          "key": "C",
+          "text": "Dùng nhiều thẻ <p>"
+        },
+        {
+          "key": "D",
+          "text": "Có nhiều thẻ <div>"
+        }
+      ],
+      "position": 28,
+      "stem": "Điều nào sau đây là lỗi HTML phổ biến?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        6
+      ],
+      "correct": "D",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C06"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C06"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q029",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chrome Task Manager"
+        },
+        {
+          "key": "B",
+          "text": "Minifier CSS"
+        },
+        {
+          "key": "C",
+          "text": "Git rebase"
+        },
+        {
+          "key": "D",
+          "text": "HTML validator (W3C/validator)"
+        }
+      ],
+      "position": 29,
+      "stem": "Công cụ nào phù hợp để kiểm tra HTML hợp lệ?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        7
+      ],
+      "correct": "B",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C07"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C07"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q030",
+      "options": [
+        {
+          "key": "A",
+          "text": "100px"
+        },
+        {
+          "key": "B",
+          "text": "130px"
+        },
+        {
+          "key": "C",
+          "text": "120px"
+        },
+        {
+          "key": "D",
+          "text": "110px"
+        }
+      ],
+      "position": 30,
+      "stem": "Div có width:100px; padding:10px; border:5px (mặc định). Tổng chiều rộng hiển thị là?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        7
+      ],
+      "correct": "D",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C07"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C07"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q031",
+      "options": [
+        {
+          "key": "A",
+          "text": "overflow: hidden"
+        },
+        {
+          "key": "B",
+          "text": "display: block"
+        },
+        {
+          "key": "C",
+          "text": "position: relative"
+        },
+        {
+          "key": "D",
+          "text": "box-sizing: border-box"
+        }
+      ],
+      "position": 31,
+      "stem": "Thuộc tính nào thay đổi cách tính width/height gồm cả padding và border?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        7
+      ],
+      "correct": "A",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C07"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C07"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q032",
+      "options": [
+        {
+          "key": "A",
+          "text": "overflow-x: auto"
+        },
+        {
+          "key": "B",
+          "text": "z-index: 1"
+        },
+        {
+          "key": "C",
+          "text": "float: left"
+        },
+        {
+          "key": "D",
+          "text": "visibility: hidden"
+        }
+      ],
+      "position": 32,
+      "stem": "Div bị tràn nội dung ngang. Thuộc tính nào giúp có thanh cuộn khi cần?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        7
+      ],
+      "correct": "C",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C07"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C07"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q033",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không khác"
+        },
+        {
+          "key": "B",
+          "text": "Margin trong content"
+        },
+        {
+          "key": "C",
+          "text": "Margin ngoài border, padding trong border"
+        },
+        {
+          "key": "D",
+          "text": "Padding ngoài border"
+        }
+      ],
+      "position": 33,
+      "stem": "Margin và padding khác nhau ở điểm nào?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        7
+      ],
+      "correct": "C",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C07"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C07"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q034",
+      "options": [
+        {
+          "key": "A",
+          "text": "display: block"
+        },
+        {
+          "key": "B",
+          "text": "overflow: hidden"
+        },
+        {
+          "key": "C",
+          "text": "box-sizing: border-box"
+        },
+        {
+          "key": "D",
+          "text": "position: relative"
+        }
+      ],
+      "position": 34,
+      "stem": "Thuộc tính nào thay đổi cách tính width/height gồm cả padding và border?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        8
+      ],
+      "correct": "C",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C08"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C08"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q035",
+      "options": [
+        {
+          "key": "A",
+          "text": "Luôn theo body"
+        },
+        {
+          "key": "B",
+          "text": "Luôn theo viewport"
+        },
+        {
+          "key": "C",
+          "text": "Tổ tiên gần nhất có position khác static"
+        },
+        {
+          "key": "D",
+          "text": "Luôn theo chính nó"
+        }
+      ],
+      "position": 35,
+      "stem": "position: absolute thường định vị theo phần tử nào?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        8
+      ],
+      "correct": "C",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C08"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C08"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q036",
+      "options": [
+        {
+          "key": "A",
+          "text": "inline"
+        },
+        {
+          "key": "B",
+          "text": "none"
+        },
+        {
+          "key": "C",
+          "text": "inline-block"
+        },
+        {
+          "key": "D",
+          "text": "block"
+        }
+      ],
+      "position": 36,
+      "stem": "display nào cho phép nằm cùng dòng nhưng set width/height?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        8
+      ],
+      "correct": "A",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C08"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C08"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q037",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phần tử chưa positioned (position vẫn static)"
+        },
+        {
+          "key": "B",
+          "text": "Thiếu padding"
+        },
+        {
+          "key": "C",
+          "text": "Thiếu margin"
+        },
+        {
+          "key": "D",
+          "text": "Thiếu font-size"
+        }
+      ],
+      "position": 37,
+      "stem": "z-index không có tác dụng. Nguyên nhân phổ biến nhất?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        8
+      ],
+      "correct": "D",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C08"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C08"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q038",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nearest relative ancestor"
+        },
+        {
+          "key": "B",
+          "text": "Parent element"
+        },
+        {
+          "key": "C",
+          "text": "Document fragment"
+        },
+        {
+          "key": "D",
+          "text": "Viewport"
+        }
+      ],
+      "position": 38,
+      "stem": "position: fixed bám theo gì?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        8
+      ],
+      "correct": "A",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C08"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C08"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q039",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tổ tiên gần nhất có position khác static"
+        },
+        {
+          "key": "B",
+          "text": "Luôn theo body"
+        },
+        {
+          "key": "C",
+          "text": "Luôn theo viewport"
+        },
+        {
+          "key": "D",
+          "text": "Luôn theo chính nó"
+        }
+      ],
+      "position": 39,
+      "stem": "position: absolute thường định vị theo phần tử nào?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        9
+      ],
+      "correct": "A",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C09"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C09"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q040",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đẩy item ra hai đầu và chia đều khoảng trống giữa chúng"
+        },
+        {
+          "key": "B",
+          "text": "Xếp item theo cột"
+        },
+        {
+          "key": "C",
+          "text": "Bọc item xuống dòng"
+        },
+        {
+          "key": "D",
+          "text": "Canh giữa theo trục dọc"
+        }
+      ],
+      "position": 40,
+      "stem": "justify-content: space-between sẽ làm gì?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        9
+      ],
+      "correct": "A",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C09"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C09"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q041",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đẩy item ra hai đầu và chia đều khoảng trống giữa chúng"
+        },
+        {
+          "key": "B",
+          "text": "Xếp item theo cột"
+        },
+        {
+          "key": "C",
+          "text": "Canh giữa theo trục dọc"
+        },
+        {
+          "key": "D",
+          "text": "Bọc item xuống dòng"
+        }
+      ],
+      "position": 41,
+      "stem": "justify-content: space-between sẽ làm gì?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        9
+      ],
+      "correct": "C",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C09"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C09"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q042",
+      "options": [
+        {
+          "key": "A",
+          "text": "gap"
+        },
+        {
+          "key": "B",
+          "text": "order"
+        },
+        {
+          "key": "C",
+          "text": "flex-grow"
+        },
+        {
+          "key": "D",
+          "text": "align-self"
+        }
+      ],
+      "position": 42,
+      "stem": "Muốn item thứ 2 chiếm nhiều không gian hơn. Thuộc tính nào dùng?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        9
+      ],
+      "correct": "C",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C09"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C09"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q043",
+      "options": [
+        {
+          "key": "A",
+          "text": "float:center; position:center;"
+        },
+        {
+          "key": "B",
+          "text": "text-align:center; vertical-align:middle;"
+        },
+        {
+          "key": "C",
+          "text": "justify-content:center; align-items:center;"
+        },
+        {
+          "key": "D",
+          "text": "justify-items:center; align-content:center;"
+        }
+      ],
+      "position": 43,
+      "stem": "Căn giữa cả ngang lẫn dọc trong flex container, cặp nào đúng?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        9
+      ],
+      "correct": "C",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C09"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C09"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q044",
+      "options": [
+        {
+          "key": "A",
+          "text": "align-self"
+        },
+        {
+          "key": "B",
+          "text": "order"
+        },
+        {
+          "key": "C",
+          "text": "justify-content"
+        },
+        {
+          "key": "D",
+          "text": "flex-grow"
+        }
+      ],
+      "position": 44,
+      "stem": "Thuộc tính nào áp dụng cho flex container (không phải item)?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        9
+      ],
+      "correct": "A",
+      "difficulty": "hard",
+      "final_concept_mapping": [
+        "C09"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C09"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q045",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đẩy item ra hai đầu và chia đều khoảng trống giữa chúng"
+        },
+        {
+          "key": "B",
+          "text": "Xếp item theo cột"
+        },
+        {
+          "key": "C",
+          "text": "Bọc item xuống dòng"
+        },
+        {
+          "key": "D",
+          "text": "Canh giữa theo trục dọc"
+        }
+      ],
+      "position": 45,
+      "stem": "justify-content: space-between sẽ làm gì?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        9
+      ],
+      "correct": "D",
+      "difficulty": "hard",
+      "final_concept_mapping": [
+        "C09"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C09"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q046",
+      "options": [
+        {
+          "key": "A",
+          "text": "order"
+        },
+        {
+          "key": "B",
+          "text": "align-self"
+        },
+        {
+          "key": "C",
+          "text": "gap"
+        },
+        {
+          "key": "D",
+          "text": "flex-grow"
+        }
+      ],
+      "position": 46,
+      "stem": "Muốn item thứ 2 chiếm nhiều không gian hơn. Thuộc tính nào dùng?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        10
+      ],
+      "correct": "A",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C10"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C10"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q047",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cột 2 rộng gấp đôi cột 1"
+        },
+        {
+          "key": "B",
+          "text": "Hai cột bằng nhau"
+        },
+        {
+          "key": "C",
+          "text": "Không hợp lệ"
+        },
+        {
+          "key": "D",
+          "text": "Cột 1 rộng gấp đôi cột 2"
+        }
+      ],
+      "position": 47,
+      "stem": "grid-template-columns: 1fr 2fr nghĩa là gì?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        10
+      ],
+      "correct": "B",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C10"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C10"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q048",
+      "options": [
+        {
+          "key": "A",
+          "text": "display:inline"
+        },
+        {
+          "key": "B",
+          "text": "grid-column / grid-row"
+        },
+        {
+          "key": "C",
+          "text": "position:fixed"
+        },
+        {
+          "key": "D",
+          "text": "flex-grow"
+        }
+      ],
+      "position": 48,
+      "stem": "Đặt vị trí/spans theo hàng/cột dùng thuộc tính nào?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        10
+      ],
+      "correct": "A",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C10"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C10"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q049",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đặt tên vùng và bố trí theo template areas"
+        },
+        {
+          "key": "B",
+          "text": "Đặt màu nền"
+        },
+        {
+          "key": "C",
+          "text": "Đặt font"
+        },
+        {
+          "key": "D",
+          "text": "Đặt animation"
+        }
+      ],
+      "position": 49,
+      "stem": "grid-area thường dùng để làm gì?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        10
+      ],
+      "correct": "A",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C10"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C10"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q050",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đặt tên vùng và bố trí theo template areas"
+        },
+        {
+          "key": "B",
+          "text": "Đặt font"
+        },
+        {
+          "key": "C",
+          "text": "Đặt màu nền"
+        },
+        {
+          "key": "D",
+          "text": "Đặt animation"
+        }
+      ],
+      "position": 50,
+      "stem": "grid-area thường dùng để làm gì?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        10
+      ],
+      "correct": "D",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C10"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C10"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q051",
+      "options": [
+        {
+          "key": "A",
+          "text": "justify-content"
+        },
+        {
+          "key": "B",
+          "text": "grid-gap"
+        },
+        {
+          "key": "C",
+          "text": "grid-row"
+        },
+        {
+          "key": "D",
+          "text": "grid-template-columns"
+        }
+      ],
+      "position": 51,
+      "stem": "Thuộc tính nào định nghĩa số cột của grid?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        11
+      ],
+      "correct": "D",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C11"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C11"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q052",
+      "options": [
+        {
+          "key": "A",
+          "text": "@media (max-width: 768px)"
+        },
+        {
+          "key": "B",
+          "text": "@media (width: 768px)"
+        },
+        {
+          "key": "C",
+          "text": "@media (device: 768px)"
+        },
+        {
+          "key": "D",
+          "text": "@media (min-width: 768px)"
+        }
+      ],
+      "position": 52,
+      "stem": "Media query nào áp dụng khi màn hình rộng từ 768px trở lên?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        11
+      ],
+      "correct": "B",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C11"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C11"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q053",
+      "options": [
+        {
+          "key": "A",
+          "text": "outline"
+        },
+        {
+          "key": "B",
+          "text": "max-width"
+        },
+        {
+          "key": "C",
+          "text": "cursor"
+        },
+        {
+          "key": "D",
+          "text": "z-index"
+        }
+      ],
+      "position": 53,
+      "stem": "Thuộc tính nào hay dùng để layout co giãn?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        11
+      ],
+      "correct": "D",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C11"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C11"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q054",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chỉ tối ưu cho iPhone"
+        },
+        {
+          "key": "B",
+          "text": "Chỉ dùng px"
+        },
+        {
+          "key": "C",
+          "text": "Viết CSS cho desktop trước rồi thu nhỏ"
+        },
+        {
+          "key": "D",
+          "text": "Viết CSS cho màn nhỏ trước, rồi mở rộng bằng min-width"
+        }
+      ],
+      "position": 54,
+      "stem": "Mobile-first nghĩa là gì?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        11
+      ],
+      "correct": "D",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C11"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C11"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q055",
+      "options": [
+        {
+          "key": "A",
+          "text": "meta keywords"
+        },
+        {
+          "key": "B",
+          "text": "meta refresh"
+        },
+        {
+          "key": "C",
+          "text": "script defer"
+        },
+        {
+          "key": "D",
+          "text": "meta viewport"
+        }
+      ],
+      "position": 55,
+      "stem": "Trang bị phóng to trên mobile. Thiếu gì trong <head>?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        11
+      ],
+      "correct": "D",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C11"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C11"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q056",
+      "options": [
+        {
+          "key": "A",
+          "text": "outline"
+        },
+        {
+          "key": "B",
+          "text": "cursor"
+        },
+        {
+          "key": "C",
+          "text": "z-index"
+        },
+        {
+          "key": "D",
+          "text": "max-width"
+        }
+      ],
+      "position": 56,
+      "stem": "Thuộc tính nào hay dùng để layout co giãn?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        12
+      ],
+      "correct": "D",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C12"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C12"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q057",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không xác định"
+        },
+        {
+          "key": "B",
+          "text": "CSS file"
+        },
+        {
+          "key": "C",
+          "text": "Browser mặc định"
+        },
+        {
+          "key": "D",
+          "text": "Inline style"
+        }
+      ],
+      "position": 57,
+      "stem": "Inline style và CSS file, cái nào ưu tiên hơn (trừ !important)?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        12
+      ],
+      "correct": "A",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C12"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C12"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q058",
+      "options": [
+        {
+          "key": "A",
+          "text": "#app .btn.primary"
+        },
+        {
+          "key": "B",
+          "text": "button"
+        },
+        {
+          "key": "C",
+          "text": ".btn"
+        },
+        {
+          "key": "D",
+          "text": "div .btn"
+        }
+      ],
+      "position": 58,
+      "stem": "Selector nào có specificity cao nhất?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "KEEP_HISTORICAL",
+      "adjudication_reason": "Keep the historical item and evidence unchanged.",
+      "concept_ids": [
+        12
+      ],
+      "correct": "A",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C12"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C12"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q059",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chỉ dùng khi thật cần và có kiểm soát, tránh lạm dụng"
+        },
+        {
+          "key": "B",
+          "text": "Dùng cho mọi rule"
+        },
+        {
+          "key": "C",
+          "text": "Chỉ dùng trong HTML"
+        },
+        {
+          "key": "D",
+          "text": "Không bao giờ dùng"
+        }
+      ],
+      "position": 59,
+      "stem": "!important nên dùng thế nào?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        12
+      ],
+      "correct": "C",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C12"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C12"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q060",
+      "options": [
+        {
+          "key": "A",
+          "text": "Luôn dùng !important"
+        },
+        {
+          "key": "B",
+          "text": "Đổi HTML thành table"
+        },
+        {
+          "key": "C",
+          "text": "Tăng specificity hoặc sắp xếp rule hợp lý (tránh lạm dụng !important)"
+        },
+        {
+          "key": "D",
+          "text": "Xoá CSS"
+        }
+      ],
+      "position": 60,
+      "stem": "Style không áp dụng vì bị rule khác ghi đè. Cách đúng nhất là?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "KEEP_HISTORICAL",
+      "adjudication_reason": "Keep the historical item and evidence unchanged.",
+      "concept_ids": [
+        12
+      ],
+      "correct": "A",
+      "difficulty": "hard",
+      "final_concept_mapping": [
+        "C12"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C12"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q061",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chỉ dùng khi thật cần và có kiểm soát, tránh lạm dụng"
+        },
+        {
+          "key": "B",
+          "text": "Không bao giờ dùng"
+        },
+        {
+          "key": "C",
+          "text": "Dùng cho mọi rule"
+        },
+        {
+          "key": "D",
+          "text": "Chỉ dùng trong HTML"
+        }
+      ],
+      "position": 61,
+      "stem": "!important nên dùng thế nào?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "KEEP_HISTORICAL",
+      "adjudication_reason": "Keep the historical item and evidence unchanged.",
+      "concept_ids": [
+        12
+      ],
+      "correct": "B",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C12"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C12"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q062",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không bao giờ dùng"
+        },
+        {
+          "key": "B",
+          "text": "Chỉ dùng khi thật cần và có kiểm soát, tránh lạm dụng"
+        },
+        {
+          "key": "C",
+          "text": "Dùng cho mọi rule"
+        },
+        {
+          "key": "D",
+          "text": "Chỉ dùng trong HTML"
+        }
+      ],
+      "position": 62,
+      "stem": "!important nên dùng thế nào?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        12
+      ],
+      "correct": "C",
+      "difficulty": "hard",
+      "final_concept_mapping": [
+        "C12"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C12"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q063",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đổi HTML thành table"
+        },
+        {
+          "key": "B",
+          "text": "Xoá CSS"
+        },
+        {
+          "key": "C",
+          "text": "Tăng specificity hoặc sắp xếp rule hợp lý (tránh lạm dụng !important)"
+        },
+        {
+          "key": "D",
+          "text": "Luôn dùng !important"
+        }
+      ],
+      "position": 63,
+      "stem": "Style không áp dụng vì bị rule khác ghi đè. Cách đúng nhất là?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        13
+      ],
+      "correct": "B",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C13"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C13"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q064",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không khác"
+        },
+        {
+          "key": "B",
+          "text": "rem dựa trên font-size của root (html), em dựa trên phần tử cha"
+        },
+        {
+          "key": "C",
+          "text": "rem dựa trên viewport"
+        },
+        {
+          "key": "D",
+          "text": "em dựa trên root"
+        }
+      ],
+      "position": 64,
+      "stem": "rem khác em ở điểm nào?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        13
+      ],
+      "correct": "D",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C13"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C13"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q065",
+      "options": [
+        {
+          "key": "A",
+          "text": "em"
+        },
+        {
+          "key": "B",
+          "text": "vw"
+        },
+        {
+          "key": "C",
+          "text": "pt"
+        },
+        {
+          "key": "D",
+          "text": "vh"
+        }
+      ],
+      "position": 65,
+      "stem": "Muốn chiều cao section bằng 100% chiều cao màn hình, dùng?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        13
+      ],
+      "correct": "B",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C13"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C13"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q066",
+      "options": [
+        {
+          "key": "A",
+          "text": "px"
+        },
+        {
+          "key": "B",
+          "text": "vw"
+        },
+        {
+          "key": "C",
+          "text": "rem"
+        },
+        {
+          "key": "D",
+          "text": "em"
+        }
+      ],
+      "position": 66,
+      "stem": "Đơn vị nào phụ thuộc chiều rộng viewport?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        13
+      ],
+      "correct": "B",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C13"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C13"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q067",
+      "options": [
+        {
+          "key": "A",
+          "text": "vw"
+        },
+        {
+          "key": "B",
+          "text": "vh"
+        },
+        {
+          "key": "C",
+          "text": "pt"
+        },
+        {
+          "key": "D",
+          "text": "em"
+        }
+      ],
+      "position": 67,
+      "stem": "Muốn chiều cao section bằng 100% chiều cao màn hình, dùng?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        13
+      ],
+      "correct": "A",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C13"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C13"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q068",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dùng rem"
+        },
+        {
+          "key": "B",
+          "text": "Tăng số level div"
+        },
+        {
+          "key": "C",
+          "text": "Tắt CSS"
+        },
+        {
+          "key": "D",
+          "text": "Dùng % cho mọi thứ"
+        }
+      ],
+      "position": 68,
+      "stem": "Font quá to do lồng nhiều cấp dùng em. Cách ổn hơn?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        13
+      ],
+      "correct": "B",
+      "difficulty": "hard",
+      "final_concept_mapping": [
+        "C13"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C13"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q069",
+      "options": [
+        {
+          "key": "A",
+          "text": "32px"
+        },
+        {
+          "key": "B",
+          "text": "16px"
+        },
+        {
+          "key": "C",
+          "text": "8px"
+        },
+        {
+          "key": "D",
+          "text": "1px"
+        }
+      ],
+      "position": 69,
+      "stem": "Nếu html {font-size: 16px}, 1rem bằng bao nhiêu?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        14
+      ],
+      "correct": "B",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C14"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C14"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q070",
+      "options": [
+        {
+          "key": "A",
+          "text": "undefined"
+        },
+        {
+          "key": "B",
+          "text": "ReferenceError"
+        },
+        {
+          "key": "C",
+          "text": "0"
+        },
+        {
+          "key": "D",
+          "text": "1"
+        }
+      ],
+      "position": 70,
+      "stem": "Đoạn code sau sẽ báo lỗi gì?\nif (true){ let x=1; }\nconsole.log(x);",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        14
+      ],
+      "correct": "C",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C14"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C14"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q071",
+      "options": [
+        {
+          "key": "A",
+          "text": "Global scope luôn"
+        },
+        {
+          "key": "B",
+          "text": "Không có scope"
+        },
+        {
+          "key": "C",
+          "text": "Block scope"
+        },
+        {
+          "key": "D",
+          "text": "Function scope"
+        }
+      ],
+      "position": 71,
+      "stem": "let có phạm vi (scope) như thế nào?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        14
+      ],
+      "correct": "C",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C14"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C14"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q072",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tự tạo global"
+        },
+        {
+          "key": "B",
+          "text": "Không lỗi"
+        },
+        {
+          "key": "C",
+          "text": "ReferenceError (Temporal Dead Zone)"
+        },
+        {
+          "key": "D",
+          "text": "Hoisting thành undefined"
+        }
+      ],
+      "position": 72,
+      "stem": "Dùng biến let/const trước khi khai báo gây lỗi gì?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        14
+      ],
+      "correct": "B",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C14"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C14"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q073",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khi cần biến thay đổi liên tục"
+        },
+        {
+          "key": "B",
+          "text": "Khi không gán lại biến"
+        },
+        {
+          "key": "C",
+          "text": "Không bao giờ"
+        },
+        {
+          "key": "D",
+          "text": "Chỉ khi làm vòng lặp"
+        }
+      ],
+      "position": 73,
+      "stem": "Khi nào nên dùng const?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        14
+      ],
+      "correct": "D",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C14"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C14"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q074",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không bao giờ"
+        },
+        {
+          "key": "B",
+          "text": "Chỉ khi làm vòng lặp"
+        },
+        {
+          "key": "C",
+          "text": "Khi cần biến thay đổi liên tục"
+        },
+        {
+          "key": "D",
+          "text": "Khi không gán lại biến"
+        }
+      ],
+      "position": 74,
+      "stem": "Khi nào nên dùng const?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        15
+      ],
+      "correct": "C",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C15"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C15"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q075",
+      "options": [
+        {
+          "key": "A",
+          "text": "NaN"
+        },
+        {
+          "key": "B",
+          "text": "3"
+        },
+        {
+          "key": "C",
+          "text": "'12'"
+        },
+        {
+          "key": "D",
+          "text": "'3'"
+        }
+      ],
+      "position": 75,
+      "stem": "Kết quả?\nconsole.log(1 + '2');",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        15
+      ],
+      "correct": "A",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C15"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C15"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q076",
+      "options": [
+        {
+          "key": "A",
+          "text": "'object'"
+        },
+        {
+          "key": "B",
+          "text": "'null'"
+        },
+        {
+          "key": "C",
+          "text": "'undefined'"
+        },
+        {
+          "key": "D",
+          "text": "'number'"
+        }
+      ],
+      "position": 76,
+      "stem": "typeof null trả về gì?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        15
+      ],
+      "correct": "C",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C15"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C15"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q077",
+      "options": [
+        {
+          "key": "A",
+          "text": "NaN == NaN"
+        },
+        {
+          "key": "B",
+          "text": "NaN luôn bằng 0"
+        },
+        {
+          "key": "C",
+          "text": "NaN !== NaN"
+        },
+        {
+          "key": "D",
+          "text": "NaN là số nguyên"
+        }
+      ],
+      "position": 77,
+      "stem": "NaN có đặc điểm nào?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        15
+      ],
+      "correct": "D",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C15"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C15"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q078",
+      "options": [
+        {
+          "key": "A",
+          "text": ">>"
+        },
+        {
+          "key": "B",
+          "text": "=="
+        },
+        {
+          "key": "C",
+          "text": "="
+        },
+        {
+          "key": "D",
+          "text": "==="
+        }
+      ],
+      "position": 78,
+      "stem": "So sánh giá trị và kiểu, nên dùng toán tử nào?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        15
+      ],
+      "correct": "B",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C15"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C15"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q079",
+      "options": [
+        {
+          "key": "A",
+          "text": ">>"
+        },
+        {
+          "key": "B",
+          "text": "==="
+        },
+        {
+          "key": "C",
+          "text": "="
+        },
+        {
+          "key": "D",
+          "text": "=="
+        }
+      ],
+      "position": 79,
+      "stem": "So sánh giá trị và kiểu, nên dùng toán tử nào?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        16
+      ],
+      "correct": "B",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C16"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C16"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q080",
+      "options": [
+        {
+          "key": "A",
+          "text": "continue"
+        },
+        {
+          "key": "B",
+          "text": "break"
+        },
+        {
+          "key": "C",
+          "text": "return"
+        },
+        {
+          "key": "D",
+          "text": "next"
+        }
+      ],
+      "position": 80,
+      "stem": "Trong switch, từ khoá nào ngăn fall-through?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        16
+      ],
+      "correct": "A",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C16"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C16"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q081",
+      "options": [
+        {
+          "key": "A",
+          "text": "6"
+        },
+        {
+          "key": "B",
+          "text": "3"
+        },
+        {
+          "key": "C",
+          "text": "5"
+        },
+        {
+          "key": "D",
+          "text": "0"
+        }
+      ],
+      "position": 81,
+      "stem": "Code in ra gì?\nlet s=0; for(let i=1;i<=3;i++){ s+=i; } console.log(s);",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        16
+      ],
+      "correct": "D",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C16"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C16"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q082",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dấu ; sau for"
+        },
+        {
+          "key": "B",
+          "text": "Dấu ngoặc vuông"
+        },
+        {
+          "key": "C",
+          "text": "Dấu phẩy"
+        },
+        {
+          "key": "D",
+          "text": "Cập nhật biến điều kiện"
+        }
+      ],
+      "position": 82,
+      "stem": "Vòng lặp vô hạn thường do thiếu gì?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        16
+      ],
+      "correct": "B",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C16"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C16"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q083",
+      "options": [
+        {
+          "key": "A",
+          "text": "break"
+        },
+        {
+          "key": "B",
+          "text": "continue"
+        },
+        {
+          "key": "C",
+          "text": "switch"
+        },
+        {
+          "key": "D",
+          "text": "throw"
+        }
+      ],
+      "position": 83,
+      "stem": "Trong vòng lặp, muốn bỏ qua lượt hiện tại dùng?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        16
+      ],
+      "correct": "C",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C16"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C16"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q084",
+      "options": [
+        {
+          "key": "A",
+          "text": "switch"
+        },
+        {
+          "key": "B",
+          "text": "break"
+        },
+        {
+          "key": "C",
+          "text": "continue"
+        },
+        {
+          "key": "D",
+          "text": "throw"
+        }
+      ],
+      "position": 84,
+      "stem": "Trong vòng lặp, muốn bỏ qua lượt hiện tại dùng?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        17
+      ],
+      "correct": "C",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C17"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C17"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q085",
+      "options": [
+        {
+          "key": "A",
+          "text": "0"
+        },
+        {
+          "key": "B",
+          "text": "undefined"
+        },
+        {
+          "key": "C",
+          "text": "1"
+        },
+        {
+          "key": "D",
+          "text": "ReferenceError"
+        }
+      ],
+      "position": 85,
+      "stem": "Kết quả?\nfunction f(){ let x=1; return ()=>x; }\nconst g=f(); console.log(g());",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        17
+      ],
+      "correct": "B",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C17"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C17"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q086",
+      "options": [
+        {
+          "key": "A",
+          "text": "ReferenceError"
+        },
+        {
+          "key": "B",
+          "text": "1"
+        },
+        {
+          "key": "C",
+          "text": "undefined"
+        },
+        {
+          "key": "D",
+          "text": "0"
+        }
+      ],
+      "position": 86,
+      "stem": "Kết quả?\nfunction f(){ let x=1; return ()=>x; }\nconst g=f(); console.log(g());",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        17
+      ],
+      "correct": "C",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C17"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C17"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q087",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thẻ HTML"
+        },
+        {
+          "key": "B",
+          "text": "Vòng lặp"
+        },
+        {
+          "key": "C",
+          "text": "Hàm truyền vào hàm khác để gọi sau"
+        },
+        {
+          "key": "D",
+          "text": "Biến toàn cục"
+        }
+      ],
+      "position": 87,
+      "stem": "Callback là gì?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        17
+      ],
+      "correct": "D",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C17"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C17"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q088",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tạo global this"
+        },
+        {
+          "key": "B",
+          "text": "Luôn bind this vào element"
+        },
+        {
+          "key": "C",
+          "text": "Không liên quan"
+        },
+        {
+          "key": "D",
+          "text": "Không có this riêng, lấy từ scope ngoài"
+        }
+      ],
+      "position": 88,
+      "stem": "Arrow function ảnh hưởng 'this' thế nào?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        17
+      ],
+      "correct": "A",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C17"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C17"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q089",
+      "options": [
+        {
+          "key": "A",
+          "text": "function make(){ let c=0; return ()=>++c; }"
+        },
+        {
+          "key": "B",
+          "text": "function make(){ let c; return c++; }"
+        },
+        {
+          "key": "C",
+          "text": "let c=0; function make(){ c=0; }"
+        },
+        {
+          "key": "D",
+          "text": "function make(){ return ++c; }"
+        }
+      ],
+      "position": 89,
+      "stem": "Tạo bộ đếm tăng dần bằng closure, cách nào đúng?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        17
+      ],
+      "correct": "C",
+      "difficulty": "hard",
+      "final_concept_mapping": [
+        "C17"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C17"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q090",
+      "options": [
+        {
+          "key": "A",
+          "text": "function make(){ return ++c; }"
+        },
+        {
+          "key": "B",
+          "text": "function make(){ let c; return c++; }"
+        },
+        {
+          "key": "C",
+          "text": "function make(){ let c=0; return ()=>++c; }"
+        },
+        {
+          "key": "D",
+          "text": "let c=0; function make(){ c=0; }"
+        }
+      ],
+      "position": 90,
+      "stem": "Tạo bộ đếm tăng dần bằng closure, cách nào đúng?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        17
+      ],
+      "correct": "D",
+      "difficulty": "hard",
+      "final_concept_mapping": [
+        "C17"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C17"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q091",
+      "options": [
+        {
+          "key": "A",
+          "text": "Luôn bind this vào element"
+        },
+        {
+          "key": "B",
+          "text": "Tạo global this"
+        },
+        {
+          "key": "C",
+          "text": "Không liên quan"
+        },
+        {
+          "key": "D",
+          "text": "Không có this riêng, lấy từ scope ngoài"
+        }
+      ],
+      "position": 91,
+      "stem": "Arrow function ảnh hưởng 'this' thế nào?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        18
+      ],
+      "correct": "B",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C18"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C18"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q092",
+      "options": [
+        {
+          "key": "A",
+          "text": "[1]"
+        },
+        {
+          "key": "B",
+          "text": "[2,3]"
+        },
+        {
+          "key": "C",
+          "text": "[3]"
+        },
+        {
+          "key": "D",
+          "text": "[1,2,3]"
+        }
+      ],
+      "position": 92,
+      "stem": "Kết quả?\nconsole.log([1,2,3].filter(x=>x>1));",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        18
+      ],
+      "correct": "C",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C18"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C18"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q093",
+      "options": [
+        {
+          "key": "A",
+          "text": "obj->key"
+        },
+        {
+          "key": "B",
+          "text": "obj{name}"
+        },
+        {
+          "key": "C",
+          "text": "obj[key]"
+        },
+        {
+          "key": "D",
+          "text": "obj.key"
+        }
+      ],
+      "position": 93,
+      "stem": "Truy cập thuộc tính động key='name' của obj đúng là?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        18
+      ],
+      "correct": "B",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C18"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C18"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q094",
+      "options": [
+        {
+          "key": "A",
+          "text": "Object immutable"
+        },
+        {
+          "key": "B",
+          "text": "Cùng tham chiếu một object"
+        },
+        {
+          "key": "C",
+          "text": "Do hoisting"
+        },
+        {
+          "key": "D",
+          "text": "JS tự clone"
+        }
+      ],
+      "position": 94,
+      "stem": "Sửa object a làm object b thay đổi. Nguyên nhân thường là?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        18
+      ],
+      "correct": "A",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C18"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C18"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q095",
+      "options": [
+        {
+          "key": "A",
+          "text": "obj[key]"
+        },
+        {
+          "key": "B",
+          "text": "obj{name}"
+        },
+        {
+          "key": "C",
+          "text": "obj.key"
+        },
+        {
+          "key": "D",
+          "text": "obj->key"
+        }
+      ],
+      "position": 95,
+      "stem": "Truy cập thuộc tính động key='name' của obj đúng là?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        18
+      ],
+      "correct": "C",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C18"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C18"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q096",
+      "options": [
+        {
+          "key": "A",
+          "text": "obj->key"
+        },
+        {
+          "key": "B",
+          "text": "obj{name}"
+        },
+        {
+          "key": "C",
+          "text": "obj[key]"
+        },
+        {
+          "key": "D",
+          "text": "obj.key"
+        }
+      ],
+      "position": 96,
+      "stem": "Truy cập thuộc tính động key='name' của obj đúng là?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        19
+      ],
+      "correct": "A",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C19"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C19"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q097",
+      "options": [
+        {
+          "key": "A",
+          "text": "caught"
+        },
+        {
+          "key": "B",
+          "text": "x"
+        },
+        {
+          "key": "C",
+          "text": "undefined"
+        },
+        {
+          "key": "D",
+          "text": "Error"
+        }
+      ],
+      "position": 97,
+      "stem": "In ra gì?\ntry{ throw new Error('x'); }catch(e){ console.log('caught'); }",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        19
+      ],
+      "correct": "B",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C19"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C19"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q098",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không bao giờ"
+        },
+        {
+          "key": "B",
+          "text": "Luôn chạy sau try/catch"
+        },
+        {
+          "key": "C",
+          "text": "Chỉ khi không lỗi"
+        },
+        {
+          "key": "D",
+          "text": "Chỉ khi có lỗi"
+        }
+      ],
+      "position": 98,
+      "stem": "finally chạy khi nào?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        19
+      ],
+      "correct": "D",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C19"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C19"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q099",
+      "options": [
+        {
+          "key": "A",
+          "text": "continue"
+        },
+        {
+          "key": "B",
+          "text": "await"
+        },
+        {
+          "key": "C",
+          "text": "break"
+        },
+        {
+          "key": "D",
+          "text": "throw new Error('msg')"
+        }
+      ],
+      "position": 99,
+      "stem": "Tự tạo lỗi khi dữ liệu không hợp lệ dùng?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        19
+      ],
+      "correct": "D",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C19"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C19"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q100",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chỉ khi có lỗi"
+        },
+        {
+          "key": "B",
+          "text": "Chỉ khi không lỗi"
+        },
+        {
+          "key": "C",
+          "text": "Không bao giờ"
+        },
+        {
+          "key": "D",
+          "text": "Luôn chạy sau try/catch"
+        }
+      ],
+      "position": 100,
+      "stem": "finally chạy khi nào?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        19
+      ],
+      "correct": "B",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C19"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C19"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q101",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chỉ khi không lỗi"
+        },
+        {
+          "key": "B",
+          "text": "Luôn chạy sau try/catch"
+        },
+        {
+          "key": "C",
+          "text": "Không bao giờ"
+        },
+        {
+          "key": "D",
+          "text": "Chỉ khi có lỗi"
+        }
+      ],
+      "position": 101,
+      "stem": "finally chạy khi nào?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        20
+      ],
+      "correct": "D",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C20"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C20"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q102",
+      "options": [
+        {
+          "key": "A",
+          "text": "export {default}"
+        },
+        {
+          "key": "B",
+          "text": "default export {}"
+        },
+        {
+          "key": "C",
+          "text": "export function default(){}"
+        },
+        {
+          "key": "D",
+          "text": "export default function(){}"
+        }
+      ],
+      "position": 102,
+      "stem": "Cú pháp export default đúng là?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        20
+      ],
+      "correct": "D",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C20"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C20"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q103",
+      "options": [
+        {
+          "key": "A",
+          "text": "import sum from './math.js'"
+        },
+        {
+          "key": "B",
+          "text": "require('./math.js').sum()"
+        },
+        {
+          "key": "C",
+          "text": "import (sum) from './math.js'"
+        },
+        {
+          "key": "D",
+          "text": "import { sum } from './math.js'"
+        }
+      ],
+      "position": 103,
+      "stem": "Import named export 'sum' từ './math.js' đúng là?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        20
+      ],
+      "correct": "C",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C20"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C20"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q104",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thiếu console.log"
+        },
+        {
+          "key": "B",
+          "text": "Thiếu CSS"
+        },
+        {
+          "key": "C",
+          "text": "Sai đường dẫn import (thiếu ./ hoặc sai file)"
+        },
+        {
+          "key": "D",
+          "text": "Thiếu dấu ;"
+        }
+      ],
+      "position": 104,
+      "stem": "Lỗi resolve module specifier thường do?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        20
+      ],
+      "correct": "D",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C20"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C20"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q105",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tự sửa bug"
+        },
+        {
+          "key": "B",
+          "text": "Chạy nhanh gấp đôi"
+        },
+        {
+          "key": "C",
+          "text": "Không cần test"
+        },
+        {
+          "key": "D",
+          "text": "Tách trách nhiệm, tái sử dụng, dễ bảo trì"
+        }
+      ],
+      "position": 105,
+      "stem": "Lợi ích chính của module hoá là?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        20
+      ],
+      "correct": "D",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C20"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C20"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q106",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tự sửa bug"
+        },
+        {
+          "key": "B",
+          "text": "Chạy nhanh gấp đôi"
+        },
+        {
+          "key": "C",
+          "text": "Không cần test"
+        },
+        {
+          "key": "D",
+          "text": "Tách trách nhiệm, tái sử dụng, dễ bảo trì"
+        }
+      ],
+      "position": 106,
+      "stem": "Lợi ích chính của module hoá là?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        21
+      ],
+      "correct": "B",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C21"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C21"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q107",
+      "options": [
+        {
+          "key": "A",
+          "text": "Danh sách tất cả phần tử"
+        },
+        {
+          "key": "B",
+          "text": "Phần tử đầu tiên khớp selector"
+        },
+        {
+          "key": "C",
+          "text": "Một số"
+        },
+        {
+          "key": "D",
+          "text": "Một chuỗi HTML"
+        }
+      ],
+      "position": 107,
+      "stem": "querySelector trả về gì?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        21
+      ],
+      "correct": "A",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C21"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C21"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q108",
+      "options": [
+        {
+          "key": "A",
+          "text": "document.getElementById('app')"
+        },
+        {
+          "key": "B",
+          "text": "window.getId('app')"
+        },
+        {
+          "key": "C",
+          "text": "document.getElementByClass('app')"
+        },
+        {
+          "key": "D",
+          "text": "document.query('app')"
+        }
+      ],
+      "position": 108,
+      "stem": "Lấy phần tử id='app' đúng là?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        21
+      ],
+      "correct": "A",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C21"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C21"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q109",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phần tử .title nằm bên trong .item"
+        },
+        {
+          "key": "B",
+          "text": "Phần tử item trong title"
+        },
+        {
+          "key": "C",
+          "text": "Phần tử title ngay sau item"
+        },
+        {
+          "key": "D",
+          "text": "Phần tử có cả 2 class"
+        }
+      ],
+      "position": 109,
+      "stem": "Selector '.item .title' nghĩa là?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        21
+      ],
+      "correct": "B",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C21"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C21"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q110",
+      "options": [
+        {
+          "key": "A",
+          "text": "children"
+        },
+        {
+          "key": "B",
+          "text": "parentElement"
+        },
+        {
+          "key": "C",
+          "text": "innerHTML"
+        },
+        {
+          "key": "D",
+          "text": "nextSibling"
+        }
+      ],
+      "position": 110,
+      "stem": "Duyệt từ node hiện tại lên node cha dùng?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        21
+      ],
+      "correct": "C",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C21"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C21"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q111",
+      "options": [
+        {
+          "key": "A",
+          "text": "children"
+        },
+        {
+          "key": "B",
+          "text": "nextSibling"
+        },
+        {
+          "key": "C",
+          "text": "parentElement"
+        },
+        {
+          "key": "D",
+          "text": "innerHTML"
+        }
+      ],
+      "position": 111,
+      "stem": "Duyệt từ node hiện tại lên node cha dùng?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        22
+      ],
+      "correct": "B",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C22"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C22"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q112",
+      "options": [
+        {
+          "key": "A",
+          "text": "element.pop()"
+        },
+        {
+          "key": "B",
+          "text": "element.remove()"
+        },
+        {
+          "key": "C",
+          "text": "element.delete()"
+        },
+        {
+          "key": "D",
+          "text": "element.detach()"
+        }
+      ],
+      "position": 112,
+      "stem": "Xoá một element khỏi DOM thường gọi?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        22
+      ],
+      "correct": "B",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C22"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C22"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q113",
+      "options": [
+        {
+          "key": "A",
+          "text": "el.addClass('active')"
+        },
+        {
+          "key": "B",
+          "text": "el.classList.add('active')"
+        },
+        {
+          "key": "C",
+          "text": "el.style.class='active'"
+        },
+        {
+          "key": "D",
+          "text": "el.class='add active'"
+        }
+      ],
+      "position": 113,
+      "stem": "Thêm class 'active' cho el, cách đúng?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        22
+      ],
+      "correct": "A",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C22"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C22"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q114",
+      "options": [
+        {
+          "key": "A",
+          "text": "document.createElement + appendChild"
+        },
+        {
+          "key": "B",
+          "text": "location.reload"
+        },
+        {
+          "key": "C",
+          "text": "alert"
+        },
+        {
+          "key": "D",
+          "text": "document.write"
+        }
+      ],
+      "position": 114,
+      "stem": "Tạo thẻ <li> và thêm vào cuối <ul id='list'> dùng?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        22
+      ],
+      "correct": "D",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C22"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C22"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q115",
+      "options": [
+        {
+          "key": "A",
+          "text": "element.pop()"
+        },
+        {
+          "key": "B",
+          "text": "element.delete()"
+        },
+        {
+          "key": "C",
+          "text": "element.detach()"
+        },
+        {
+          "key": "D",
+          "text": "element.remove()"
+        }
+      ],
+      "position": 115,
+      "stem": "Xoá một element khỏi DOM thường gọi?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        22
+      ],
+      "correct": "B",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C22"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C22"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q116",
+      "options": [
+        {
+          "key": "A",
+          "text": "innerHTML luôn an toàn hơn"
+        },
+        {
+          "key": "B",
+          "text": "textContent chỉ set text, không parse HTML"
+        },
+        {
+          "key": "C",
+          "text": "Không khác"
+        },
+        {
+          "key": "D",
+          "text": "textContent parse HTML"
+        }
+      ],
+      "position": 116,
+      "stem": "textContent khác innerHTML ở điểm nào?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        23
+      ],
+      "correct": "C",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C23"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C23"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q117",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không bao giờ"
+        },
+        {
+          "key": "B",
+          "text": "Chỉ khi capture"
+        },
+        {
+          "key": "C",
+          "text": "Có (trừ khi stopPropagation)"
+        },
+        {
+          "key": "D",
+          "text": "Chỉ khi preventDefault"
+        }
+      ],
+      "position": 117,
+      "stem": "Click button trong div, listener ở div (bubbling) có chạy không?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        23
+      ],
+      "correct": "B",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C23"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C23"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q118",
+      "options": [
+        {
+          "key": "A",
+          "text": "currentTarget là element con"
+        },
+        {
+          "key": "B",
+          "text": "target là nguồn event, currentTarget là nơi gắn listener"
+        },
+        {
+          "key": "C",
+          "text": "target luôn bằng currentTarget"
+        },
+        {
+          "key": "D",
+          "text": "Không khác"
+        }
+      ],
+      "position": 118,
+      "stem": "event.target khác currentTarget thế nào?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        23
+      ],
+      "correct": "C",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C23"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C23"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q119",
+      "options": [
+        {
+          "key": "A",
+          "text": "return false luôn đúng"
+        },
+        {
+          "key": "B",
+          "text": "location.stop()"
+        },
+        {
+          "key": "C",
+          "text": "event.preventDefault()"
+        },
+        {
+          "key": "D",
+          "text": "event.stopPropagation()"
+        }
+      ],
+      "position": 119,
+      "stem": "Ngăn link <a> chuyển trang khi click dùng?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        23
+      ],
+      "correct": "A",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C23"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C23"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q120",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gắn 1 listener ở parent xử lý cho nhiều child"
+        },
+        {
+          "key": "B",
+          "text": "Tắt bubbling"
+        },
+        {
+          "key": "C",
+          "text": "Gắn listener từng child"
+        },
+        {
+          "key": "D",
+          "text": "Tạo nhiều event mới"
+        }
+      ],
+      "position": 120,
+      "stem": "Event delegation là gì?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        23
+      ],
+      "correct": "A",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C23"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C23"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q121",
+      "options": [
+        {
+          "key": "A",
+          "text": "target là nguồn event, currentTarget là nơi gắn listener"
+        },
+        {
+          "key": "B",
+          "text": "currentTarget là element con"
+        },
+        {
+          "key": "C",
+          "text": "Không khác"
+        },
+        {
+          "key": "D",
+          "text": "target luôn bằng currentTarget"
+        }
+      ],
+      "position": 121,
+      "stem": "event.target khác currentTarget thế nào?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        23
+      ],
+      "correct": "D",
+      "difficulty": "hard",
+      "final_concept_mapping": [
+        "C23"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C23"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q122",
+      "options": [
+        {
+          "key": "A",
+          "text": "location.stop()"
+        },
+        {
+          "key": "B",
+          "text": "event.stopPropagation()"
+        },
+        {
+          "key": "C",
+          "text": "return false luôn đúng"
+        },
+        {
+          "key": "D",
+          "text": "event.preventDefault()"
+        }
+      ],
+      "position": 122,
+      "stem": "Ngăn link <a> chuyển trang khi click dùng?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        23
+      ],
+      "correct": "D",
+      "difficulty": "hard",
+      "final_concept_mapping": [
+        "C23"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C23"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q123",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tạo nhiều event mới"
+        },
+        {
+          "key": "B",
+          "text": "Tắt bubbling"
+        },
+        {
+          "key": "C",
+          "text": "Gắn listener từng child"
+        },
+        {
+          "key": "D",
+          "text": "Gắn 1 listener ở parent xử lý cho nhiều child"
+        }
+      ],
+      "position": 123,
+      "stem": "Event delegation là gì?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        24
+      ],
+      "correct": "B",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C24"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C24"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q124",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trên server"
+        },
+        {
+          "key": "B",
+          "text": "Tồn tại sau khi đóng tab (theo origin)"
+        },
+        {
+          "key": "C",
+          "text": "Chỉ trong RAM"
+        },
+        {
+          "key": "D",
+          "text": "Luôn gửi kèm request"
+        }
+      ],
+      "position": 124,
+      "stem": "localStorage lưu dữ liệu thế nào?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "CORRECT_MAPPING_BEFORE_FREEZE",
+      "adjudication_reason": "Remap C24 to C25; keep historical stem, options, and key unchanged.",
+      "concept_ids": [
+        24
+      ],
+      "correct": "A",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C25"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C24"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q125",
+      "options": [
+        {
+          "key": "A",
+          "text": "Task queue (macrotask)"
+        },
+        {
+          "key": "B",
+          "text": "Chạy ngay lập tức"
+        },
+        {
+          "key": "C",
+          "text": "Microtask queue"
+        },
+        {
+          "key": "D",
+          "text": "Render queue"
+        }
+      ],
+      "position": 125,
+      "stem": "setTimeout(fn,0) đưa fn vào đâu?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        24
+      ],
+      "correct": "D",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C24"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C24"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q126",
+      "options": [
+        {
+          "key": "A",
+          "text": "object.toString() đủ"
+        },
+        {
+          "key": "B",
+          "text": "parseInt(object)"
+        },
+        {
+          "key": "C",
+          "text": "encodeURI(object)"
+        },
+        {
+          "key": "D",
+          "text": "JSON.stringify(object)"
+        }
+      ],
+      "position": 126,
+      "stem": "Muốn lưu object vào localStorage, cần?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        24
+      ],
+      "correct": "D",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C24"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C24"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q127",
+      "options": [
+        {
+          "key": "A",
+          "text": "cookie luôn"
+        },
+        {
+          "key": "B",
+          "text": "localStorage"
+        },
+        {
+          "key": "C",
+          "text": "history"
+        },
+        {
+          "key": "D",
+          "text": "sessionStorage"
+        }
+      ],
+      "position": 127,
+      "stem": "Lưu trạng thái tạm trong 1 tab nên dùng?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        25
+      ],
+      "correct": "C",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C25"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C25"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q128",
+      "options": [
+        {
+          "key": "A",
+          "text": "A, B, C"
+        },
+        {
+          "key": "B",
+          "text": "C, A, B"
+        },
+        {
+          "key": "C",
+          "text": "A, C, B"
+        },
+        {
+          "key": "D",
+          "text": "B, A, C"
+        }
+      ],
+      "position": 128,
+      "stem": "Thứ tự in ra?\nconsole.log('A'); setTimeout(()=>console.log('B'),0); console.log('C');",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        25
+      ],
+      "correct": "C",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C25"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C25"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q129",
+      "options": [
+        {
+          "key": "A",
+          "text": "C, A, B"
+        },
+        {
+          "key": "B",
+          "text": "A, B, C"
+        },
+        {
+          "key": "C",
+          "text": "A, C, B"
+        },
+        {
+          "key": "D",
+          "text": "B, A, C"
+        }
+      ],
+      "position": 129,
+      "stem": "Thứ tự in ra?\nconsole.log('A'); setTimeout(()=>console.log('B'),0); console.log('C');",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        25
+      ],
+      "correct": "B",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C25"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C25"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q130",
+      "options": [
+        {
+          "key": "A",
+          "text": "Box model"
+        },
+        {
+          "key": "B",
+          "text": "Event loop"
+        },
+        {
+          "key": "C",
+          "text": "CSS cascade"
+        },
+        {
+          "key": "D",
+          "text": "HTML validation"
+        }
+      ],
+      "position": 130,
+      "stem": "Hiểu sai async thường liên quan hiểu sai?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        25
+      ],
+      "correct": "A",
+      "difficulty": "hard",
+      "final_concept_mapping": [
+        "C25"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C25"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q131",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trước setTimeout"
+        },
+        {
+          "key": "B",
+          "text": "Sau setTimeout"
+        },
+        {
+          "key": "C",
+          "text": "Cùng lúc"
+        },
+        {
+          "key": "D",
+          "text": "Ngẫu nhiên"
+        }
+      ],
+      "position": 131,
+      "stem": "Microtask (Promise.then) thường chạy khi nào so với setTimeout?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        25
+      ],
+      "correct": "D",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C25"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C25"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q132",
+      "options": [
+        {
+          "key": "A",
+          "text": "B, A, C"
+        },
+        {
+          "key": "B",
+          "text": "C, A, B"
+        },
+        {
+          "key": "C",
+          "text": "A, B, C"
+        },
+        {
+          "key": "D",
+          "text": "A, C, B"
+        }
+      ],
+      "position": 132,
+      "stem": "Thứ tự in ra?\nconsole.log('A'); setTimeout(()=>console.log('B'),0); console.log('C');",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        26
+      ],
+      "correct": "B",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C26"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C26"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q133",
+      "options": [
+        {
+          "key": "A",
+          "text": "Function"
+        },
+        {
+          "key": "B",
+          "text": "Một Promise mới"
+        },
+        {
+          "key": "C",
+          "text": "DOM element"
+        },
+        {
+          "key": "D",
+          "text": "Boolean"
+        }
+      ],
+      "position": 133,
+      "stem": "then() trả về gì?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        26
+      ],
+      "correct": "C",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C26"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C26"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q134",
+      "options": [
+        {
+          "key": "A",
+          "text": "Promise.race"
+        },
+        {
+          "key": "B",
+          "text": "Promise.catch"
+        },
+        {
+          "key": "C",
+          "text": "Promise.all"
+        },
+        {
+          "key": "D",
+          "text": "Promise.then"
+        }
+      ],
+      "position": 134,
+      "stem": "Chạy 2 promise song song và đợi cả hai xong dùng?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        26
+      ],
+      "correct": "C",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C26"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C26"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q135",
+      "options": [
+        {
+          "key": "A",
+          "text": "Promise tự reject"
+        },
+        {
+          "key": "B",
+          "text": "Không ảnh hưởng"
+        },
+        {
+          "key": "C",
+          "text": "Giá trị không truyền sang then tiếp theo đúng"
+        },
+        {
+          "key": "D",
+          "text": "Chạy nhanh hơn"
+        }
+      ],
+      "position": 135,
+      "stem": "Thiếu return trong then gây?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        26
+      ],
+      "correct": "D",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C26"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C26"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q136",
+      "options": [
+        {
+          "key": "A",
+          "text": "Promise.then"
+        },
+        {
+          "key": "B",
+          "text": "Promise.catch"
+        },
+        {
+          "key": "C",
+          "text": "Promise.race"
+        },
+        {
+          "key": "D",
+          "text": "Promise.all"
+        }
+      ],
+      "position": 136,
+      "stem": "Chạy 2 promise song song và đợi cả hai xong dùng?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        26
+      ],
+      "correct": "C",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C26"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C26"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q137",
+      "options": [
+        {
+          "key": "A",
+          "text": "Promise.then"
+        },
+        {
+          "key": "B",
+          "text": "Promise.race"
+        },
+        {
+          "key": "C",
+          "text": "Promise.all"
+        },
+        {
+          "key": "D",
+          "text": "Promise.catch"
+        }
+      ],
+      "position": 137,
+      "stem": "Chạy 2 promise song song và đợi cả hai xong dùng?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        26
+      ],
+      "correct": "B",
+      "difficulty": "hard",
+      "final_concept_mapping": [
+        "C26"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C26"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q138",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chạy nhanh hơn"
+        },
+        {
+          "key": "B",
+          "text": "Giá trị không truyền sang then tiếp theo đúng"
+        },
+        {
+          "key": "C",
+          "text": "Promise tự reject"
+        },
+        {
+          "key": "D",
+          "text": "Không ảnh hưởng"
+        }
+      ],
+      "position": 138,
+      "stem": "Thiếu return trong then gây?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        26
+      ],
+      "correct": "D",
+      "difficulty": "hard",
+      "final_concept_mapping": [
+        "C26"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C26"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q139",
+      "options": [
+        {
+          "key": "A",
+          "text": "Boolean"
+        },
+        {
+          "key": "B",
+          "text": "DOM element"
+        },
+        {
+          "key": "C",
+          "text": "Function"
+        },
+        {
+          "key": "D",
+          "text": "Một Promise mới"
+        }
+      ],
+      "position": 139,
+      "stem": "then() trả về gì?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        27
+      ],
+      "correct": "D",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C27"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C27"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q140",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dùng setTimeout"
+        },
+        {
+          "key": "B",
+          "text": "await từng cái một"
+        },
+        {
+          "key": "C",
+          "text": "Dùng forEach với await"
+        },
+        {
+          "key": "D",
+          "text": "Tạo 2 promise trước rồi await Promise.all"
+        }
+      ],
+      "position": 140,
+      "stem": "Chạy 2 await song song, cách tốt là?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        27
+      ],
+      "correct": "D",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C27"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C27"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q141",
+      "options": [
+        {
+          "key": "A",
+          "text": "await từng cái một"
+        },
+        {
+          "key": "B",
+          "text": "Dùng setTimeout"
+        },
+        {
+          "key": "C",
+          "text": "Dùng forEach với await"
+        },
+        {
+          "key": "D",
+          "text": "Tạo 2 promise trước rồi await Promise.all"
+        }
+      ],
+      "position": 141,
+      "stem": "Chạy 2 await song song, cách tốt là?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        27
+      ],
+      "correct": "A",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C27"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C27"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q142",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhận Promise thay vì giá trị resolved"
+        },
+        {
+          "key": "B",
+          "text": "Tự động await"
+        },
+        {
+          "key": "C",
+          "text": "Không khác"
+        },
+        {
+          "key": "D",
+          "text": "SyntaxError ngay"
+        }
+      ],
+      "position": 142,
+      "stem": "Quên await trước promise dẫn đến?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        27
+      ],
+      "correct": "A",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C27"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C27"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q143",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tạo 2 promise trước rồi await Promise.all"
+        },
+        {
+          "key": "B",
+          "text": "Dùng setTimeout"
+        },
+        {
+          "key": "C",
+          "text": "Dùng forEach với await"
+        },
+        {
+          "key": "D",
+          "text": "await từng cái một"
+        }
+      ],
+      "position": 143,
+      "stem": "Chạy 2 await song song, cách tốt là?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        27
+      ],
+      "correct": "A",
+      "difficulty": "hard",
+      "final_concept_mapping": [
+        "C27"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C27"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q144",
+      "options": [
+        {
+          "key": "A",
+          "text": "try { await ... } catch(e) { ... }"
+        },
+        {
+          "key": "B",
+          "text": "catch(await){}"
+        },
+        {
+          "key": "C",
+          "text": "throw await"
+        },
+        {
+          "key": "D",
+          "text": "if(await){}"
+        }
+      ],
+      "position": 144,
+      "stem": "Bắt lỗi khi dùng await nên viết?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        27
+      ],
+      "correct": "D",
+      "difficulty": "hard",
+      "final_concept_mapping": [
+        "C27"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C27"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q145",
+      "options": [
+        {
+          "key": "A",
+          "text": "SyntaxError ngay"
+        },
+        {
+          "key": "B",
+          "text": "Không khác"
+        },
+        {
+          "key": "C",
+          "text": "Tự động await"
+        },
+        {
+          "key": "D",
+          "text": "Nhận Promise thay vì giá trị resolved"
+        }
+      ],
+      "position": 145,
+      "stem": "Quên await trước promise dẫn đến?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        28
+      ],
+      "correct": "D",
+      "difficulty": "easy",
+      "final_concept_mapping": [
+        "C28"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C28"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q146",
+      "options": [
+        {
+          "key": "A",
+          "text": "response.toJSON()"
+        },
+        {
+          "key": "B",
+          "text": "JSON.parse(response)"
+        },
+        {
+          "key": "C",
+          "text": "response.textJSON()"
+        },
+        {
+          "key": "D",
+          "text": "await response.json()"
+        }
+      ],
+      "position": 146,
+      "stem": "Parse JSON từ response bằng?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        28
+      ],
+      "correct": "C",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C28"
+      ],
+      "historical_answer_key": "C",
+      "historical_concept_mapping": [
+        "C28"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q147",
+      "options": [
+        {
+          "key": "A",
+          "text": "String"
+        },
+        {
+          "key": "B",
+          "text": "Object JSON"
+        },
+        {
+          "key": "C",
+          "text": "Promise"
+        },
+        {
+          "key": "D",
+          "text": "Error ngay"
+        }
+      ],
+      "position": 147,
+      "stem": "Gọi response.json() nhưng quên await/then, nhận được?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        28
+      ],
+      "correct": "D",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C28"
+      ],
+      "historical_answer_key": "D",
+      "historical_concept_mapping": [
+        "C28"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q148",
+      "options": [
+        {
+          "key": "A",
+          "text": "response.type"
+        },
+        {
+          "key": "B",
+          "text": "response.json"
+        },
+        {
+          "key": "C",
+          "text": "response.url"
+        },
+        {
+          "key": "D",
+          "text": "response.ok"
+        }
+      ],
+      "position": 148,
+      "stem": "Kiểm tra HTTP 404/500, thuộc tính nào hay dùng?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        28
+      ],
+      "correct": "A",
+      "difficulty": "medium",
+      "final_concept_mapping": [
+        "C28"
+      ],
+      "historical_answer_key": "A",
+      "historical_concept_mapping": [
+        "C28"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q149",
+      "options": [
+        {
+          "key": "A",
+          "text": "response.ok"
+        },
+        {
+          "key": "B",
+          "text": "response.json"
+        },
+        {
+          "key": "C",
+          "text": "response.url"
+        },
+        {
+          "key": "D",
+          "text": "response.type"
+        }
+      ],
+      "position": 149,
+      "stem": "Kiểm tra HTTP 404/500, thuộc tính nào hay dùng?",
+      "type": "multichoice_single"
+    },
+    {
+      "adjudication_action": "NO_CHANGE",
+      "adjudication_reason": "No focused human adjudication change applies to this item.",
+      "concept_ids": [
+        28
+      ],
+      "correct": "B",
+      "difficulty": "hard",
+      "final_concept_mapping": [
+        "C28"
+      ],
+      "historical_answer_key": "B",
+      "historical_concept_mapping": [
+        "C28"
+      ],
+      "historical_version": "1.0.0",
+      "included_in_final_scoring": true,
+      "item_id": "Q150",
+      "options": [
+        {
+          "key": "A",
+          "text": "Object JSON"
+        },
+        {
+          "key": "B",
+          "text": "Promise"
+        },
+        {
+          "key": "C",
+          "text": "Error ngay"
+        },
+        {
+          "key": "D",
+          "text": "String"
+        }
+      ],
+      "position": 150,
+      "stem": "Gọi response.json() nhưng quên await/then, nhận được?",
+      "type": "multichoice_single"
+    }
+  ],
+  "schemaVersion": "rq2-adjudicated-instrument/v1",
+  "sourceInstrumentRole": "exact synthetic-cohort administered option order and simulator answer key",
+  "sourceInstrumentVersion": "1.0.0",
+  "status": "ADJUDICATED_CANDIDATE_NOT_FROZEN",
+  "usableScoringItemCount": 148
+}

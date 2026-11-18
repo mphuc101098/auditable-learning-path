@@ -1,0 +1,100 @@
+{
+  "status": "PASS",
+  "verified_at": "2026-09-05T11:03:56.782204+00:00",
+  "source_c_verified_hashes": 20025,
+  "source_e_verified_artifacts": 20,
+  "source_snapshot_files": 24474,
+  "all_sources_unchanged": true,
+  "request_sha256": "89a9a53cbd064a2764cd665d8916e9539249b6db8a7de8377ba9323b98717ed5",
+  "point_metrics_recomputed": "PASS_from_same_saved_predictions",
+  "bootstrap_rerun": false,
+  "intervals_copied_from_frozen_sources": true,
+  "primary_holm_recalculated": "PASS",
+  "p_reporting_resolution_raw": 0.002,
+  "p_reporting_resolution_holm_conservative": 0.01,
+  "primary_paired_n": 4990,
+  "supplementary_paired_n": 4630,
+  "represented_learners": 604,
+  "zero_eligible_learners": 21,
+  "new_llm_calls": 0,
+  "socket_network_guard": true,
+  "operational_usage": {
+    "claude_first_shot": {
+      "cases": 5000,
+      "latency_median_ms": 2149.6945,
+      "latency_mean_ms": 3949.8928606000004,
+      "latency_p95_ms": 8848.338049999998,
+      "latency_min_ms": 1281.326,
+      "latency_max_ms": 185281.453,
+      "tokens": {
+        "input_tokens": {
+          "known_records": 4990,
+          "missing_records": 10,
+          "known_subtotal": 17506410
+        },
+        "output_tokens": {
+          "known_records": 4990,
+          "missing_records": 10,
+          "known_subtotal": 61882
+        },
+        "total_tokens": {
+          "known_records": 4990,
+          "missing_records": 10,
+          "known_subtotal": 17568292
+        }
+      }
+    },
+    "gemini_first_shot": {
+      "cases": 5000,
+      "latency_median_ms": 1994.096,
+      "latency_mean_ms": 2379.2287834,
+      "latency_p95_ms": 4660.5338,
+      "latency_min_ms": 202.369,
+      "latency_max_ms": 125339.444,
+      "tokens": {
+        "input_tokens": {
+          "known_records": 2564,
+          "missing_records": 2436,
+          "known_subtotal": 2306398
+        },
+        "output_tokens": {
+          "known_records": 2564,
+          "missing_records": 2436,
+          "known_subtotal": 586392
+        },
+        "total_tokens": {
+          "known_records": 2564,
+          "missing_records": 2436,
+          "known_subtotal": 2892790
+        }
+      }
+    },
+    "gemini_recovery": {
+      "cases": 2136,
+      "latency_median_ms": 4189.468,
+      "latency_mean_ms": 12989.63213670412,
+      "latency_p95_ms": 48161.13875,
+      "latency_min_ms": 322.489,
+      "latency_max_ms": 125392.407,
+      "tokens": {
+        "input_tokens": {
+          "known_records": 2067,
+          "missing_records": 69,
+          "known_subtotal": 1562696
+        },
+        "output_tokens": {
+          "known_records": 2067,
+          "missing_records": 69,
+          "known_subtotal": 432681
+        },
+        "total_tokens": {
+          "known_records": 2067,
+          "missing_records": 69,
+          "known_subtotal": 1995377
+        }
+      }
+    }
+  },
+  "caveat": "Older operational aggregate token fields say NOT_AVAILABLE; per-case usage provides partial evidence.",
+  "human_verify_required": true
+}

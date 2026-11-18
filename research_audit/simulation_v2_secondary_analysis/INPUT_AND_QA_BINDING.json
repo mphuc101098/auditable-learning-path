@@ -1,0 +1,19 @@
+{
+  "H_reproduced": 16,
+  "Holm_family": 16,
+  "bootstrap_draws": 4000,
+  "eligible_pairs_each_H": 1501,
+  "input_sha256": {
+    ".\\research_audit\\simulation_v2_final\\BOOTSTRAP_PLAN_E80.json": "b461208e809e25cbf6a8ab9d834e7dc0d881ee57aaf017715224282061c36391",
+    ".\\research_audit\\simulation_v2_final\\BOOTSTRAP_PLAN_G20.json": "e9311b8bcc169eb0a8ca8ee2ece15c685f6fb6fc62c23af2bb68600478cc8685",
+    ".\\research_audit\\simulation_v2_final\\DESCRIPTIVE_98_CELL_POLICY_SUMMARY.csv": "48172013c5602a949ba040ad2c0ffc862b25d2d58565d73dda1e1b52bb2b8f3e",
+    ".\\research_audit\\simulation_v2_final\\FROZEN_ANALYSIS_EVIDENCE.json": "3f18319557a46f934cd9066340455aa023a4965342841796353ab6c00f55934c",
+    ".\\simulation_v2\\preexecution_analysis_archive.py": "bb34c4edbe9a2321b5ee9326738e7d51207696870d42a62b6989f9623bc9bf99",
+    ".\\simulation_v2\\statistics.py": "abc640c2e8fa9402b826e03321e923e4e41f7a2bbc1eb06b83d009c2ae737b65",
+    "artifacts//SimulationV2//runs//2834b46361280021aa9aaa9d9827c752367b3d60cf4111b00b5d67c08eb3737e//research-study//analysis.json": "9fbef8d0865448453a0fb7047ad2433926ae605b6e82fd35bd32145a9fd7b74e",
+    "artifacts//SimulationV2//runs//2834b46361280021aa9aaa9d9827c752367b3d60cf4111b00b5d67c08eb3737e//research-study//complete.json": "17dbe4c0376b9ea35a79ca03b3eb7eff10adc2daa28004fdbb6a50445c1835d0"
+  },
+  "master_seed": 20261014,
+  "run_id": "2834b46361280021aa9aaa9d9827c752367b3d60cf4111b00b5d67c08eb3737e",
+  "status": "STATISTICAL_QA_PASS"
+}

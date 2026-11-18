@@ -1,0 +1,9 @@
+# Original PDS microgrid: prespecified development replay
+
+Recorded before this replay on 2026-11-12. The owner requires the original PDS formula and a weight-only change, with nonnegative family means in A0, B-weak and B-strong and strictly positive equal-ten-cell mean gain over G-M. No hidden environment information may be used by the policy.
+
+The prior fine grid at 0.025–0.150 failed. An **outcome-blind** first-breakpoint audit on all 16,000 saved validation views found the smallest positive possible crossover near 0.0000904, with many zero-threshold ties. Thus sub-0.025 weights can change path order; this is the reason for one finite microgrid rather than arbitrary outcome-guided re-tuning. The fixed grid is `{0, 0.0001, 0.0005, 0.001, 0.0025, 0.005, 0.010, 0.015, 0.020}`. No weight will be added after seeing these results.
+
+Replay the previously completed, verified PDS **validation** archive only: 800 paired checkpoints, ten focused factor cells, 20 learners per checkpoint and the same E80/G20 aggregation. Use the original `Priority(c)=(1-M_c)+alpha*PDS(c)`; alpha zero must reproduce G-M. Each candidate's difference from G-M is averaged within the frozen upper units and then equally over ten cells. A candidate passes the strict development rule only if its overall mean is positive and each environment-family mean is nonnegative. Among passing positive weights select the largest overall mean, with 12-decimal ties favoring the smaller weight. Preserve all unfavorable results.
+
+This is a third exploratory search on an already inspected validation population. A passing weight would be a development candidate only, requiring a separately frozen, independently seeded validation and untouched held-out evaluation before any confirmatory claim. If none passes, select none and do not open held-out data. The original Simulation V2, Graph, RQ1/RQ2 evidence, paper, thesis and previous result files remain unchanged.

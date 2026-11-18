@@ -1,0 +1,4945 @@
+{
+  "case_type": "controlled synthetic case",
+  "exact_path_differences": {
+    "b1_b3_order_distance": 0.5698005698005698,
+    "b1_equals_b3": false,
+    "b3_equals_p": false,
+    "b3_p_order_distance": 0.5783475783475783
+  },
+  "learner_id": "SYN2-095",
+  "learner_state": {
+    "cohort_id": "webdev-synthetic-rq2-v2",
+    "concept_evidence_counts": {
+      "C01": 4,
+      "C02": 5,
+      "C03": 5,
+      "C04": 4,
+      "C05": 4,
+      "C06": 4,
+      "C07": 5,
+      "C08": 5,
+      "C09": 7,
+      "C10": 5,
+      "C11": 5,
+      "C12": 7,
+      "C13": 6,
+      "C14": 5,
+      "C15": 5,
+      "C16": 5,
+      "C17": 7,
+      "C18": 5,
+      "C19": 5,
+      "C20": 5,
+      "C21": 6,
+      "C22": 5,
+      "C23": 7,
+      "C24": 3,
+      "C25": 6,
+      "C26": 7,
+      "C27": 6,
+      "C28": 5
+    },
+    "concept_mastery": {
+      "C01": 0.102947087551,
+      "C02": 0.42435322228,
+      "C03": 0.399904973121,
+      "C04": 0.107223960298,
+      "C05": 0.102947087551,
+      "C06": 0.95668139891,
+      "C07": 0.399904973121,
+      "C08": 0.102869498966,
+      "C09": 0.104013885778,
+      "C10": 0.399904973121,
+      "C11": 0.102869498966,
+      "C12": 0.103023450702,
+      "C13": 0.103076137349,
+      "C14": 0.102869498966,
+      "C15": 0.102869498966,
+      "C16": 0.409266538246,
+      "C17": 0.102857376001,
+      "C18": 0.111587043263,
+      "C19": 0.102869498966,
+      "C20": 0.102869498966,
+      "C21": 0.10406645614,
+      "C22": 0.102869498966,
+      "C23": 0.104013885778,
+      "C24": 0.103511528222,
+      "C25": 0.102858840145,
+      "C26": 0.102857376001,
+      "C27": 0.10406645614,
+      "C28": 0.104448982528
+    },
+    "concept_status": {
+      "C01": "gap",
+      "C02": "gap",
+      "C03": "gap",
+      "C04": "gap",
+      "C05": "gap",
+      "C06": "strong",
+      "C07": "gap",
+      "C08": "gap",
+      "C09": "gap",
+      "C10": "gap",
+      "C11": "gap",
+      "C12": "gap",
+      "C13": "gap",
+      "C14": "gap",
+      "C15": "gap",
+      "C16": "gap",
+      "C17": "gap",
+      "C18": "gap",
+      "C19": "gap",
+      "C20": "gap",
+      "C21": "gap",
+      "C22": "gap",
+      "C23": "gap",
+      "C24": "gap",
+      "C25": "gap",
+      "C26": "gap",
+      "C27": "gap",
+      "C28": "gap"
+    },
+    "estimator": "fixed_bkt",
+    "estimator_parameters": {
+      "guess": 0.2,
+      "initialMastery": 0.3,
+      "learn": 0.09,
+      "slip": 0.1
+    },
+    "instrument_hash": "708377c1b3fcd48b2c2296184b17f2fff772310ea621741007d7c6c8eb25b865",
+    "interpretation": "post-assessment knowledge-state estimate from synthetic assessment interactions",
+    "learner_id": "SYN2-095",
+    "scoring_interaction_count": 148,
+    "status_thresholds": {
+      "strong": 0.8,
+      "weak": 0.5
+    },
+    "synthetic": true,
+    "usable_item_set_hash": "db7fb3558f2128e74c6414e91d195994af0efdf779d5e5bb43d8e4f0ac744338",
+    "weak_concepts": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C07",
+      "C08",
+      "C09",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C26",
+      "C27",
+      "C28"
+    ]
+  },
+  "metrics": {
+    "B1": {
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_path_length": 27,
+      "graph_justification_rate": "",
+      "learner_evidence_backing_rate": 1.0,
+      "learner_id": "SYN2-095",
+      "method": "B1",
+      "metric_classification": "STRUCTURAL_COMPLIANCE",
+      "non_weak_detour_count": 0,
+      "non_weak_detour_rate": 0.0,
+      "prerequisite_evaluable_pair_count": 63,
+      "prerequisite_violation_count": 28,
+      "prerequisite_violation_rate": 0.444444444444,
+      "root_gap_coverage": 1.0,
+      "synthetic": "true",
+      "trace_completeness": 1.0,
+      "weak_concept_coverage": 1.0
+    },
+    "B3": {
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_path_length": 27,
+      "graph_justification_rate": 1.0,
+      "learner_evidence_backing_rate": 1.0,
+      "learner_id": "SYN2-095",
+      "method": "B3",
+      "metric_classification": "STRUCTURAL_COMPLIANCE",
+      "non_weak_detour_count": 0,
+      "non_weak_detour_rate": 0.0,
+      "prerequisite_evaluable_pair_count": 63,
+      "prerequisite_violation_count": 0,
+      "prerequisite_violation_rate": 0.0,
+      "root_gap_coverage": 1.0,
+      "synthetic": "true",
+      "trace_completeness": 1.0,
+      "weak_concept_coverage": 1.0
+    },
+    "P": {
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_path_length": 27,
+      "graph_justification_rate": 1.0,
+      "learner_evidence_backing_rate": 1.0,
+      "learner_id": "SYN2-095",
+      "method": "P",
+      "metric_classification": "STRUCTURAL_COMPLIANCE",
+      "non_weak_detour_count": 0,
+      "non_weak_detour_rate": 0.0,
+      "prerequisite_evaluable_pair_count": 63,
+      "prerequisite_violation_count": 0,
+      "prerequisite_violation_rate": 0.0,
+      "root_gap_coverage": 1.0,
+      "synthetic": "true",
+      "trace_completeness": 1.0,
+      "weak_concept_coverage": 1.0
+    }
+  },
+  "path_traces": [
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C16",
+            "C17"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C17",
+            "C20"
+          ],
+          [
+            "C17",
+            "C25"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 7,
+      "concept_id": "C17",
+      "concept_state_trace_id": "SYN2-095:C17",
+      "final_path_position": 1,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102857376001,
+      "method": "B1",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B1:C17",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C25",
+            "C26"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C26",
+            "C27"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 7,
+      "concept_id": "C26",
+      "concept_state_trace_id": "SYN2-095:C26",
+      "final_path_position": 2,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102857376001,
+      "method": "B1",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B1:C26",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C17",
+            "C25"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C25",
+            "C26"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 6,
+      "concept_id": "C25",
+      "concept_state_trace_id": "SYN2-095:C25",
+      "final_path_position": 3,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102858840145,
+      "method": "B1",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B1:C25",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C07",
+            "C08"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C08",
+            "C09"
+          ],
+          [
+            "C08",
+            "C10"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C08",
+      "concept_state_trace_id": "SYN2-095:C08",
+      "final_path_position": 4,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102869498966,
+      "method": "B1",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B1:C08",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C09",
+            "C11"
+          ],
+          [
+            "C10",
+            "C11"
+          ]
+        ],
+        "outgoing": []
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C11",
+      "concept_state_trace_id": "SYN2-095:C11",
+      "final_path_position": 5,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102869498966,
+      "method": "B1",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B1:C11",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [],
+        "outgoing": [
+          [
+            "C14",
+            "C16"
+          ],
+          [
+            "C14",
+            "C18"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C14",
+      "concept_state_trace_id": "SYN2-095:C14",
+      "final_path_position": 6,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "ROOT_GAP"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102869498966,
+      "method": "B1",
+      "priority_component": null,
+      "root_gap": true,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B1:C14",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [],
+        "outgoing": [
+          [
+            "C15",
+            "C16"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C15",
+      "concept_state_trace_id": "SYN2-095:C15",
+      "final_path_position": 7,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "ROOT_GAP"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102869498966,
+      "method": "B1",
+      "priority_component": null,
+      "root_gap": true,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B1:C15",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C16",
+            "C19"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C19",
+            "C28"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C19",
+      "concept_state_trace_id": "SYN2-095:C19",
+      "final_path_position": 8,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102869498966,
+      "method": "B1",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B1:C19",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C17",
+            "C20"
+          ]
+        ],
+        "outgoing": []
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C20",
+      "concept_state_trace_id": "SYN2-095:C20",
+      "final_path_position": 9,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102869498966,
+      "method": "B1",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B1:C20",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C18",
+            "C22"
+          ],
+          [
+            "C21",
+            "C22"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C22",
+            "C23"
+          ],
+          [
+            "C22",
+            "C24"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C22",
+      "concept_state_trace_id": "SYN2-095:C22",
+      "final_path_position": 10,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102869498966,
+      "method": "B1",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B1:C22",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [],
+        "outgoing": [
+          [
+            "C01",
+            "C02"
+          ],
+          [
+            "C01",
+            "C03"
+          ],
+          [
+            "C01",
+            "C05"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 4,
+      "concept_id": "C01",
+      "concept_state_trace_id": "SYN2-095:C01",
+      "final_path_position": 11,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "ROOT_GAP"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102947087551,
+      "method": "B1",
+      "priority_component": null,
+      "root_gap": true,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B1:C01",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C01",
+            "C05"
+          ]
+        ],
+        "outgoing": []
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 4,
+      "concept_id": "C05",
+      "concept_state_trace_id": "SYN2-095:C05",
+      "final_path_position": 12,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102947087551,
+      "method": "B1",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B1:C05",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [],
+        "outgoing": []
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 7,
+      "concept_id": "C12",
+      "concept_state_trace_id": "SYN2-095:C12",
+      "final_path_position": 13,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "ROOT_GAP"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.103023450702,
+      "method": "B1",
+      "priority_component": null,
+      "root_gap": true,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B1:C12",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C07",
+            "C13"
+          ]
+        ],
+        "outgoing": []
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 6,
+      "concept_id": "C13",
+      "concept_state_trace_id": "SYN2-095:C13",
+      "final_path_position": 14,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.103076137349,
+      "method": "B1",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B1:C13",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C22",
+            "C24"
+          ]
+        ],
+        "outgoing": []
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 3,
+      "concept_id": "C24",
+      "concept_state_trace_id": "SYN2-095:C24",
+      "final_path_position": 15,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.103511528222,
+      "method": "B1",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B1:C24",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C07",
+            "C09"
+          ],
+          [
+            "C08",
+            "C09"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C09",
+            "C11"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 7,
+      "concept_id": "C09",
+      "concept_state_trace_id": "SYN2-095:C09",
+      "final_path_position": 16,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.104013885778,
+      "method": "B1",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B1:C09",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C22",
+            "C23"
+          ]
+        ],
+        "outgoing": []
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 7,
+      "concept_id": "C23",
+      "concept_state_trace_id": "SYN2-095:C23",
+      "final_path_position": 17,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.104013885778,
+      "method": "B1",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B1:C23",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [],
+        "outgoing": [
+          [
+            "C21",
+            "C22"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 6,
+      "concept_id": "C21",
+      "concept_state_trace_id": "SYN2-095:C21",
+      "final_path_position": 18,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "ROOT_GAP"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.10406645614,
+      "method": "B1",
+      "priority_component": null,
+      "root_gap": true,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B1:C21",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C26",
+            "C27"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C27",
+            "C28"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 6,
+      "concept_id": "C27",
+      "concept_state_trace_id": "SYN2-095:C27",
+      "final_path_position": 19,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.10406645614,
+      "method": "B1",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B1:C27",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C27",
+            "C28"
+          ],
+          [
+            "C19",
+            "C28"
+          ]
+        ],
+        "outgoing": []
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C28",
+      "concept_state_trace_id": "SYN2-095:C28",
+      "final_path_position": 20,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.104448982528,
+      "method": "B1",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B1:C28",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C02",
+            "C04"
+          ],
+          [
+            "C03",
+            "C04"
+          ]
+        ],
+        "outgoing": []
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 4,
+      "concept_id": "C04",
+      "concept_state_trace_id": "SYN2-095:C04",
+      "final_path_position": 21,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.107223960298,
+      "method": "B1",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B1:C04",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C14",
+            "C18"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C18",
+            "C22"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C18",
+      "concept_state_trace_id": "SYN2-095:C18",
+      "final_path_position": 22,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.111587043263,
+      "method": "B1",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B1:C18",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C01",
+            "C03"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C03",
+            "C04"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C03",
+      "concept_state_trace_id": "SYN2-095:C03",
+      "final_path_position": 23,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.399904973121,
+      "method": "B1",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B1:C03",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [],
+        "outgoing": [
+          [
+            "C07",
+            "C08"
+          ],
+          [
+            "C07",
+            "C09"
+          ],
+          [
+            "C07",
+            "C10"
+          ],
+          [
+            "C07",
+            "C13"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C07",
+      "concept_state_trace_id": "SYN2-095:C07",
+      "final_path_position": 24,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "ROOT_GAP"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.399904973121,
+      "method": "B1",
+      "priority_component": null,
+      "root_gap": true,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B1:C07",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C07",
+            "C10"
+          ],
+          [
+            "C08",
+            "C10"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C10",
+            "C11"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C10",
+      "concept_state_trace_id": "SYN2-095:C10",
+      "final_path_position": 25,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.399904973121,
+      "method": "B1",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B1:C10",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C14",
+            "C16"
+          ],
+          [
+            "C15",
+            "C16"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C16",
+            "C17"
+          ],
+          [
+            "C16",
+            "C19"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C16",
+      "concept_state_trace_id": "SYN2-095:C16",
+      "final_path_position": 26,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.409266538246,
+      "method": "B1",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B1:C16",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C01",
+            "C02"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C02",
+            "C04"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C02",
+      "concept_state_trace_id": "SYN2-095:C02",
+      "final_path_position": 27,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.42435322228,
+      "method": "B1",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B1:C02",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [],
+        "outgoing": [
+          [
+            "C01",
+            "C02"
+          ],
+          [
+            "C01",
+            "C03"
+          ],
+          [
+            "C01",
+            "C05"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 4,
+      "concept_id": "C01",
+      "concept_state_trace_id": "SYN2-095:C01",
+      "final_path_position": 1,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "ROOT_GAP",
+        "HARD_PREREQUISITE_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102947087551,
+      "method": "B3",
+      "priority_component": null,
+      "root_gap": true,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B3:C01",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C01",
+            "C02"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C02",
+            "C04"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C02",
+      "concept_state_trace_id": "SYN2-095:C02",
+      "final_path_position": 2,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.42435322228,
+      "method": "B3",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B3:C02",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C01",
+            "C03"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C03",
+            "C04"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C03",
+      "concept_state_trace_id": "SYN2-095:C03",
+      "final_path_position": 3,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.399904973121,
+      "method": "B3",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B3:C03",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C02",
+            "C04"
+          ],
+          [
+            "C03",
+            "C04"
+          ]
+        ],
+        "outgoing": []
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 4,
+      "concept_id": "C04",
+      "concept_state_trace_id": "SYN2-095:C04",
+      "final_path_position": 4,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.107223960298,
+      "method": "B3",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B3:C04",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C01",
+            "C05"
+          ]
+        ],
+        "outgoing": []
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 4,
+      "concept_id": "C05",
+      "concept_state_trace_id": "SYN2-095:C05",
+      "final_path_position": 5,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102947087551,
+      "method": "B3",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B3:C05",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [],
+        "outgoing": [
+          [
+            "C07",
+            "C08"
+          ],
+          [
+            "C07",
+            "C09"
+          ],
+          [
+            "C07",
+            "C10"
+          ],
+          [
+            "C07",
+            "C13"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C07",
+      "concept_state_trace_id": "SYN2-095:C07",
+      "final_path_position": 6,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "ROOT_GAP",
+        "HARD_PREREQUISITE_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.399904973121,
+      "method": "B3",
+      "priority_component": null,
+      "root_gap": true,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B3:C07",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C07",
+            "C08"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C08",
+            "C09"
+          ],
+          [
+            "C08",
+            "C10"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C08",
+      "concept_state_trace_id": "SYN2-095:C08",
+      "final_path_position": 7,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102869498966,
+      "method": "B3",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B3:C08",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C07",
+            "C09"
+          ],
+          [
+            "C08",
+            "C09"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C09",
+            "C11"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 7,
+      "concept_id": "C09",
+      "concept_state_trace_id": "SYN2-095:C09",
+      "final_path_position": 8,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.104013885778,
+      "method": "B3",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B3:C09",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C07",
+            "C10"
+          ],
+          [
+            "C08",
+            "C10"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C10",
+            "C11"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C10",
+      "concept_state_trace_id": "SYN2-095:C10",
+      "final_path_position": 9,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.399904973121,
+      "method": "B3",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B3:C10",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C09",
+            "C11"
+          ],
+          [
+            "C10",
+            "C11"
+          ]
+        ],
+        "outgoing": []
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C11",
+      "concept_state_trace_id": "SYN2-095:C11",
+      "final_path_position": 10,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102869498966,
+      "method": "B3",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B3:C11",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [],
+        "outgoing": []
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 7,
+      "concept_id": "C12",
+      "concept_state_trace_id": "SYN2-095:C12",
+      "final_path_position": 11,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "ROOT_GAP",
+        "HARD_PREREQUISITE_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.103023450702,
+      "method": "B3",
+      "priority_component": null,
+      "root_gap": true,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B3:C12",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C07",
+            "C13"
+          ]
+        ],
+        "outgoing": []
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 6,
+      "concept_id": "C13",
+      "concept_state_trace_id": "SYN2-095:C13",
+      "final_path_position": 12,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.103076137349,
+      "method": "B3",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B3:C13",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [],
+        "outgoing": [
+          [
+            "C14",
+            "C16"
+          ],
+          [
+            "C14",
+            "C18"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C14",
+      "concept_state_trace_id": "SYN2-095:C14",
+      "final_path_position": 13,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "ROOT_GAP",
+        "HARD_PREREQUISITE_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102869498966,
+      "method": "B3",
+      "priority_component": null,
+      "root_gap": true,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B3:C14",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [],
+        "outgoing": [
+          [
+            "C15",
+            "C16"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C15",
+      "concept_state_trace_id": "SYN2-095:C15",
+      "final_path_position": 14,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "ROOT_GAP",
+        "HARD_PREREQUISITE_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102869498966,
+      "method": "B3",
+      "priority_component": null,
+      "root_gap": true,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B3:C15",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C14",
+            "C16"
+          ],
+          [
+            "C15",
+            "C16"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C16",
+            "C17"
+          ],
+          [
+            "C16",
+            "C19"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C16",
+      "concept_state_trace_id": "SYN2-095:C16",
+      "final_path_position": 15,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.409266538246,
+      "method": "B3",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B3:C16",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C16",
+            "C17"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C17",
+            "C20"
+          ],
+          [
+            "C17",
+            "C25"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 7,
+      "concept_id": "C17",
+      "concept_state_trace_id": "SYN2-095:C17",
+      "final_path_position": 16,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102857376001,
+      "method": "B3",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B3:C17",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C14",
+            "C18"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C18",
+            "C22"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C18",
+      "concept_state_trace_id": "SYN2-095:C18",
+      "final_path_position": 17,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.111587043263,
+      "method": "B3",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B3:C18",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C16",
+            "C19"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C19",
+            "C28"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C19",
+      "concept_state_trace_id": "SYN2-095:C19",
+      "final_path_position": 18,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102869498966,
+      "method": "B3",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B3:C19",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C17",
+            "C20"
+          ]
+        ],
+        "outgoing": []
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C20",
+      "concept_state_trace_id": "SYN2-095:C20",
+      "final_path_position": 19,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102869498966,
+      "method": "B3",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B3:C20",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [],
+        "outgoing": [
+          [
+            "C21",
+            "C22"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 6,
+      "concept_id": "C21",
+      "concept_state_trace_id": "SYN2-095:C21",
+      "final_path_position": 20,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "ROOT_GAP",
+        "HARD_PREREQUISITE_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.10406645614,
+      "method": "B3",
+      "priority_component": null,
+      "root_gap": true,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B3:C21",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C18",
+            "C22"
+          ],
+          [
+            "C21",
+            "C22"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C22",
+            "C23"
+          ],
+          [
+            "C22",
+            "C24"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C22",
+      "concept_state_trace_id": "SYN2-095:C22",
+      "final_path_position": 21,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102869498966,
+      "method": "B3",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B3:C22",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C22",
+            "C23"
+          ]
+        ],
+        "outgoing": []
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 7,
+      "concept_id": "C23",
+      "concept_state_trace_id": "SYN2-095:C23",
+      "final_path_position": 22,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.104013885778,
+      "method": "B3",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B3:C23",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C22",
+            "C24"
+          ]
+        ],
+        "outgoing": []
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 3,
+      "concept_id": "C24",
+      "concept_state_trace_id": "SYN2-095:C24",
+      "final_path_position": 23,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.103511528222,
+      "method": "B3",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B3:C24",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C17",
+            "C25"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C25",
+            "C26"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 6,
+      "concept_id": "C25",
+      "concept_state_trace_id": "SYN2-095:C25",
+      "final_path_position": 24,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102858840145,
+      "method": "B3",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B3:C25",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C25",
+            "C26"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C26",
+            "C27"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 7,
+      "concept_id": "C26",
+      "concept_state_trace_id": "SYN2-095:C26",
+      "final_path_position": 25,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102857376001,
+      "method": "B3",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B3:C26",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C26",
+            "C27"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C27",
+            "C28"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 6,
+      "concept_id": "C27",
+      "concept_state_trace_id": "SYN2-095:C27",
+      "final_path_position": 26,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.10406645614,
+      "method": "B3",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B3:C27",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C27",
+            "C28"
+          ],
+          [
+            "C19",
+            "C28"
+          ]
+        ],
+        "outgoing": []
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C28",
+      "concept_state_trace_id": "SYN2-095:C28",
+      "final_path_position": 27,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.104448982528,
+      "method": "B3",
+      "priority_component": null,
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:B3:C28",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [],
+        "outgoing": [
+          [
+            "C14",
+            "C16"
+          ],
+          [
+            "C14",
+            "C18"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C14",
+      "concept_state_trace_id": "SYN2-095:C14",
+      "final_path_position": 1,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "ROOT_GAP",
+        "HARD_PREREQUISITE_ORDER",
+        "PRIORITY_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102869498966,
+      "method": "P",
+      "priority_component": {
+        "direct_prerequisite_deficiency": 0.0,
+        "formula": "(1-mastery)+0.35*mean_direct_prerequisite_deficiency",
+        "lambda": 0.35,
+        "priority_score": 0.897130501034
+      },
+      "root_gap": true,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:P:C14",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C14",
+            "C18"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C18",
+            "C22"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C18",
+      "concept_state_trace_id": "SYN2-095:C18",
+      "final_path_position": 2,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER",
+        "TOPOLOGY_OVERRIDE"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.111587043263,
+      "method": "P",
+      "priority_component": {
+        "direct_prerequisite_deficiency": 0.897130501034,
+        "formula": "(1-mastery)+0.35*mean_direct_prerequisite_deficiency",
+        "lambda": 0.35,
+        "priority_score": 1.202408632099
+      },
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:P:C18",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [],
+        "outgoing": [
+          [
+            "C15",
+            "C16"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C15",
+      "concept_state_trace_id": "SYN2-095:C15",
+      "final_path_position": 3,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "ROOT_GAP",
+        "HARD_PREREQUISITE_ORDER",
+        "PRIORITY_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102869498966,
+      "method": "P",
+      "priority_component": {
+        "direct_prerequisite_deficiency": 0.0,
+        "formula": "(1-mastery)+0.35*mean_direct_prerequisite_deficiency",
+        "lambda": 0.35,
+        "priority_score": 0.897130501034
+      },
+      "root_gap": true,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:P:C15",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C14",
+            "C16"
+          ],
+          [
+            "C15",
+            "C16"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C16",
+            "C17"
+          ],
+          [
+            "C16",
+            "C19"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C16",
+      "concept_state_trace_id": "SYN2-095:C16",
+      "final_path_position": 4,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER",
+        "TOPOLOGY_OVERRIDE"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.409266538246,
+      "method": "P",
+      "priority_component": {
+        "direct_prerequisite_deficiency": 0.897130501034,
+        "formula": "(1-mastery)+0.35*mean_direct_prerequisite_deficiency",
+        "lambda": 0.35,
+        "priority_score": 0.904729137116
+      },
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:P:C16",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C16",
+            "C17"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C17",
+            "C20"
+          ],
+          [
+            "C17",
+            "C25"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 7,
+      "concept_id": "C17",
+      "concept_state_trace_id": "SYN2-095:C17",
+      "final_path_position": 5,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER",
+        "TOPOLOGY_OVERRIDE"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102857376001,
+      "method": "P",
+      "priority_component": {
+        "direct_prerequisite_deficiency": 0.590733461754,
+        "formula": "(1-mastery)+0.35*mean_direct_prerequisite_deficiency",
+        "lambda": 0.35,
+        "priority_score": 1.103899335613
+      },
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:P:C17",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C17",
+            "C25"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C25",
+            "C26"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 6,
+      "concept_id": "C25",
+      "concept_state_trace_id": "SYN2-095:C25",
+      "final_path_position": 6,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER",
+        "TOPOLOGY_OVERRIDE"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102858840145,
+      "method": "P",
+      "priority_component": {
+        "direct_prerequisite_deficiency": 0.897142623999,
+        "formula": "(1-mastery)+0.35*mean_direct_prerequisite_deficiency",
+        "lambda": 0.35,
+        "priority_score": 1.211141078255
+      },
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:P:C25",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C25",
+            "C26"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C26",
+            "C27"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 7,
+      "concept_id": "C26",
+      "concept_state_trace_id": "SYN2-095:C26",
+      "final_path_position": 7,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER",
+        "TOPOLOGY_OVERRIDE"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102857376001,
+      "method": "P",
+      "priority_component": {
+        "direct_prerequisite_deficiency": 0.897141159855,
+        "formula": "(1-mastery)+0.35*mean_direct_prerequisite_deficiency",
+        "lambda": 0.35,
+        "priority_score": 1.211142029948
+      },
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:P:C26",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C17",
+            "C20"
+          ]
+        ],
+        "outgoing": []
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C20",
+      "concept_state_trace_id": "SYN2-095:C20",
+      "final_path_position": 8,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER",
+        "TOPOLOGY_OVERRIDE"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102869498966,
+      "method": "P",
+      "priority_component": {
+        "direct_prerequisite_deficiency": 0.897142623999,
+        "formula": "(1-mastery)+0.35*mean_direct_prerequisite_deficiency",
+        "lambda": 0.35,
+        "priority_score": 1.211130419434
+      },
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:P:C20",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C26",
+            "C27"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C27",
+            "C28"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 6,
+      "concept_id": "C27",
+      "concept_state_trace_id": "SYN2-095:C27",
+      "final_path_position": 9,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER",
+        "PRIORITY_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.10406645614,
+      "method": "P",
+      "priority_component": {
+        "direct_prerequisite_deficiency": 0.897142623999,
+        "formula": "(1-mastery)+0.35*mean_direct_prerequisite_deficiency",
+        "lambda": 0.35,
+        "priority_score": 1.20993346226
+      },
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:P:C27",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C16",
+            "C19"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C19",
+            "C28"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C19",
+      "concept_state_trace_id": "SYN2-095:C19",
+      "final_path_position": 10,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER",
+        "TOPOLOGY_OVERRIDE"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102869498966,
+      "method": "P",
+      "priority_component": {
+        "direct_prerequisite_deficiency": 0.590733461754,
+        "formula": "(1-mastery)+0.35*mean_direct_prerequisite_deficiency",
+        "lambda": 0.35,
+        "priority_score": 1.103887212648
+      },
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:P:C19",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C27",
+            "C28"
+          ],
+          [
+            "C19",
+            "C28"
+          ]
+        ],
+        "outgoing": []
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C28",
+      "concept_state_trace_id": "SYN2-095:C28",
+      "final_path_position": 11,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER",
+        "TOPOLOGY_OVERRIDE"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.104448982528,
+      "method": "P",
+      "priority_component": {
+        "direct_prerequisite_deficiency": 0.896532022447,
+        "formula": "(1-mastery)+0.35*mean_direct_prerequisite_deficiency",
+        "lambda": 0.35,
+        "priority_score": 1.209337225328
+      },
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:P:C28",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [],
+        "outgoing": [
+          [
+            "C01",
+            "C02"
+          ],
+          [
+            "C01",
+            "C03"
+          ],
+          [
+            "C01",
+            "C05"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 4,
+      "concept_id": "C01",
+      "concept_state_trace_id": "SYN2-095:C01",
+      "final_path_position": 12,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "ROOT_GAP",
+        "HARD_PREREQUISITE_ORDER",
+        "PRIORITY_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102947087551,
+      "method": "P",
+      "priority_component": {
+        "direct_prerequisite_deficiency": 0.0,
+        "formula": "(1-mastery)+0.35*mean_direct_prerequisite_deficiency",
+        "lambda": 0.35,
+        "priority_score": 0.897052912449
+      },
+      "root_gap": true,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:P:C01",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C01",
+            "C05"
+          ]
+        ],
+        "outgoing": []
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 4,
+      "concept_id": "C05",
+      "concept_state_trace_id": "SYN2-095:C05",
+      "final_path_position": 13,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER",
+        "TOPOLOGY_OVERRIDE"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102947087551,
+      "method": "P",
+      "priority_component": {
+        "direct_prerequisite_deficiency": 0.897052912449,
+        "formula": "(1-mastery)+0.35*mean_direct_prerequisite_deficiency",
+        "lambda": 0.35,
+        "priority_score": 1.211021431806
+      },
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:P:C05",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C01",
+            "C03"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C03",
+            "C04"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C03",
+      "concept_state_trace_id": "SYN2-095:C03",
+      "final_path_position": 14,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER",
+        "TOPOLOGY_OVERRIDE"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.399904973121,
+      "method": "P",
+      "priority_component": {
+        "direct_prerequisite_deficiency": 0.897052912449,
+        "formula": "(1-mastery)+0.35*mean_direct_prerequisite_deficiency",
+        "lambda": 0.35,
+        "priority_score": 0.914063546236
+      },
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:P:C03",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [],
+        "outgoing": []
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 7,
+      "concept_id": "C12",
+      "concept_state_trace_id": "SYN2-095:C12",
+      "final_path_position": 15,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "ROOT_GAP",
+        "HARD_PREREQUISITE_ORDER",
+        "PRIORITY_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.103023450702,
+      "method": "P",
+      "priority_component": {
+        "direct_prerequisite_deficiency": 0.0,
+        "formula": "(1-mastery)+0.35*mean_direct_prerequisite_deficiency",
+        "lambda": 0.35,
+        "priority_score": 0.896976549298
+      },
+      "root_gap": true,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:P:C12",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [],
+        "outgoing": [
+          [
+            "C21",
+            "C22"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 6,
+      "concept_id": "C21",
+      "concept_state_trace_id": "SYN2-095:C21",
+      "final_path_position": 16,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "ROOT_GAP",
+        "HARD_PREREQUISITE_ORDER",
+        "PRIORITY_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.10406645614,
+      "method": "P",
+      "priority_component": {
+        "direct_prerequisite_deficiency": 0.0,
+        "formula": "(1-mastery)+0.35*mean_direct_prerequisite_deficiency",
+        "lambda": 0.35,
+        "priority_score": 0.89593354386
+      },
+      "root_gap": true,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:P:C21",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C18",
+            "C22"
+          ],
+          [
+            "C21",
+            "C22"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C22",
+            "C23"
+          ],
+          [
+            "C22",
+            "C24"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C22",
+      "concept_state_trace_id": "SYN2-095:C22",
+      "final_path_position": 17,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER",
+        "TOPOLOGY_OVERRIDE"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102869498966,
+      "method": "P",
+      "priority_component": {
+        "direct_prerequisite_deficiency": 0.892173250299,
+        "formula": "(1-mastery)+0.35*mean_direct_prerequisite_deficiency",
+        "lambda": 0.35,
+        "priority_score": 1.209391138638
+      },
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:P:C22",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C22",
+            "C24"
+          ]
+        ],
+        "outgoing": []
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 3,
+      "concept_id": "C24",
+      "concept_state_trace_id": "SYN2-095:C24",
+      "final_path_position": 18,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER",
+        "TOPOLOGY_OVERRIDE"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.103511528222,
+      "method": "P",
+      "priority_component": {
+        "direct_prerequisite_deficiency": 0.897130501034,
+        "formula": "(1-mastery)+0.35*mean_direct_prerequisite_deficiency",
+        "lambda": 0.35,
+        "priority_score": 1.21048414714
+      },
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:P:C24",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C22",
+            "C23"
+          ]
+        ],
+        "outgoing": []
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 7,
+      "concept_id": "C23",
+      "concept_state_trace_id": "SYN2-095:C23",
+      "final_path_position": 19,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER",
+        "TOPOLOGY_OVERRIDE"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.104013885778,
+      "method": "P",
+      "priority_component": {
+        "direct_prerequisite_deficiency": 0.897130501034,
+        "formula": "(1-mastery)+0.35*mean_direct_prerequisite_deficiency",
+        "lambda": 0.35,
+        "priority_score": 1.209981789584
+      },
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:P:C23",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C01",
+            "C02"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C02",
+            "C04"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C02",
+      "concept_state_trace_id": "SYN2-095:C02",
+      "final_path_position": 20,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER",
+        "PRIORITY_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.42435322228,
+      "method": "P",
+      "priority_component": {
+        "direct_prerequisite_deficiency": 0.897052912449,
+        "formula": "(1-mastery)+0.35*mean_direct_prerequisite_deficiency",
+        "lambda": 0.35,
+        "priority_score": 0.889615297077
+      },
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:P:C02",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C02",
+            "C04"
+          ],
+          [
+            "C03",
+            "C04"
+          ]
+        ],
+        "outgoing": []
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 4,
+      "concept_id": "C04",
+      "concept_state_trace_id": "SYN2-095:C04",
+      "final_path_position": 21,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER",
+        "TOPOLOGY_OVERRIDE"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.107223960298,
+      "method": "P",
+      "priority_component": {
+        "direct_prerequisite_deficiency": 0.5878709023,
+        "formula": "(1-mastery)+0.35*mean_direct_prerequisite_deficiency",
+        "lambda": 0.35,
+        "priority_score": 1.098530855507
+      },
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:P:C04",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [],
+        "outgoing": [
+          [
+            "C07",
+            "C08"
+          ],
+          [
+            "C07",
+            "C09"
+          ],
+          [
+            "C07",
+            "C10"
+          ],
+          [
+            "C07",
+            "C13"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C07",
+      "concept_state_trace_id": "SYN2-095:C07",
+      "final_path_position": 22,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "ROOT_GAP",
+        "HARD_PREREQUISITE_ORDER",
+        "PRIORITY_ORDER"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.399904973121,
+      "method": "P",
+      "priority_component": {
+        "direct_prerequisite_deficiency": 0.0,
+        "formula": "(1-mastery)+0.35*mean_direct_prerequisite_deficiency",
+        "lambda": 0.35,
+        "priority_score": 0.600095026879
+      },
+      "root_gap": true,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:P:C07",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C07",
+            "C08"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C08",
+            "C09"
+          ],
+          [
+            "C08",
+            "C10"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C08",
+      "concept_state_trace_id": "SYN2-095:C08",
+      "final_path_position": 23,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER",
+        "TOPOLOGY_OVERRIDE"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102869498966,
+      "method": "P",
+      "priority_component": {
+        "direct_prerequisite_deficiency": 0.600095026879,
+        "formula": "(1-mastery)+0.35*mean_direct_prerequisite_deficiency",
+        "lambda": 0.35,
+        "priority_score": 1.107163760442
+      },
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:P:C08",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C07",
+            "C09"
+          ],
+          [
+            "C08",
+            "C09"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C09",
+            "C11"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 7,
+      "concept_id": "C09",
+      "concept_state_trace_id": "SYN2-095:C09",
+      "final_path_position": 24,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER",
+        "TOPOLOGY_OVERRIDE"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.104013885778,
+      "method": "P",
+      "priority_component": {
+        "direct_prerequisite_deficiency": 0.748612763957,
+        "formula": "(1-mastery)+0.35*mean_direct_prerequisite_deficiency",
+        "lambda": 0.35,
+        "priority_score": 1.158000581607
+      },
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:P:C09",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C07",
+            "C13"
+          ]
+        ],
+        "outgoing": []
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 6,
+      "concept_id": "C13",
+      "concept_state_trace_id": "SYN2-095:C13",
+      "final_path_position": 25,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER",
+        "TOPOLOGY_OVERRIDE"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.103076137349,
+      "method": "P",
+      "priority_component": {
+        "direct_prerequisite_deficiency": 0.600095026879,
+        "formula": "(1-mastery)+0.35*mean_direct_prerequisite_deficiency",
+        "lambda": 0.35,
+        "priority_score": 1.106957122059
+      },
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:P:C13",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C07",
+            "C10"
+          ],
+          [
+            "C08",
+            "C10"
+          ]
+        ],
+        "outgoing": [
+          [
+            "C10",
+            "C11"
+          ]
+        ]
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C10",
+      "concept_state_trace_id": "SYN2-095:C10",
+      "final_path_position": 26,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER",
+        "TOPOLOGY_OVERRIDE"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.399904973121,
+      "method": "P",
+      "priority_component": {
+        "direct_prerequisite_deficiency": 0.748612763957,
+        "formula": "(1-mastery)+0.35*mean_direct_prerequisite_deficiency",
+        "lambda": 0.35,
+        "priority_score": 0.862109494264
+      },
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:P:C10",
+      "weak": true
+    },
+    {
+      "active_hard_relations": {
+        "incoming": [
+          [
+            "C09",
+            "C11"
+          ],
+          [
+            "C10",
+            "C11"
+          ]
+        ],
+        "outgoing": []
+      },
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "concept_evidence_count": 5,
+      "concept_id": "C11",
+      "concept_state_trace_id": "SYN2-095:C11",
+      "final_path_position": 27,
+      "hard_graph_scope": "prerequisite edges only; supports excluded",
+      "justification_codes": [
+        "DIRECT_WEAK",
+        "HARD_PREREQUISITE_ORDER",
+        "TOPOLOGY_OVERRIDE"
+      ],
+      "learner_id": "SYN2-095",
+      "mastery": 0.102869498966,
+      "method": "P",
+      "priority_component": {
+        "direct_prerequisite_deficiency": 0.74804057055,
+        "formula": "(1-mastery)+0.35*mean_direct_prerequisite_deficiency",
+        "lambda": 0.35,
+        "priority_score": 1.158944700727
+      },
+      "root_gap": false,
+      "status": "gap",
+      "synthetic": true,
+      "topological_rule": "hard constraints precede method-specific ordering",
+      "trace_id": "SYN2-095:P:C11",
+      "weak": true
+    }
+  ],
+  "paths": {
+    "B1": {
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "learner_id": "SYN2-095",
+      "method": "B1",
+      "ordering_trace": [
+        {
+          "concept_id": "C17",
+          "justification_codes": [
+            "DIRECT_WEAK"
+          ],
+          "position": 1
+        },
+        {
+          "concept_id": "C26",
+          "justification_codes": [
+            "DIRECT_WEAK"
+          ],
+          "position": 2
+        },
+        {
+          "concept_id": "C25",
+          "justification_codes": [
+            "DIRECT_WEAK"
+          ],
+          "position": 3
+        },
+        {
+          "concept_id": "C08",
+          "justification_codes": [
+            "DIRECT_WEAK"
+          ],
+          "position": 4
+        },
+        {
+          "concept_id": "C11",
+          "justification_codes": [
+            "DIRECT_WEAK"
+          ],
+          "position": 5
+        },
+        {
+          "concept_id": "C14",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "ROOT_GAP"
+          ],
+          "position": 6
+        },
+        {
+          "concept_id": "C15",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "ROOT_GAP"
+          ],
+          "position": 7
+        },
+        {
+          "concept_id": "C19",
+          "justification_codes": [
+            "DIRECT_WEAK"
+          ],
+          "position": 8
+        },
+        {
+          "concept_id": "C20",
+          "justification_codes": [
+            "DIRECT_WEAK"
+          ],
+          "position": 9
+        },
+        {
+          "concept_id": "C22",
+          "justification_codes": [
+            "DIRECT_WEAK"
+          ],
+          "position": 10
+        },
+        {
+          "concept_id": "C01",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "ROOT_GAP"
+          ],
+          "position": 11
+        },
+        {
+          "concept_id": "C05",
+          "justification_codes": [
+            "DIRECT_WEAK"
+          ],
+          "position": 12
+        },
+        {
+          "concept_id": "C12",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "ROOT_GAP"
+          ],
+          "position": 13
+        },
+        {
+          "concept_id": "C13",
+          "justification_codes": [
+            "DIRECT_WEAK"
+          ],
+          "position": 14
+        },
+        {
+          "concept_id": "C24",
+          "justification_codes": [
+            "DIRECT_WEAK"
+          ],
+          "position": 15
+        },
+        {
+          "concept_id": "C09",
+          "justification_codes": [
+            "DIRECT_WEAK"
+          ],
+          "position": 16
+        },
+        {
+          "concept_id": "C23",
+          "justification_codes": [
+            "DIRECT_WEAK"
+          ],
+          "position": 17
+        },
+        {
+          "concept_id": "C21",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "ROOT_GAP"
+          ],
+          "position": 18
+        },
+        {
+          "concept_id": "C27",
+          "justification_codes": [
+            "DIRECT_WEAK"
+          ],
+          "position": 19
+        },
+        {
+          "concept_id": "C28",
+          "justification_codes": [
+            "DIRECT_WEAK"
+          ],
+          "position": 20
+        },
+        {
+          "concept_id": "C04",
+          "justification_codes": [
+            "DIRECT_WEAK"
+          ],
+          "position": 21
+        },
+        {
+          "concept_id": "C18",
+          "justification_codes": [
+            "DIRECT_WEAK"
+          ],
+          "position": 22
+        },
+        {
+          "concept_id": "C03",
+          "justification_codes": [
+            "DIRECT_WEAK"
+          ],
+          "position": 23
+        },
+        {
+          "concept_id": "C07",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "ROOT_GAP"
+          ],
+          "position": 24
+        },
+        {
+          "concept_id": "C10",
+          "justification_codes": [
+            "DIRECT_WEAK"
+          ],
+          "position": 25
+        },
+        {
+          "concept_id": "C16",
+          "justification_codes": [
+            "DIRECT_WEAK"
+          ],
+          "position": 26
+        },
+        {
+          "concept_id": "C02",
+          "justification_codes": [
+            "DIRECT_WEAK"
+          ],
+          "position": 27
+        }
+      ],
+      "path": [
+        "C17",
+        "C26",
+        "C25",
+        "C08",
+        "C11",
+        "C14",
+        "C15",
+        "C19",
+        "C20",
+        "C22",
+        "C01",
+        "C05",
+        "C12",
+        "C13",
+        "C24",
+        "C09",
+        "C23",
+        "C21",
+        "C27",
+        "C28",
+        "C04",
+        "C18",
+        "C03",
+        "C07",
+        "C10",
+        "C16",
+        "C02"
+      ],
+      "path_length": 27,
+      "root_gaps": [
+        "C01",
+        "C07",
+        "C12",
+        "C14",
+        "C15",
+        "C21"
+      ],
+      "synthetic": true,
+      "weak_concepts": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C17",
+        "C18",
+        "C19",
+        "C20",
+        "C21",
+        "C22",
+        "C23",
+        "C24",
+        "C25",
+        "C26",
+        "C27",
+        "C28"
+      ]
+    },
+    "B3": {
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "learner_id": "SYN2-095",
+      "method": "B3",
+      "ordering_trace": [
+        {
+          "concept_id": "C01",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "ROOT_GAP",
+            "HARD_PREREQUISITE_ORDER"
+          ],
+          "position": 1
+        },
+        {
+          "concept_id": "C02",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER"
+          ],
+          "position": 2
+        },
+        {
+          "concept_id": "C03",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER"
+          ],
+          "position": 3
+        },
+        {
+          "concept_id": "C04",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER"
+          ],
+          "position": 4
+        },
+        {
+          "concept_id": "C05",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER"
+          ],
+          "position": 5
+        },
+        {
+          "concept_id": "C07",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "ROOT_GAP",
+            "HARD_PREREQUISITE_ORDER"
+          ],
+          "position": 6
+        },
+        {
+          "concept_id": "C08",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER"
+          ],
+          "position": 7
+        },
+        {
+          "concept_id": "C09",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER"
+          ],
+          "position": 8
+        },
+        {
+          "concept_id": "C10",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER"
+          ],
+          "position": 9
+        },
+        {
+          "concept_id": "C11",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER"
+          ],
+          "position": 10
+        },
+        {
+          "concept_id": "C12",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "ROOT_GAP",
+            "HARD_PREREQUISITE_ORDER"
+          ],
+          "position": 11
+        },
+        {
+          "concept_id": "C13",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER"
+          ],
+          "position": 12
+        },
+        {
+          "concept_id": "C14",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "ROOT_GAP",
+            "HARD_PREREQUISITE_ORDER"
+          ],
+          "position": 13
+        },
+        {
+          "concept_id": "C15",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "ROOT_GAP",
+            "HARD_PREREQUISITE_ORDER"
+          ],
+          "position": 14
+        },
+        {
+          "concept_id": "C16",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER"
+          ],
+          "position": 15
+        },
+        {
+          "concept_id": "C17",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER"
+          ],
+          "position": 16
+        },
+        {
+          "concept_id": "C18",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER"
+          ],
+          "position": 17
+        },
+        {
+          "concept_id": "C19",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER"
+          ],
+          "position": 18
+        },
+        {
+          "concept_id": "C20",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER"
+          ],
+          "position": 19
+        },
+        {
+          "concept_id": "C21",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "ROOT_GAP",
+            "HARD_PREREQUISITE_ORDER"
+          ],
+          "position": 20
+        },
+        {
+          "concept_id": "C22",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER"
+          ],
+          "position": 21
+        },
+        {
+          "concept_id": "C23",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER"
+          ],
+          "position": 22
+        },
+        {
+          "concept_id": "C24",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER"
+          ],
+          "position": 23
+        },
+        {
+          "concept_id": "C25",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER"
+          ],
+          "position": 24
+        },
+        {
+          "concept_id": "C26",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER"
+          ],
+          "position": 25
+        },
+        {
+          "concept_id": "C27",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER"
+          ],
+          "position": 26
+        },
+        {
+          "concept_id": "C28",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER"
+          ],
+          "position": 27
+        }
+      ],
+      "path": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C17",
+        "C18",
+        "C19",
+        "C20",
+        "C21",
+        "C22",
+        "C23",
+        "C24",
+        "C25",
+        "C26",
+        "C27",
+        "C28"
+      ],
+      "path_length": 27,
+      "root_gaps": [
+        "C01",
+        "C07",
+        "C12",
+        "C14",
+        "C15",
+        "C21"
+      ],
+      "synthetic": true,
+      "weak_concepts": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C17",
+        "C18",
+        "C19",
+        "C20",
+        "C21",
+        "C22",
+        "C23",
+        "C24",
+        "C25",
+        "C26",
+        "C27",
+        "C28"
+      ]
+    },
+    "P": {
+      "cohort_id": "webdev-synthetic-rq2-v2",
+      "learner_id": "SYN2-095",
+      "method": "P",
+      "ordering_trace": [
+        {
+          "concept_id": "C14",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "ROOT_GAP",
+            "HARD_PREREQUISITE_ORDER",
+            "PRIORITY_ORDER"
+          ],
+          "position": 1
+        },
+        {
+          "concept_id": "C18",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER",
+            "TOPOLOGY_OVERRIDE"
+          ],
+          "position": 2
+        },
+        {
+          "concept_id": "C15",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "ROOT_GAP",
+            "HARD_PREREQUISITE_ORDER",
+            "PRIORITY_ORDER"
+          ],
+          "position": 3
+        },
+        {
+          "concept_id": "C16",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER",
+            "TOPOLOGY_OVERRIDE"
+          ],
+          "position": 4
+        },
+        {
+          "concept_id": "C17",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER",
+            "TOPOLOGY_OVERRIDE"
+          ],
+          "position": 5
+        },
+        {
+          "concept_id": "C25",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER",
+            "TOPOLOGY_OVERRIDE"
+          ],
+          "position": 6
+        },
+        {
+          "concept_id": "C26",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER",
+            "TOPOLOGY_OVERRIDE"
+          ],
+          "position": 7
+        },
+        {
+          "concept_id": "C20",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER",
+            "TOPOLOGY_OVERRIDE"
+          ],
+          "position": 8
+        },
+        {
+          "concept_id": "C27",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER",
+            "PRIORITY_ORDER"
+          ],
+          "position": 9
+        },
+        {
+          "concept_id": "C19",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER",
+            "TOPOLOGY_OVERRIDE"
+          ],
+          "position": 10
+        },
+        {
+          "concept_id": "C28",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER",
+            "TOPOLOGY_OVERRIDE"
+          ],
+          "position": 11
+        },
+        {
+          "concept_id": "C01",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "ROOT_GAP",
+            "HARD_PREREQUISITE_ORDER",
+            "PRIORITY_ORDER"
+          ],
+          "position": 12
+        },
+        {
+          "concept_id": "C05",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER",
+            "TOPOLOGY_OVERRIDE"
+          ],
+          "position": 13
+        },
+        {
+          "concept_id": "C03",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER",
+            "TOPOLOGY_OVERRIDE"
+          ],
+          "position": 14
+        },
+        {
+          "concept_id": "C12",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "ROOT_GAP",
+            "HARD_PREREQUISITE_ORDER",
+            "PRIORITY_ORDER"
+          ],
+          "position": 15
+        },
+        {
+          "concept_id": "C21",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "ROOT_GAP",
+            "HARD_PREREQUISITE_ORDER",
+            "PRIORITY_ORDER"
+          ],
+          "position": 16
+        },
+        {
+          "concept_id": "C22",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER",
+            "TOPOLOGY_OVERRIDE"
+          ],
+          "position": 17
+        },
+        {
+          "concept_id": "C24",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER",
+            "TOPOLOGY_OVERRIDE"
+          ],
+          "position": 18
+        },
+        {
+          "concept_id": "C23",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER",
+            "TOPOLOGY_OVERRIDE"
+          ],
+          "position": 19
+        },
+        {
+          "concept_id": "C02",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER",
+            "PRIORITY_ORDER"
+          ],
+          "position": 20
+        },
+        {
+          "concept_id": "C04",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER",
+            "TOPOLOGY_OVERRIDE"
+          ],
+          "position": 21
+        },
+        {
+          "concept_id": "C07",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "ROOT_GAP",
+            "HARD_PREREQUISITE_ORDER",
+            "PRIORITY_ORDER"
+          ],
+          "position": 22
+        },
+        {
+          "concept_id": "C08",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER",
+            "TOPOLOGY_OVERRIDE"
+          ],
+          "position": 23
+        },
+        {
+          "concept_id": "C09",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER",
+            "TOPOLOGY_OVERRIDE"
+          ],
+          "position": 24
+        },
+        {
+          "concept_id": "C13",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER",
+            "TOPOLOGY_OVERRIDE"
+          ],
+          "position": 25
+        },
+        {
+          "concept_id": "C10",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER",
+            "TOPOLOGY_OVERRIDE"
+          ],
+          "position": 26
+        },
+        {
+          "concept_id": "C11",
+          "justification_codes": [
+            "DIRECT_WEAK",
+            "HARD_PREREQUISITE_ORDER",
+            "TOPOLOGY_OVERRIDE"
+          ],
+          "position": 27
+        }
+      ],
+      "path": [
+        "C14",
+        "C18",
+        "C15",
+        "C16",
+        "C17",
+        "C25",
+        "C26",
+        "C20",
+        "C27",
+        "C19",
+        "C28",
+        "C01",
+        "C05",
+        "C03",
+        "C12",
+        "C21",
+        "C22",
+        "C24",
+        "C23",
+        "C02",
+        "C04",
+        "C07",
+        "C08",
+        "C09",
+        "C13",
+        "C10",
+        "C11"
+      ],
+      "path_length": 27,
+      "root_gaps": [
+        "C01",
+        "C07",
+        "C12",
+        "C14",
+        "C15",
+        "C21"
+      ],
+      "synthetic": true,
+      "weak_concepts": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C17",
+        "C18",
+        "C19",
+        "C20",
+        "C21",
+        "C22",
+        "C23",
+        "C24",
+        "C25",
+        "C26",
+        "C27",
+        "C28"
+      ]
+    }
+  },
+  "root_gap_trace": {
+    "cohort_id": "webdev-synthetic-rq2-v2",
+    "concept_classifications": [
+      {
+        "active_incoming_hard_edges": [],
+        "active_outgoing_hard_edges": [
+          [
+            "C01",
+            "C02"
+          ],
+          [
+            "C01",
+            "C03"
+          ],
+          [
+            "C01",
+            "C05"
+          ]
+        ],
+        "concept_id": "C01",
+        "reason_codes": [
+          "DIRECT_WEAK",
+          "WEAK_PREREQUISITE",
+          "ROOT_GAP"
+        ],
+        "weak_downstream_concepts": [
+          "C02",
+          "C03",
+          "C04",
+          "C05"
+        ],
+        "weak_prerequisite_ancestors": []
+      },
+      {
+        "active_incoming_hard_edges": [
+          [
+            "C01",
+            "C02"
+          ]
+        ],
+        "active_outgoing_hard_edges": [
+          [
+            "C02",
+            "C04"
+          ]
+        ],
+        "concept_id": "C02",
+        "reason_codes": [
+          "DIRECT_WEAK",
+          "WEAK_PREREQUISITE",
+          "NON_ROOT_WEAK"
+        ],
+        "weak_downstream_concepts": [
+          "C04"
+        ],
+        "weak_prerequisite_ancestors": [
+          "C01"
+        ]
+      },
+      {
+        "active_incoming_hard_edges": [
+          [
+            "C01",
+            "C03"
+          ]
+        ],
+        "active_outgoing_hard_edges": [
+          [
+            "C03",
+            "C04"
+          ]
+        ],
+        "concept_id": "C03",
+        "reason_codes": [
+          "DIRECT_WEAK",
+          "WEAK_PREREQUISITE",
+          "NON_ROOT_WEAK"
+        ],
+        "weak_downstream_concepts": [
+          "C04"
+        ],
+        "weak_prerequisite_ancestors": [
+          "C01"
+        ]
+      },
+      {
+        "active_incoming_hard_edges": [
+          [
+            "C02",
+            "C04"
+          ],
+          [
+            "C03",
+            "C04"
+          ]
+        ],
+        "active_outgoing_hard_edges": [],
+        "concept_id": "C04",
+        "reason_codes": [
+          "DIRECT_WEAK",
+          "NON_ROOT_WEAK"
+        ],
+        "weak_downstream_concepts": [],
+        "weak_prerequisite_ancestors": [
+          "C01",
+          "C02",
+          "C03"
+        ]
+      },
+      {
+        "active_incoming_hard_edges": [
+          [
+            "C01",
+            "C05"
+          ]
+        ],
+        "active_outgoing_hard_edges": [],
+        "concept_id": "C05",
+        "reason_codes": [
+          "DIRECT_WEAK",
+          "NON_ROOT_WEAK"
+        ],
+        "weak_downstream_concepts": [],
+        "weak_prerequisite_ancestors": [
+          "C01"
+        ]
+      },
+      {
+        "active_incoming_hard_edges": [],
+        "active_outgoing_hard_edges": [
+          [
+            "C07",
+            "C08"
+          ],
+          [
+            "C07",
+            "C09"
+          ],
+          [
+            "C07",
+            "C10"
+          ],
+          [
+            "C07",
+            "C13"
+          ]
+        ],
+        "concept_id": "C07",
+        "reason_codes": [
+          "DIRECT_WEAK",
+          "WEAK_PREREQUISITE",
+          "ROOT_GAP"
+        ],
+        "weak_downstream_concepts": [
+          "C08",
+          "C09",
+          "C10",
+          "C11",
+          "C13"
+        ],
+        "weak_prerequisite_ancestors": []
+      },
+      {
+        "active_incoming_hard_edges": [
+          [
+            "C07",
+            "C08"
+          ]
+        ],
+        "active_outgoing_hard_edges": [
+          [
+            "C08",
+            "C09"
+          ],
+          [
+            "C08",
+            "C10"
+          ]
+        ],
+        "concept_id": "C08",
+        "reason_codes": [
+          "DIRECT_WEAK",
+          "WEAK_PREREQUISITE",
+          "NON_ROOT_WEAK"
+        ],
+        "weak_downstream_concepts": [
+          "C09",
+          "C10",
+          "C11"
+        ],
+        "weak_prerequisite_ancestors": [
+          "C07"
+        ]
+      },
+      {
+        "active_incoming_hard_edges": [
+          [
+            "C07",
+            "C09"
+          ],
+          [
+            "C08",
+            "C09"
+          ]
+        ],
+        "active_outgoing_hard_edges": [
+          [
+            "C09",
+            "C11"
+          ]
+        ],
+        "concept_id": "C09",
+        "reason_codes": [
+          "DIRECT_WEAK",
+          "WEAK_PREREQUISITE",
+          "NON_ROOT_WEAK"
+        ],
+        "weak_downstream_concepts": [
+          "C11"
+        ],
+        "weak_prerequisite_ancestors": [
+          "C07",
+          "C08"
+        ]
+      },
+      {
+        "active_incoming_hard_edges": [
+          [
+            "C07",
+            "C10"
+          ],
+          [
+            "C08",
+            "C10"
+          ]
+        ],
+        "active_outgoing_hard_edges": [
+          [
+            "C10",
+            "C11"
+          ]
+        ],
+        "concept_id": "C10",
+        "reason_codes": [
+          "DIRECT_WEAK",
+          "WEAK_PREREQUISITE",
+          "NON_ROOT_WEAK"
+        ],
+        "weak_downstream_concepts": [
+          "C11"
+        ],
+        "weak_prerequisite_ancestors": [
+          "C07",
+          "C08"
+        ]
+      },
+      {
+        "active_incoming_hard_edges": [
+          [
+            "C09",
+            "C11"
+          ],
+          [
+            "C10",
+            "C11"
+          ]
+        ],
+        "active_outgoing_hard_edges": [],
+        "concept_id": "C11",
+        "reason_codes": [
+          "DIRECT_WEAK",
+          "NON_ROOT_WEAK"
+        ],
+        "weak_downstream_concepts": [],
+        "weak_prerequisite_ancestors": [
+          "C07",
+          "C08",
+          "C09",
+          "C10"
+        ]
+      },
+      {
+        "active_incoming_hard_edges": [],
+        "active_outgoing_hard_edges": [],
+        "concept_id": "C12",
+        "reason_codes": [
+          "DIRECT_WEAK",
+          "ROOT_GAP"
+        ],
+        "weak_downstream_concepts": [],
+        "weak_prerequisite_ancestors": []
+      },
+      {
+        "active_incoming_hard_edges": [
+          [
+            "C07",
+            "C13"
+          ]
+        ],
+        "active_outgoing_hard_edges": [],
+        "concept_id": "C13",
+        "reason_codes": [
+          "DIRECT_WEAK",
+          "NON_ROOT_WEAK"
+        ],
+        "weak_downstream_concepts": [],
+        "weak_prerequisite_ancestors": [
+          "C07"
+        ]
+      },
+      {
+        "active_incoming_hard_edges": [],
+        "active_outgoing_hard_edges": [
+          [
+            "C14",
+            "C16"
+          ],
+          [
+            "C14",
+            "C18"
+          ]
+        ],
+        "concept_id": "C14",
+        "reason_codes": [
+          "DIRECT_WEAK",
+          "WEAK_PREREQUISITE",
+          "ROOT_GAP"
+        ],
+        "weak_downstream_concepts": [
+          "C16",
+          "C17",
+          "C18",
+          "C19",
+          "C20",
+          "C22",
+          "C23",
+          "C24",
+          "C25",
+          "C26",
+          "C27",
+          "C28"
+        ],
+        "weak_prerequisite_ancestors": []
+      },
+      {
+        "active_incoming_hard_edges": [],
+        "active_outgoing_hard_edges": [
+          [
+            "C15",
+            "C16"
+          ]
+        ],
+        "concept_id": "C15",
+        "reason_codes": [
+          "DIRECT_WEAK",
+          "WEAK_PREREQUISITE",
+          "ROOT_GAP"
+        ],
+        "weak_downstream_concepts": [
+          "C16",
+          "C17",
+          "C19",
+          "C20",
+          "C25",
+          "C26",
+          "C27",
+          "C28"
+        ],
+        "weak_prerequisite_ancestors": []
+      },
+      {
+        "active_incoming_hard_edges": [
+          [
+            "C14",
+            "C16"
+          ],
+          [
+            "C15",
+            "C16"
+          ]
+        ],
+        "active_outgoing_hard_edges": [
+          [
+            "C16",
+            "C17"
+          ],
+          [
+            "C16",
+            "C19"
+          ]
+        ],
+        "concept_id": "C16",
+        "reason_codes": [
+          "DIRECT_WEAK",
+          "WEAK_PREREQUISITE",
+          "NON_ROOT_WEAK"
+        ],
+        "weak_downstream_concepts": [
+          "C17",
+          "C19",
+          "C20",
+          "C25",
+          "C26",
+          "C27",
+          "C28"
+        ],
+        "weak_prerequisite_ancestors": [
+          "C14",
+          "C15"
+        ]
+      },
+      {
+        "active_incoming_hard_edges": [
+          [
+            "C16",
+            "C17"
+          ]
+        ],
+        "active_outgoing_hard_edges": [
+          [
+            "C17",
+            "C20"
+          ],
+          [
+            "C17",
+            "C25"
+          ]
+        ],
+        "concept_id": "C17",
+        "reason_codes": [
+          "DIRECT_WEAK",
+          "WEAK_PREREQUISITE",
+          "NON_ROOT_WEAK"
+        ],
+        "weak_downstream_concepts": [
+          "C20",
+          "C25",
+          "C26",
+          "C27",
+          "C28"
+        ],
+        "weak_prerequisite_ancestors": [
+          "C14",
+          "C15",
+          "C16"
+        ]
+      },
+      {
+        "active_incoming_hard_edges": [
+          [
+            "C14",
+            "C18"
+          ]
+        ],
+        "active_outgoing_hard_edges": [
+          [
+            "C18",
+            "C22"
+          ]
+        ],
+        "concept_id": "C18",
+        "reason_codes": [
+          "DIRECT_WEAK",
+          "WEAK_PREREQUISITE",
+          "NON_ROOT_WEAK"
+        ],
+        "weak_downstream_concepts": [
+          "C22",
+          "C23",
+          "C24"
+        ],
+        "weak_prerequisite_ancestors": [
+          "C14"
+        ]
+      },
+      {
+        "active_incoming_hard_edges": [
+          [
+            "C16",
+            "C19"
+          ]
+        ],
+        "active_outgoing_hard_edges": [
+          [
+            "C19",
+            "C28"
+          ]
+        ],
+        "concept_id": "C19",
+        "reason_codes": [
+          "DIRECT_WEAK",
+          "WEAK_PREREQUISITE",
+          "NON_ROOT_WEAK"
+        ],
+        "weak_downstream_concepts": [
+          "C28"
+        ],
+        "weak_prerequisite_ancestors": [
+          "C14",
+          "C15",
+          "C16"
+        ]
+      },
+      {
+        "active_incoming_hard_edges": [
+          [
+            "C17",
+            "C20"
+          ]
+        ],
+        "active_outgoing_hard_edges": [],
+        "concept_id": "C20",
+        "reason_codes": [
+          "DIRECT_WEAK",
+          "NON_ROOT_WEAK"
+        ],
+        "weak_downstream_concepts": [],
+        "weak_prerequisite_ancestors": [
+          "C14",
+          "C15",
+          "C16",
+          "C17"
+        ]
+      },
+      {
+        "active_incoming_hard_edges": [],
+        "active_outgoing_hard_edges": [
+          [
+            "C21",
+            "C22"
+          ]
+        ],
+        "concept_id": "C21",
+        "reason_codes": [
+          "DIRECT_WEAK",
+          "WEAK_PREREQUISITE",
+          "ROOT_GAP"
+        ],
+        "weak_downstream_concepts": [
+          "C22",
+          "C23",
+          "C24"
+        ],
+        "weak_prerequisite_ancestors": []
+      },
+      {
+        "active_incoming_hard_edges": [
+          [
+            "C18",
+            "C22"
+          ],
+          [
+            "C21",
+            "C22"
+          ]
+        ],
+        "active_outgoing_hard_edges": [
+          [
+            "C22",
+            "C23"
+          ],
+          [
+            "C22",
+            "C24"
+          ]
+        ],
+        "concept_id": "C22",
+        "reason_codes": [
+          "DIRECT_WEAK",
+          "WEAK_PREREQUISITE",
+          "NON_ROOT_WEAK"
+        ],
+        "weak_downstream_concepts": [
+          "C23",
+          "C24"
+        ],
+        "weak_prerequisite_ancestors": [
+          "C14",
+          "C18",
+          "C21"
+        ]
+      },
+      {
+        "active_incoming_hard_edges": [
+          [
+            "C22",
+            "C23"
+          ]
+        ],
+        "active_outgoing_hard_edges": [],
+        "concept_id": "C23",
+        "reason_codes": [
+          "DIRECT_WEAK",
+          "NON_ROOT_WEAK"
+        ],
+        "weak_downstream_concepts": [],
+        "weak_prerequisite_ancestors": [
+          "C14",
+          "C18",
+          "C21",
+          "C22"
+        ]
+      },
+      {
+        "active_incoming_hard_edges": [
+          [
+            "C22",
+            "C24"
+          ]
+        ],
+        "active_outgoing_hard_edges": [],
+        "concept_id": "C24",
+        "reason_codes": [
+          "DIRECT_WEAK",
+          "NON_ROOT_WEAK"
+        ],
+        "weak_downstream_concepts": [],
+        "weak_prerequisite_ancestors": [
+          "C14",
+          "C18",
+          "C21",
+          "C22"
+        ]
+      },
+      {
+        "active_incoming_hard_edges": [
+          [
+            "C17",
+            "C25"
+          ]
+        ],
+        "active_outgoing_hard_edges": [
+          [
+            "C25",
+            "C26"
+          ]
+        ],
+        "concept_id": "C25",
+        "reason_codes": [
+          "DIRECT_WEAK",
+          "WEAK_PREREQUISITE",
+          "NON_ROOT_WEAK"
+        ],
+        "weak_downstream_concepts": [
+          "C26",
+          "C27",
+          "C28"
+        ],
+        "weak_prerequisite_ancestors": [
+          "C14",
+          "C15",
+          "C16",
+          "C17"
+        ]
+      },
+      {
+        "active_incoming_hard_edges": [
+          [
+            "C25",
+            "C26"
+          ]
+        ],
+        "active_outgoing_hard_edges": [
+          [
+            "C26",
+            "C27"
+          ]
+        ],
+        "concept_id": "C26",
+        "reason_codes": [
+          "DIRECT_WEAK",
+          "WEAK_PREREQUISITE",
+          "NON_ROOT_WEAK"
+        ],
+        "weak_downstream_concepts": [
+          "C27",
+          "C28"
+        ],
+        "weak_prerequisite_ancestors": [
+          "C14",
+          "C15",
+          "C16",
+          "C17",
+          "C25"
+        ]
+      },
+      {
+        "active_incoming_hard_edges": [
+          [
+            "C26",
+            "C27"
+          ]
+        ],
+        "active_outgoing_hard_edges": [
+          [
+            "C27",
+            "C28"
+          ]
+        ],
+        "concept_id": "C27",
+        "reason_codes": [
+          "DIRECT_WEAK",
+          "WEAK_PREREQUISITE",
+          "NON_ROOT_WEAK"
+        ],
+        "weak_downstream_concepts": [
+          "C28"
+        ],
+        "weak_prerequisite_ancestors": [
+          "C14",
+          "C15",
+          "C16",
+          "C17",
+          "C25",
+          "C26"
+        ]
+      },
+      {
+        "active_incoming_hard_edges": [
+          [
+            "C27",
+            "C28"
+          ],
+          [
+            "C19",
+            "C28"
+          ]
+        ],
+        "active_outgoing_hard_edges": [],
+        "concept_id": "C28",
+        "reason_codes": [
+          "DIRECT_WEAK",
+          "NON_ROOT_WEAK"
+        ],
+        "weak_downstream_concepts": [],
+        "weak_prerequisite_ancestors": [
+          "C14",
+          "C15",
+          "C16",
+          "C17",
+          "C19",
+          "C25",
+          "C26",
+          "C27"
+        ]
+      }
+    ],
+    "hard_edge_only": true,
+    "learner_id": "SYN2-095",
+    "root_gaps": [
+      "C01",
+      "C07",
+      "C12",
+      "C14",
+      "C15",
+      "C21"
+    ],
+    "synthetic": true,
+    "weak_concepts": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C07",
+      "C08",
+      "C09",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C26",
+      "C27",
+      "C28"
+    ]
+  },
+  "selection_features": {
+    "gap_breadth": 0.964285714286,
+    "learner_id": "SYN2-095",
+    "mastery_stddev": 0.187698420206,
+    "max_weak_prerequisite_depth": 6,
+    "mean_mastery": 0.188342933036,
+    "root_gap_count": 6,
+    "weak_concept_count": 27
+  }
+}

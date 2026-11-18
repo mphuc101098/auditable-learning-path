@@ -1,0 +1,96 @@
+{
+  "lane": "RQ1",
+  "protocolVersion": "1.0.0",
+  "protocolStatus": "FROZEN",
+  "normativeProtocol": "research_protocol/rq1_protocol.md",
+  "runStatus": "COMPLETE_ONE_SHOT_CONSUMED",
+  "selectionSplit": "validation",
+  "finalTestPolicy": "The held-out test may be materialized once only after the full freeze binding passes.",
+  "freezeBinding": {
+    "artifacts": {
+      "dataset": {"path": "research_plan/assistments/derived/candidate_kt_dataset.csv", "sha256": "0f5314ef183a7fe480f9d6f577c6a1261c48f7215827ba6388b2b0fcdb944502"},
+      "normativeProtocol": {"path": "research_protocol/rq1_protocol.md", "sha256": "f9318103a27412d09765fa559c1d68a572fe0b8f20e79e7956beb2e28c036448"},
+      "orchestrator": {"path": "research_plan/final_experiments/rq1_orchestrator.py", "sha256": "32ae77d8c8a714a5f27bdb6e5a4fab2dac5290ebacbbbece610f2620fa18cbab"},
+      "training": {"path": "research_plan/final_experiments/rq1_training.py", "sha256": "7177e280c16a0b136411768fba1b03997567c89a13bc751197f3dc0bcc482df0"},
+      "methods": {"path": "research_plan/final_experiments/rq1_methods.py", "sha256": "8582e9b3581181d1570e9a59ee0a2e4bccc803774ee1ed851d86bc233d3b9af0"},
+      "evaluation": {"path": "research_plan/final_experiments/rq1_evaluation.py", "sha256": "a3c0d30d27f5e58d0c76d4759745d471b0777afab99fb7144ad83597921b0459"},
+      "gate": {"path": "research_plan/final_experiments/protocol_gate.py", "sha256": "70bd7e43edef1ee6e15ca5e6089e55a09a7ad573973f292a726f834d3e1bc940"},
+      "requirements": {"path": "research_plan/final_experiments/requirements.txt", "sha256": "525193c699bde6c88889ddd3a2b8b97e309011f6bf196df4aa3d748d8af38ae4"},
+      "splitManifest": {"path": "final_research/rq1/split_manifest.json", "sha256": "77610caccfb923401ba060fdf383412810c47b9f8fddf5097a88ac1c45bcb319"},
+      "dataValidation": {"path": "final_research/rq1/data_validation.json", "sha256": "aca725d748843054736c59fc2ad4201e56925cb5ee2691a617cc846bbe14eb99"},
+      "pfaLeakageAudit": {"path": "final_research/rq1/pfa_leakage_audit.json", "sha256": "5ed93c7894e0a2d6366344ef56a67196b26c4f0a3d98e1bb0719994cc1b075e1"},
+      "dryRunManifest": {"path": "final_research/rq1/dry_run/run_manifest.json", "sha256": "1f276eb9c2b16d9222187b791333cfbcc12b5128ee94a5d1001f357fbaa16910"},
+      "dryRunValidation": {"path": "final_research/rq1/dry_run_validation.json", "sha256": "ca402ad5319245d045aa175136240ec74766f3d7a90ed53933abcda1c10fea4d"}
+    },
+    "selectedConfiguration": {
+      "pfa": {
+        "c_values": [1.0],
+        "maxiter": 1000,
+        "ftol": 1e-9,
+        "tie_tolerance": 1e-6,
+        "optimizer": "L-BFGS-B",
+        "selected_c": 1.0
+      },
+      "bkt": {
+        "shrinkage_values": [10.0],
+        "minimum_interactions": [20],
+        "starts": [
+          {"l0": 0.2, "learn": 0.05, "guess": 0.2, "slip": 0.1},
+          {"l0": 0.5, "learn": 0.1, "guess": 0.2, "slip": 0.1},
+          {"l0": 0.8, "learn": 0.05, "guess": 0.1, "slip": 0.2},
+          {"l0": 0.3, "learn": 0.2, "guess": 0.3, "slip": 0.05},
+          {"l0": 0.7, "learn": 0.15, "guess": 0.05, "slip": 0.3}
+        ],
+        "maxiter": 2000,
+        "ftol": 1e-9,
+        "tie_tolerance": 1e-6,
+        "bound_tolerance": 1e-6,
+        "optimizer": "SLSQP",
+        "parameter_bounds": {
+          "l0": [0.01, 0.99],
+          "learn": [0.001, 0.3],
+          "guess": [0.01, 0.4],
+          "slip": [0.01, 0.4]
+        },
+        "guess_plus_slip_max": 0.95,
+        "selected_lambda": 10.0,
+        "selected_minimum_interactions": 20
+      }
+    },
+    "executionContract": {
+      "split": {
+        "definition": "learner-disjoint 70/15/15 after sorting unique learner IDs",
+        "seed": 20260818
+      },
+      "metrics": {
+        "primary": ["auc", "log_loss", "brier"],
+        "secondary": ["rmse", "accuracy"],
+        "scopes": ["overall_interaction", "macro_learner", "macro_skill"]
+      },
+      "bootstrap": {
+        "replicates": 1000,
+        "seed": 20260818,
+        "unit": "learner",
+        "interval": "percentile_95"
+      },
+      "pairedComparisons": [
+        {"name": "bkt_fitted_vs_skill_prior", "modelA": "bkt_probability", "modelB": "skill_prior"},
+        {"name": "bkt_fitted_vs_pfa", "modelA": "bkt_probability", "modelB": "pfa_probability"},
+        {"name": "pfa_vs_skill_prior", "modelA": "pfa_probability", "modelB": "skill_prior"}
+      ],
+      "holmRule": "three comparisons adjusted separately within each primary metric"
+    },
+    "runtime": {
+      "python": "3.12.10",
+      "numpy": "2.3.5",
+      "pandas": "3.0.5",
+      "scipy": "1.16.3"
+    }
+  },
+  "provenance": {
+    "gitHead": "0ce6f0600f73ef0d0fd353176b6c38fd8f9d67d9",
+    "sourceTreeState": "fingerprint-bound research files not represented by gitHead",
+    "finalRunManifestSha256": "1f6d98f81965bd03fb6d3fecf13f6d5953f370429e25ca4167241c7d65ae85e0",
+    "finalAttemptStatus": "COMPLETE"
+  }
+}

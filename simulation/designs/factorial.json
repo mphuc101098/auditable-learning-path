@@ -1,0 +1,121 @@
+{
+  "note": "Serialized without sampling from copied profiles() and cells(); not an original source-freeze artifact",
+  "profiles": [
+    {
+      "profile_id": "CENTER",
+      "eta": 0.09,
+      "discrimination": 1.2,
+      "noise_sd": 0.01
+    },
+    {
+      "profile_id": "F01",
+      "eta": 0.04,
+      "discrimination": 0.7,
+      "noise_sd": 0.005
+    },
+    {
+      "profile_id": "F02",
+      "eta": 0.04,
+      "discrimination": 0.7,
+      "noise_sd": 0.02
+    },
+    {
+      "profile_id": "F03",
+      "eta": 0.04,
+      "discrimination": 1.8,
+      "noise_sd": 0.005
+    },
+    {
+      "profile_id": "F04",
+      "eta": 0.04,
+      "discrimination": 1.8,
+      "noise_sd": 0.02
+    },
+    {
+      "profile_id": "F05",
+      "eta": 0.16,
+      "discrimination": 0.7,
+      "noise_sd": 0.005
+    },
+    {
+      "profile_id": "F06",
+      "eta": 0.16,
+      "discrimination": 0.7,
+      "noise_sd": 0.02
+    },
+    {
+      "profile_id": "F07",
+      "eta": 0.16,
+      "discrimination": 1.8,
+      "noise_sd": 0.005
+    },
+    {
+      "profile_id": "F08",
+      "eta": 0.16,
+      "discrimination": 1.8,
+      "noise_sd": 0.02
+    }
+  ],
+  "templates": [
+    {
+      "source_id": "V2-001",
+      "environment": "A0",
+      "graph_mode": "NONE",
+      "budget": 5
+    },
+    {
+      "source_id": "V2-002",
+      "environment": "A0",
+      "graph_mode": "NONE",
+      "budget": 10
+    },
+    {
+      "source_id": "V2-003",
+      "environment": "B_WEAK",
+      "graph_mode": "EXACT",
+      "budget": 5
+    },
+    {
+      "source_id": "V2-004",
+      "environment": "B_WEAK",
+      "graph_mode": "EXACT",
+      "budget": 10
+    },
+    {
+      "source_id": "V2-013",
+      "environment": "B_WEAK",
+      "graph_mode": "PARTIAL_HIGH9",
+      "budget": 5
+    },
+    {
+      "source_id": "V2-014",
+      "environment": "B_WEAK",
+      "graph_mode": "PARTIAL_HIGH9",
+      "budget": 10
+    },
+    {
+      "source_id": "V2-015",
+      "environment": "B_STRONG",
+      "graph_mode": "EXACT",
+      "budget": 5
+    },
+    {
+      "source_id": "V2-016",
+      "environment": "B_STRONG",
+      "graph_mode": "EXACT",
+      "budget": 10
+    },
+    {
+      "source_id": "V2-025",
+      "environment": "B_STRONG",
+      "graph_mode": "PARTIAL_HIGH9",
+      "budget": 5
+    },
+    {
+      "source_id": "V2-026",
+      "environment": "B_STRONG",
+      "graph_mode": "PARTIAL_HIGH9",
+      "budget": 10
+    }
+  ]
+}

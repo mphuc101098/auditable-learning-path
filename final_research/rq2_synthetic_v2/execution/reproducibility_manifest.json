@@ -1,0 +1,145 @@
+{
+  "manifest_version": "1.0.0",
+  "step": "STEP_07S_SYNTHETIC_V2_RQ2_PATH_EXECUTION",
+  "status": "PASS",
+  "cohort_id": "webdev-synthetic-rq2-v2",
+  "synthetic": true,
+  "evidence_class": "CONTROLLED_SYNTHETIC_ALGORITHMIC_EVIDENCE",
+  "code_revision": "0ce6f0600f73ef0d0fd353176b6c38fd8f9d67d9",
+  "request": {
+    "path": "artifacts/local",
+    "sha256": "bc8599584524568152fdc368073c334aafa3ca1bcd80f354c29424eda52fc06b"
+  },
+  "frozen_inputs": {
+    "cohort_v2_manifest_sha256": "2ad77f703c76edb6b388520afe8742a656bbedbdf9ba14d33539647898356ca4",
+    "generator_spec_sha256": "5ce51ec54b5e464780f815c0aa6607ab6ad03f48a9c2728c3da303f9241e5035",
+    "generator_source_sha256": "0bbb7e9e6c682d8d96742cb5096a6beed23c9b74e649921f5ccb6be0a3723851",
+    "raw_response_matrix_sha256": "7b529aa1d134100762074e7e3aee1208f7b9741d4a03bb5214fa3e467905b083",
+    "administered_interactions_sha256": "6a2f85330e4c8213096d2c6a6c4993c5c900160b56b1de709627ab2203c5383b",
+    "scoring_interactions_sha256": "57eab65261990e02643ae8576faf462554261e3cda162879d6ef077c51bc57de",
+    "generation_parameters_sha256": "cbf4d01d62f673bbb1bf5f04ec64835a418618f07fb591a0c3e2ecb207e9a3f6",
+    "instrument_sha256": "708377c1b3fcd48b2c2296184b17f2fff772310ea621741007d7c6c8eb25b865",
+    "usable_item_set_sha256": "db7fb3558f2128e74c6414e91d195994af0efdf779d5e5bb43d8e4f0ac744338",
+    "graph_sha256": "baa46bb6dd54ac09a28dd5ea82d4745da86167a8433969bcc6d53b3a371b7769",
+    "hard_semantics_sha256": "d92ab3b3ee9570d87edf7ff498a8163b2174de902fb015532843ac9db69801cf"
+  },
+  "implementations": {
+    "step07s_executor": {
+      "path": "research_plan/final_experiments/rq2_synthetic_v2_execution.py",
+      "sha256": "2de7759db4625cbb67d5f1727b628ddd6ac8cfeea50dce580c0a27cba934e032"
+    },
+    "bkt_runtime": {
+      "path": "research_plan/final_experiments/rq2_learner_state.py",
+      "sha256": "4a1427f6b9c90145d36e90eb7c77db8117d4f7f799b8a399d389e67158a8060c",
+      "function": "_bkt_mastery"
+    },
+    "path_methods": {
+      "path": "research_plan/final_experiments/rq2_methods.py",
+      "sha256": "7ff72861ba5f1d225bbcc3cb169c9cc1a2b460b41bcbe24af20a6d404dbb190b",
+      "b1_function": "mastery_only_path",
+      "b3_function": "kt_graph_path",
+      "p_function": "proposed_path",
+      "priority_function": "priority_score",
+      "root_gap_function": "root_gaps"
+    },
+    "contract_test": {
+      "path": "research_plan/final_experiments/test_rq2_synthetic_v2_execution.py",
+      "sha256": "4fa464ecde416d154deebbf95b19a77aed674c9d47fe284e413366374afe4594"
+    }
+  },
+  "learner_state_contract": {
+    "estimator": "fixed_bkt",
+    "interpretation": "post-assessment knowledge-state estimation from synthetic assessment interactions",
+    "parameters": {
+      "L0": 0.3,
+      "T": 0.09,
+      "G": 0.2,
+      "S": 0.1
+    },
+    "thresholds": {
+      "gap": "mastery < 0.50",
+      "developing": "0.50 <= mastery < 0.80",
+      "strong": "mastery >= 0.80"
+    },
+    "seed": null
+  },
+  "path_contract": {
+    "methods": ["B1", "B3", "P"],
+    "priority_formula": "(1 - M_c) + 0.35 * PDS(c)",
+    "pds_definition": "mean(1 - mastery) over direct hard prerequisites; 0 when none",
+    "lambda": 0.35,
+    "topology_precedes_priority": true,
+    "supports_used_as_hard_constraints": false,
+    "path_ordering_seed": null,
+    "llm_path_ordering": false
+  },
+  "case_selection": {
+    "policy_path": "final_research/rq2_synthetic_v2/execution/CASE_SELECTION_POLICY.md",
+    "policy_sha256": "95b02b4be16112c9a356f6599620aebe44bcee77b07264e57f49260777af5f2d",
+    "freeze_path": "final_research/rq2_synthetic_v2/execution/SELECTED_CASES_FREEZE.json",
+    "freeze_sha256": "cf1d3c1673f82385a66c4e448a552e7da9f7de424f048bf1737360c3659e2bbe",
+    "selected_ids": [
+      "SYN2-041",
+      "SYN2-065",
+      "SYN2-005",
+      "SYN2-095",
+      "SYN2-031",
+      "SYN2-064",
+      "SYN2-083",
+      "SYN2-094",
+      "SYN2-057",
+      "SYN2-010"
+    ],
+    "frozen_before_path_generation": true,
+    "tie_break": "learner_id ascending"
+  },
+  "outputs": {
+    "learner_states.jsonl": "3dd53fec2de8239c570185b32c88cce77e089920dbea9b5bd49f8d81a3478148",
+    "concept_state_traces.jsonl": "0af68555162645d2fc670e043a119142f14c5918dac46641ce0b941efef9eef5",
+    "root_gap_traces.jsonl": "fd9d0d23dbad518ee1ee6b8707f26f74ec19e539520d6d56a3d18b97bf6ebae3",
+    "student_paths.jsonl": "2b48c7576e4e23c3c6f684fcce2196ae15e0785dc29ba120d449287b198dd316",
+    "path_traces.jsonl": "56e1a1e49fd89ca3aa26dec8655b9a7378ccdc1bec654df4a29eacc24bf86d7e",
+    "baseline_metrics.csv": "8a799dd46d28a12064c32060c6e2403593d8235f5d7923aaec257c6d02ba30b1",
+    "paired_comparisons.csv": "c0e1beed30836540797ea1b358cb0adb1da96ba307b11031878254b9f9959dfa",
+    "RQ2_SYNTHETIC_V2_RESULTS.md": "a5487f044c0cd3dae8f517741fce9fe231e7734a6dcc040c78c09c3d9122c1af",
+    "execution_summary.json": "dc4adc0057776975848c2468cef11770fdaa68dbfb03fd8991afaa28e465c28c",
+    "execution_log.jsonl": "c007c5bc4c142a2bb9f86b7da3d14c25801c0047ad012e962ef15667403068e3"
+  },
+  "detailed_case_artifacts": {
+    "SYN2-005.json": "7aea1394c6f4845814c7ebe41f5a5884007d64879686a1f00b793d82411109e4",
+    "SYN2-005.md": "378183b4987137d6974bfeecfbc7612918e6762714099fc0b029dc93579c80af",
+    "SYN2-010.json": "35f144a10b78650c53528c76e51600776a90302e8edb5bdab325d4995a38dc3c",
+    "SYN2-010.md": "199db24e7ad6d865e503eb4f5bf51b287514f4a304068b850dbce6ea0c16af46",
+    "SYN2-031.json": "d74f6a09e883f86a4fddfc90950fffab604456aee33165f3241eecfb553525bf",
+    "SYN2-031.md": "67fdb524c1e5baed7462de862c19fd63d58abc154f188499cdf7e9474664f2c5",
+    "SYN2-041.json": "b57c646753f86d6b33658fec1b13d52847c72cbf3d55ff3021592b8d8bc7c198",
+    "SYN2-041.md": "aa415a89a9b46c443cc117458c5599615d9a29e7e86847d9cb6366339a7340a4",
+    "SYN2-057.json": "b85f060bee0b21be9fc88f5714bb0143c609deb06027442e4ee59947f2b93b20",
+    "SYN2-057.md": "4fd489a8f6ef927ae9754afa76f18e83ed9ab6076ae24df54b98a6b78fc99a51",
+    "SYN2-064.json": "b2c86aee914254caa16bc6602a8fe8b14ff3d8577c3e39e341b631bb149bbeb9",
+    "SYN2-064.md": "dc1c281bb593aac4270bb099117ff2f999de839566cb4a47373d3f16500b15e9",
+    "SYN2-065.json": "de0655bf24d0fed542ca61ef553a7511c4a79dfcc7a79281f11f1b83816caabe",
+    "SYN2-065.md": "a107d21be670dfcbcfe1ea6c7ed6b5f15608276aeb1ca3779d6228306ed6a6fe",
+    "SYN2-083.json": "fb62aee491aa29b719d8a81c9c149654eb60604a5b0e8c4b066622942ba1d929",
+    "SYN2-083.md": "172a05b4af0683a3d68912ce059262fcff4248b35838ca442e2106ceafc90635",
+    "SYN2-094.json": "17907fee32561f119b7a5c572d0bce38203e89700834c73c0639e259a182cd39",
+    "SYN2-094.md": "8cee8231a2ceea711981f1ab9e72ca6720d2b65c4b164ef00d93f079a04560b0",
+    "SYN2-095.json": "93271225c67e5889f8bdffb173e6d1db4d55357f447e418d9c1ae6d9bca791b4",
+    "SYN2-095.md": "5fac08ebe32762f2f959977c3c2e780e7a90f1bf7409f15eedd8b21aa2c7afed"
+  },
+  "sensitivity": {
+    "executed": false,
+    "reason": "optional sensitivity deferred; canonical lambda remains 0.35"
+  },
+  "validation": {
+    "deterministic_rerun": "PASS",
+    "case_ids_stable_on_rerun": true,
+    "trace_records_expected": 3000,
+    "trace_records_complete": 3000,
+    "expert_review_package_created": false
+  },
+  "authorization": {
+    "expert_review_package_authorized": false,
+    "rq2_closed": false
+  }
+}

@@ -1,0 +1,23 @@
+# Prerequisite dependence, mismatch and Graph-level heterogeneity
+
+This report separates the **decision Graph** used by B3/P from the **environment Graph** that drives the synthetic transition. `CROSS_CONDITION_INTERACTIONS.csv` contains matched-identity, upper-unit-weighted post-hoc effects and unadjusted descriptive hierarchical 95% intervals; `EXECUTED_GRAPH_VALIDITY.csv` counts violations on executed prefixes; `MISMATCH_GRAPH_DRAW_EFFECTS.csv` preserves every one of the 20 mismatch Graph-level paired effects. The frozen prespecified exploratory interactions remain authoritative for their own definitions in `../simulation_v2_final/11_EXPLORATORY_RESULTS.md`.
+
+## Dependence strength
+
+For B3-B1 at b5, the frozen point effects move from -0.002679 (A0, no prerequisite readiness) to -0.002210 (B-weak exact) to -0.000768 (B-strong exact). The matched B-weak-minus-A0 post-hoc difference is +0.000469, descriptive CI [0.000373, 0.000568]; B-strong-minus-B-weak is +0.001442, [0.001120, 0.001779]. At b10 these are +0.000558 and +0.001249, respectively. This pattern is consistent with the frozen transition's stronger readiness exponent making prerequisite ordering less disadvantageous, but does not establish a general causal effect of pedagogical prerequisites. One must compare effect differences directly; the pattern is not inferred by contrasting significant and nonsignificant p values.
+
+The P-B3 point effect remains positive but is smaller as prerequisite dependence strengthens: at b5 it is +0.001425 (A0), +0.001402 (B-weak), +0.001248 (B-strong); at b10 it is +0.000693, +0.000632, +0.000470. The B-strong-minus-B-weak post-hoc differences are -0.000154 and -0.000162; the b5 descriptive interval includes zero, while the b10 one narrowly excludes it. These are not additions to H01-H16. C-TRANSFER and other modes are retained descriptively in the 98-cell table, with no claim that they share the same readiness mechanism.
+
+## Executed Graph validity
+
+Against the decision Graph, B3 and P have **zero transitive weak-ancestor violations** on executed prefixes in the focused cells (also zero on their complete paths). B1 is unconstrained: 3,540 violation steps across 7,583 executed actions at b5, 6,021 across 13,754 actions at b10, for the shared profiles. In the exact Graph environments, decision and environment Graphs coincide, so B3/P also have zero environment-Graph violations. The A0 environment has no prerequisite Graph; decision-Graph compliance in A0 is still a policy property, not an A0 causal requirement.
+
+Under B-strong partial-high9 mismatch, B3 and P still have zero violations against the *Graph they used to decide*. Against the altered transition Graph, B3 has 1,087 violating executed steps at b5 and 1,971 at b10; P has 1,331 and 2,337; B1 has 3,438 and 5,875. Thus decision-Graph validity does not imply environment-Graph validity when the structure is wrong. P has more environment-Graph violations than B3 in these traces while its mean primary outcome is higher, so a simple "fewer violations explains P" story is contradicted. Counts are conditional on this one controlled transformation family, not a benchmark of arbitrary incorrect Graphs.
+
+## Mismatch effects and heterogeneity
+
+The partial-high9-minus-exact B3-B1 contrast difference is -0.000034 at b5 (descriptive CI [-0.000456, 0.000401]) and -0.000233 at b10 ([-0.000585, 0.000082]). For P-B3, the differences are -0.000194 ([-0.000570, 0.000156]) and +0.000001 ([-0.000263, 0.000266]). All four intervals include zero. This does not prove robustness or equivalence; it shows the specified mismatch did not yield a clearly resolved incremental-effect change in this exploratory comparison. The original prespecified strength-by-mismatch interaction intervals also include zero.
+
+Graph-level variation is material. Across the 20 partial-high9 draws, B3-B1 at b5 ranges from -0.002824 to +0.001266 (positive in 3/20 draws); at b10 it ranges from -0.002129 to +0.001855 (positive in 12/20). P-B3 ranges from -0.000639 to +0.002963 at b5 (17/20 positive) and -0.000856 to +0.001931 at b10 (14/20 positive). P-B1 is positive in 14/20 and 16/20 draws, respectively. The Graph draw, not the 1,501 individual paired learners, is the mismatch inferential upper unit.
+
+The full core grid also contains missing6, extra6, reverse6 and partial-low3; see `FROZEN_GRID_DESCRIPTIVE_CONTRASTS.csv` for every cell. Some b10 B3-B1 signs reverse across these perturbations. No claim of robustness to arbitrary Graph error, or of validated prerequisite content, follows from these fixed synthetic variants. D03 expert validity remains pending.

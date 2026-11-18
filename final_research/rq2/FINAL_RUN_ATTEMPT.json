@@ -1,0 +1,25 @@
+{
+  "authorizationSha256": "a8bcd0bfd1dfe0034f968f25df7c3dcf4f1c181f8e6510dff3f9ae9f41453b45",
+  "details": {
+    "graphContribution": "MIXED",
+    "learners": 49,
+    "methods": [
+      "B0",
+      "B1",
+      "B2",
+      "B3",
+      "P"
+    ],
+    "priorityContribution": "SUPPORTED",
+    "reproducibilityManifestSha256": "0206fbfcb0e6121a5d7e070519796c0d517e951cb4ca7e15ffb960d8af3d2f87",
+    "runId": "rq2-step05-20260831T111227Z"
+  },
+  "finishedAt": "2026-08-31T11:12:29.312003Z",
+  "lane": "RQ2",
+  "policy": "one-shot; FAILED and COMPLETE attempts cannot be rerun",
+  "protocolManifestSha256": "5f965f054090b4d73a20935c93aaca8e79c7ba8ba651c33cdb5f466b4ffa96d2",
+  "protocolVersion": "rq2-2.0.0-verified-real",
+  "startedAt": "2026-08-31T11:12:27.646251Z",
+  "status": "COMPLETE",
+  "step": "STEP_05"
+}

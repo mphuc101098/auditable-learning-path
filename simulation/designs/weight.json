@@ -1,0 +1,173 @@
+{
+  "note": "Serialized without sampling from copied schedule.cells(); not an original source-freeze artifact",
+  "seeds": {
+    "validation": 20261111,
+    "heldout": 20261112
+  },
+  "cells": {
+    "validation": [
+      {
+        "source_cell_id": "V2-001",
+        "cell_id": "PDS-VALIDATION-V2-001",
+        "environment": "A0",
+        "graph_mode": "NONE",
+        "budget": 5,
+        "split": "validation"
+      },
+      {
+        "source_cell_id": "V2-002",
+        "cell_id": "PDS-VALIDATION-V2-002",
+        "environment": "A0",
+        "graph_mode": "NONE",
+        "budget": 10,
+        "split": "validation"
+      },
+      {
+        "source_cell_id": "V2-003",
+        "cell_id": "PDS-VALIDATION-V2-003",
+        "environment": "B_WEAK",
+        "graph_mode": "EXACT",
+        "budget": 5,
+        "split": "validation"
+      },
+      {
+        "source_cell_id": "V2-004",
+        "cell_id": "PDS-VALIDATION-V2-004",
+        "environment": "B_WEAK",
+        "graph_mode": "EXACT",
+        "budget": 10,
+        "split": "validation"
+      },
+      {
+        "source_cell_id": "V2-013",
+        "cell_id": "PDS-VALIDATION-V2-013",
+        "environment": "B_WEAK",
+        "graph_mode": "PARTIAL_HIGH9",
+        "budget": 5,
+        "split": "validation"
+      },
+      {
+        "source_cell_id": "V2-014",
+        "cell_id": "PDS-VALIDATION-V2-014",
+        "environment": "B_WEAK",
+        "graph_mode": "PARTIAL_HIGH9",
+        "budget": 10,
+        "split": "validation"
+      },
+      {
+        "source_cell_id": "V2-015",
+        "cell_id": "PDS-VALIDATION-V2-015",
+        "environment": "B_STRONG",
+        "graph_mode": "EXACT",
+        "budget": 5,
+        "split": "validation"
+      },
+      {
+        "source_cell_id": "V2-016",
+        "cell_id": "PDS-VALIDATION-V2-016",
+        "environment": "B_STRONG",
+        "graph_mode": "EXACT",
+        "budget": 10,
+        "split": "validation"
+      },
+      {
+        "source_cell_id": "V2-025",
+        "cell_id": "PDS-VALIDATION-V2-025",
+        "environment": "B_STRONG",
+        "graph_mode": "PARTIAL_HIGH9",
+        "budget": 5,
+        "split": "validation"
+      },
+      {
+        "source_cell_id": "V2-026",
+        "cell_id": "PDS-VALIDATION-V2-026",
+        "environment": "B_STRONG",
+        "graph_mode": "PARTIAL_HIGH9",
+        "budget": 10,
+        "split": "validation"
+      }
+    ],
+    "heldout": [
+      {
+        "source_cell_id": "V2-001",
+        "cell_id": "PDS-HELDOUT-V2-001",
+        "environment": "A0",
+        "graph_mode": "NONE",
+        "budget": 5,
+        "split": "heldout"
+      },
+      {
+        "source_cell_id": "V2-002",
+        "cell_id": "PDS-HELDOUT-V2-002",
+        "environment": "A0",
+        "graph_mode": "NONE",
+        "budget": 10,
+        "split": "heldout"
+      },
+      {
+        "source_cell_id": "V2-003",
+        "cell_id": "PDS-HELDOUT-V2-003",
+        "environment": "B_WEAK",
+        "graph_mode": "EXACT",
+        "budget": 5,
+        "split": "heldout"
+      },
+      {
+        "source_cell_id": "V2-004",
+        "cell_id": "PDS-HELDOUT-V2-004",
+        "environment": "B_WEAK",
+        "graph_mode": "EXACT",
+        "budget": 10,
+        "split": "heldout"
+      },
+      {
+        "source_cell_id": "V2-013",
+        "cell_id": "PDS-HELDOUT-V2-013",
+        "environment": "B_WEAK",
+        "graph_mode": "PARTIAL_HIGH9",
+        "budget": 5,
+        "split": "heldout"
+      },
+      {
+        "source_cell_id": "V2-014",
+        "cell_id": "PDS-HELDOUT-V2-014",
+        "environment": "B_WEAK",
+        "graph_mode": "PARTIAL_HIGH9",
+        "budget": 10,
+        "split": "heldout"
+      },
+      {
+        "source_cell_id": "V2-015",
+        "cell_id": "PDS-HELDOUT-V2-015",
+        "environment": "B_STRONG",
+        "graph_mode": "EXACT",
+        "budget": 5,
+        "split": "heldout"
+      },
+      {
+        "source_cell_id": "V2-016",
+        "cell_id": "PDS-HELDOUT-V2-016",
+        "environment": "B_STRONG",
+        "graph_mode": "EXACT",
+        "budget": 10,
+        "split": "heldout"
+      },
+      {
+        "source_cell_id": "V2-025",
+        "cell_id": "PDS-HELDOUT-V2-025",
+        "environment": "B_STRONG",
+        "graph_mode": "PARTIAL_HIGH9",
+        "budget": 5,
+        "split": "heldout"
+      },
+      {
+        "source_cell_id": "V2-026",
+        "cell_id": "PDS-HELDOUT-V2-026",
+        "environment": "B_STRONG",
+        "graph_mode": "PARTIAL_HIGH9",
+        "budget": 10,
+        "split": "heldout"
+      }
+    ]
+  }
+}

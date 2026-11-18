@@ -1,0 +1,17 @@
+{
+  "authorizationSha256": "2b1a0d344a2a563539f36a512f68bb1318d21bbf8d7eb861149c7651c92d7311",
+  "details": {
+    "cases": 15,
+    "packageManifestSha256": "383498b62c6ef04bba56cffe6f6056268e4eb765e8733e194b472d6257c84203",
+    "preferredPathPrefilled": false,
+    "ratingsPrefilled": false,
+    "reviewerForms": 2,
+    "status": "READY_FOR_HUMAN_VERIFY"
+  },
+  "finishedAt": "2026-08-31T16:01:29.498560Z",
+  "lane": "RQ2",
+  "policy": "one-shot package generation; ratings remain human-only",
+  "startedAt": "2026-08-31T16:01:29.170216Z",
+  "status": "COMPLETE",
+  "step": "STEP_07R"
+}

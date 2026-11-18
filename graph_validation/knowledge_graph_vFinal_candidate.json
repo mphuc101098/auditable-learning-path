@@ -1,0 +1,870 @@
+{
+  "schemaVersion": "1.0.0",
+  "graphVersion": "webdev-concept-graph-vfinal-candidate-1",
+  "status": "CANDIDATE_NOT_FROZEN",
+  "createdAt": "2026-08-24",
+  "sourceSemanticHash": "61edd4f23e6f9d71815ca6fa17e27778cc2f78a5f12cb7af23ba1b0fbda920de",
+  "relationSemantics": {
+    "prerequisite": "Hard ordering constraint used by root-gap and path logic.",
+    "supports": "Soft explanatory relation; never a hard ordering constraint."
+  },
+  "nodes": [
+    {
+      "conceptId": "C01",
+      "sourceConceptId": 1,
+      "name": "HTML document structure",
+      "domain": "HTML",
+      "level": 1
+    },
+    {
+      "conceptId": "C02",
+      "sourceConceptId": 2,
+      "name": "Semantic elements",
+      "domain": "HTML",
+      "level": 2
+    },
+    {
+      "conceptId": "C03",
+      "sourceConceptId": 3,
+      "name": "Forms & input types",
+      "domain": "HTML",
+      "level": 2
+    },
+    {
+      "conceptId": "C04",
+      "sourceConceptId": 4,
+      "name": "Accessibility basics",
+      "domain": "HTML",
+      "level": 3
+    },
+    {
+      "conceptId": "C05",
+      "sourceConceptId": 5,
+      "name": "Metadata & SEO basics",
+      "domain": "HTML",
+      "level": 2
+    },
+    {
+      "conceptId": "C06",
+      "sourceConceptId": 6,
+      "name": "HTML validation",
+      "domain": "HTML",
+      "level": 2
+    },
+    {
+      "conceptId": "C07",
+      "sourceConceptId": 7,
+      "name": "Box model",
+      "domain": "CSS",
+      "level": 1
+    },
+    {
+      "conceptId": "C08",
+      "sourceConceptId": 8,
+      "name": "Display & positioning",
+      "domain": "CSS",
+      "level": 2
+    },
+    {
+      "conceptId": "C09",
+      "sourceConceptId": 9,
+      "name": "Flexbox",
+      "domain": "CSS",
+      "level": 3
+    },
+    {
+      "conceptId": "C10",
+      "sourceConceptId": 10,
+      "name": "Grid layout",
+      "domain": "CSS",
+      "level": 3
+    },
+    {
+      "conceptId": "C11",
+      "sourceConceptId": 11,
+      "name": "Responsive design",
+      "domain": "CSS",
+      "level": 4
+    },
+    {
+      "conceptId": "C12",
+      "sourceConceptId": 12,
+      "name": "Specificity & cascade",
+      "domain": "CSS",
+      "level": 2
+    },
+    {
+      "conceptId": "C13",
+      "sourceConceptId": 13,
+      "name": "CSS units & sizing",
+      "domain": "CSS",
+      "level": 2
+    },
+    {
+      "conceptId": "C14",
+      "sourceConceptId": 14,
+      "name": "Variables & scope",
+      "domain": "JS",
+      "level": 1
+    },
+    {
+      "conceptId": "C15",
+      "sourceConceptId": 15,
+      "name": "Data types & coercion",
+      "domain": "JS",
+      "level": 1
+    },
+    {
+      "conceptId": "C16",
+      "sourceConceptId": 16,
+      "name": "Control flow",
+      "domain": "JS",
+      "level": 2
+    },
+    {
+      "conceptId": "C17",
+      "sourceConceptId": 17,
+      "name": "Functions & closures",
+      "domain": "JS",
+      "level": 3
+    },
+    {
+      "conceptId": "C18",
+      "sourceConceptId": 18,
+      "name": "Arrays & objects",
+      "domain": "JS",
+      "level": 2
+    },
+    {
+      "conceptId": "C19",
+      "sourceConceptId": 19,
+      "name": "Error handling",
+      "domain": "JS",
+      "level": 3
+    },
+    {
+      "conceptId": "C20",
+      "sourceConceptId": 20,
+      "name": "Modular JavaScript",
+      "domain": "JS",
+      "level": 4
+    },
+    {
+      "conceptId": "C21",
+      "sourceConceptId": 21,
+      "name": "DOM tree & traversal",
+      "domain": "JS",
+      "level": 2
+    },
+    {
+      "conceptId": "C22",
+      "sourceConceptId": 22,
+      "name": "DOM manipulation",
+      "domain": "JS",
+      "level": 3
+    },
+    {
+      "conceptId": "C23",
+      "sourceConceptId": 23,
+      "name": "Events & propagation",
+      "domain": "JS",
+      "level": 3
+    },
+    {
+      "conceptId": "C24",
+      "sourceConceptId": 24,
+      "name": "Browser APIs basics",
+      "domain": "JS",
+      "level": 3
+    },
+    {
+      "conceptId": "C25",
+      "sourceConceptId": 25,
+      "name": "Call stack & event loop",
+      "domain": "JS",
+      "level": 4
+    },
+    {
+      "conceptId": "C26",
+      "sourceConceptId": 26,
+      "name": "Promises",
+      "domain": "JS",
+      "level": 4
+    },
+    {
+      "conceptId": "C27",
+      "sourceConceptId": 27,
+      "name": "async/await",
+      "domain": "JS",
+      "level": 5
+    },
+    {
+      "conceptId": "C28",
+      "sourceConceptId": 28,
+      "name": "Fetch API",
+      "domain": "JS",
+      "level": 5
+    }
+  ],
+  "edges": [
+    {
+      "edgeId": "P001",
+      "from": "C01",
+      "to": "C02",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "Understanding the HTML document hierarchy is needed to place semantic landmarks in valid structural regions.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "P002",
+      "from": "C01",
+      "to": "C03",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "A valid HTML document structure provides the containers and nesting rules within which forms are authored.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "P003",
+      "from": "C01",
+      "to": "C05",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "Distinguishing the document head from its body is necessary before placing and interpreting metadata correctly.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "P004",
+      "from": "C01",
+      "to": "C06",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "HTML validation findings can only be interpreted reliably after understanding required elements and valid nesting.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "P005",
+      "from": "C02",
+      "to": "C04",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "Semantic landmarks, headings, and meaningful elements provide the structural basis for accessible page interpretation.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "P006",
+      "from": "C03",
+      "to": "C04",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "Accessible forms depend on understanding controls, input types, labels, and their relationships before applying accessibility rules.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "P007",
+      "from": "C07",
+      "to": "C08",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "Display and positioning behavior depends on how content, padding, borders, and dimensions form each element box.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "P008",
+      "from": "C07",
+      "to": "C09",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "Flex item sizing and spacing are computed from element boxes, so box-model reasoning precedes flex layout behavior.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "P009",
+      "from": "C07",
+      "to": "C10",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "Grid tracks contain and size element boxes, making box-model dimensions necessary for predicting grid layout.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "P010",
+      "from": "C07",
+      "to": "C13",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "CSS units express box dimensions and spacing, so learners need the box model to interpret sizing effects.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "P011",
+      "from": "C08",
+      "to": "C09",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "Flexbox creates a display formatting context, requiring prior understanding of display modes and normal element flow.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "P012",
+      "from": "C08",
+      "to": "C10",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "Grid is selected through display behavior and replaces normal flow with a grid formatting context.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "P013",
+      "from": "C09",
+      "to": "C11",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "Responsive layouts commonly require flex items to reflow, wrap, and realign across available viewport widths.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "P014",
+      "from": "C10",
+      "to": "C11",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "Responsive layouts use adaptable grid tracks and placement rules to reorganize content across viewport widths.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "P015",
+      "from": "C12",
+      "to": "C08",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "Computed display and position values cannot be reasoned about reliably until conflicting CSS declarations are resolved by the cascade.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "P016",
+      "from": "C14",
+      "to": "C15",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "Data-type and coercion behavior is observed through values bound to identifiers whose availability is controlled by scope.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "P017",
+      "from": "C14",
+      "to": "C16",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "Conditions and loops read and update scoped variables, so binding and visibility rules precede control-flow reasoning.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "P018",
+      "from": "C14",
+      "to": "C18",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "Arrays and objects are created, referenced, and mutated through variable bindings governed by scope.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "P019",
+      "from": "C15",
+      "to": "C16",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "Branching and loop conditions depend on comparisons, truthiness, and coercion of JavaScript values.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "P020",
+      "from": "C16",
+      "to": "C17",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "Reasoning about function execution requires following statements, branches, and iteration within function bodies.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "P021",
+      "from": "C16",
+      "to": "C19",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "Error handling changes normal execution paths through throwing, catching, recovery, and finally behavior.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "P022",
+      "from": "C17",
+      "to": "C20",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "JavaScript modules organize exported functions and encapsulated state, requiring function and scope behavior first.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "P023",
+      "from": "C18",
+      "to": "C22",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "DOM APIs expose nodes, collections, and configuration values as objects and array-like structures that must be manipulated safely.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "P024",
+      "from": "C21",
+      "to": "C22",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "A learner must locate and traverse target nodes in the DOM tree before changing their content, attributes, or structure.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "P025",
+      "from": "C22",
+      "to": "C23",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "Browser events are registered on and propagated through DOM nodes, so node access and manipulation provide the operating context.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "P026",
+      "from": "C22",
+      "to": "C24",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "Working with document objects establishes the object-and-method interaction pattern used by broader browser APIs.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "P027",
+      "from": "C14",
+      "to": "C21",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "DOM traversal requires storing node references and collections in identifiers with predictable scope and lifetime.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "P028",
+      "from": "C25",
+      "to": "C26",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "Promise callbacks are scheduled through the event loop and microtask queue, so scheduling order is needed to predict settlement behavior.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "P029",
+      "from": "C17",
+      "to": "C25",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "Event-loop tasks and callbacks are functions whose invocation timing and captured context must be understood.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "P030",
+      "from": "C26",
+      "to": "C27",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "Async and await are syntax over promise creation, settlement, chaining, and rejection semantics.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "P031",
+      "from": "C27",
+      "to": "C28",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "Fetch returns promises, and async-await provides the selected experimental pattern for consuming its asynchronous result.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "P032",
+      "from": "C19",
+      "to": "C28",
+      "relation": "prerequisite",
+      "hard_constraint": true,
+      "rationale": "Robust Fetch usage requires handling rejected promises, malformed responses, and application-level HTTP failures.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review",
+        "expert_1_decision": null,
+        "expert_2_decision": null
+      }
+    },
+    {
+      "edgeId": "S001",
+      "from": "C02",
+      "to": "C21",
+      "relation": "supports",
+      "hard_constraint": false,
+      "rationale": "Semantic HTML makes DOM structure and selectors easier to reason about, but DOM traversal does not strictly require it.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review"
+      }
+    },
+    {
+      "edgeId": "S002",
+      "from": "C03",
+      "to": "C23",
+      "relation": "supports",
+      "hard_constraint": false,
+      "rationale": "Forms are a common context for browser events, but event propagation also applies to non-form elements.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review"
+      }
+    },
+    {
+      "edgeId": "S003",
+      "from": "C13",
+      "to": "C11",
+      "relation": "supports",
+      "hard_constraint": false,
+      "rationale": "Relative and viewport units help implement responsive layouts, but they are not a universal hard prerequisite.",
+      "evidence": [
+        {
+          "type": "internal_rationale_only",
+          "source": "pending"
+        }
+      ],
+      "validation": {
+        "status": "pending_review"
+      }
+    }
+  ]
+}

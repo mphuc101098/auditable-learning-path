@@ -1,0 +1,126 @@
+{
+  "manifestVersion": "1.0.0",
+  "cohortId": "webdev-synthetic-rq2-v2",
+  "cohortVersion": "2.0.0",
+  "synthetic": true,
+  "classification": "CONTROLLED_SYNTHETIC_ALGORITHMIC_INPUT",
+  "status": "FROZEN",
+  "generationTimestamp": "2026-09-01T06:15:44Z",
+  "codeRevision": "0ce6f0600f73ef0d0fd353176b6c38fd8f9d67d9",
+  "legacyCohort": {
+    "status": "LEGACY_SYNTHETIC_COHORT_DATA_UNAVAILABLE",
+    "manifestPath": "final_research/rq2/primary_cohort_manifest.json",
+    "manifestSha256": "fab7858f16ad667aebc0c5928177ff1fb2cc2ce7f733ccb1c55d5c748a0ebcc2",
+    "historicalResponseMatrixSha256": "492362f51a7bf8cb67678b8f94c8c61bce2e2d7813d619bf6bf2a2338c0030c7",
+    "historicalInteractionSha256": "7bec4fa22620c3eecae9f2b8772f0835e15440f988e24d5d5d02ed048dcd8613",
+    "exactRecoverySucceeded": false,
+    "overwritten": false
+  },
+  "generator": {
+    "canonicalSeed": 20260901,
+    "secondarySeedDerivation": "first 128 bits of SHA256('20260901:webdev-synthetic-rq2-v2:<learner_id>')",
+    "specPath": "final_research/rq2_synthetic_v2/SYNTHETIC_GENERATOR_SPEC_FREEZE.md",
+    "specSha256": "5ce51ec54b5e464780f815c0aa6607ab6ad03f48a9c2728c3da303f9241e5035",
+    "sourcePath": "final_research/rq2_synthetic_v2/generator/generate_webdev_synthetic_v2.py",
+    "sourceSha256": "0bbb7e9e6c682d8d96742cb5096a6beed23c9b74e649921f5ccb6be0a3723851",
+    "baseProbabilityDistribution": "Beta(alpha=4.0,beta=3.0)",
+    "conceptVariationDistribution": "Normal(mean=0.0,stddev=0.12)",
+    "probabilityClamp": [0.05, 0.95],
+    "usesItemDifficulty": false,
+    "usesPrerequisiteGraph": false,
+    "usesBktForwardSimulation": false,
+    "usesOutcomeDependentTuning": false
+  },
+  "instrument": {
+    "path": "final_research/rq2/adjudicated/historical_pack_1_adjudicated.json",
+    "sha256": "708377c1b3fcd48b2c2296184b17f2fff772310ea621741007d7c6c8eb25b865",
+    "usableItemSetSha256": "db7fb3558f2128e74c6414e91d195994af0efdf779d5e5bb43d8e4f0ac744338",
+    "administeredItemCount": 150,
+    "scoringItemCount": 148,
+    "excludedOnlyDownstream": ["Q017", "Q026"],
+    "requiredRemaps": {
+      "Q005": "C21",
+      "Q125": "C25"
+    }
+  },
+  "graphReference": {
+    "path": "final_research/rq2/adjudicated/knowledge_graph_adjudicated.json",
+    "sha256": "baa46bb6dd54ac09a28dd5ea82d4745da86167a8433969bcc6d53b3a371b7769",
+    "hardSemanticsSha256": "d92ab3b3ee9570d87edf7ff498a8163b2174de902fb015532843ac9db69801cf",
+    "usedDuringGeneration": false
+  },
+  "cohortShape": {
+    "learnerCount": 100,
+    "learnerIdRange": "SYN2-001..SYN2-100",
+    "administeredItemsPerLearner": 150,
+    "rawMatrixRowCount": 100,
+    "rawInteractionRowCount": 15000,
+    "scoringInteractionRowCount": 14800,
+    "unknownItemCount": 0,
+    "duplicateLearnerItemCount": 0,
+    "invalidResponseCount": 0
+  },
+  "artifacts": {
+    "generatorAudit": {
+      "path": "final_research/rq2_synthetic_v2/SYNTHETIC_GENERATOR_AUDIT.md",
+      "sha256": "536e7dfbda60fefd80add22d55e41d1c5d2b3087ac1b384d320548a71f774c5d"
+    },
+    "rawResponseMatrix": {
+      "path": "final_research/rq2_synthetic_v2/student_response_matrix_v2.csv",
+      "sha256": "7b529aa1d134100762074e7e3aee1208f7b9741d4a03bb5214fa3e467905b083"
+    },
+    "administeredInteractions": {
+      "path": "final_research/rq2_synthetic_v2/all_student_interactions_v2.csv",
+      "sha256": "6a2f85330e4c8213096d2c6a6c4993c5c900160b56b1de709627ab2203c5383b"
+    },
+    "scoringInteractions": {
+      "path": "final_research/rq2_synthetic_v2/scoring_interactions_v2.csv",
+      "sha256": "57eab65261990e02643ae8576faf462554261e3cda162879d6ef077c51bc57de"
+    },
+    "generationParameters": {
+      "path": "final_research/rq2_synthetic_v2/synthetic_generation_parameters_v2.csv",
+      "sha256": "cbf4d01d62f673bbb1bf5f04ec64835a418618f07fb591a0c3e2ecb207e9a3f6",
+      "semantics": "synthetic generation parameters; not true learner knowledge"
+    },
+    "qualityControl": {
+      "path": "final_research/rq2_synthetic_v2/SYNTHETIC_COHORT_V2_QC.md",
+      "sha256": "91e50e1192e10d0fa9446288bb429d7f74068e12089067546b3cf62fd16adf1f"
+    },
+    "legacyStatus": {
+      "path": "final_research/rq2_synthetic_v2/LEGACY_COHORT_STATUS.md",
+      "sha256": "4e8512d62647a07aa94fadfc02e077eb72c785841368cfe563dc60b5d51aba39"
+    },
+    "contractTest": {
+      "path": "research_plan/final_experiments/test_rq2_synthetic_v2.py",
+      "sha256": "3cfd919475881408a50e5f92d2fe7270ea4210b42be21f331a651c11733ab9b2"
+    }
+  },
+  "qualityControl": {
+    "uniqueResponsePatternCount": 100,
+    "allCorrectLearnerCount": 0,
+    "allWrongLearnerCount": 0,
+    "zeroVarianceConceptCount": 0,
+    "learnerAccuracyMean": 0.582,
+    "learnerAccuracySampleSd": 0.186762,
+    "learnerAccuracyRange": [0.133333, 0.893333]
+  },
+  "authorization": {
+    "bktExecutionAuthorized": false,
+    "learnerStateExecutionAuthorized": false,
+    "rootGapExecutionAuthorized": false,
+    "pathGenerationAuthorized": false,
+    "expertEvaluationAuthorized": false,
+    "finalRq2ExecutionAuthorized": false
+  },
+  "claimBoundary": {
+    "supports": "reproducible controlled synthetic input for later algorithmic and structural RQ2 validation",
+    "doesNotSupport": [
+      "authentic real-learner personalization",
+      "educational effectiveness",
+      "causal learning improvement",
+      "observed longitudinal learning",
+      "population inference",
+      "cross-domain generalization"
+    ]
+  }
+}

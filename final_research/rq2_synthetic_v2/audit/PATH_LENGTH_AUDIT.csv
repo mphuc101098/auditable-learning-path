@@ -1,0 +1,4 @@
+method,path_count,minimum_path_length,mean_path_length,median_path_length,maximum_path_length,paths_length_0,paths_length_1_to_9,paths_length_10,paths_length_gt_10,all_paths_length_10,maximum_contract,fixed_or_top_k_contract,membership_rule
+B1,100,0,10.0,9.0,27,1,53,1,45,False,28,NO,path equals all mastery<0.50 concepts
+B3,100,0,10.0,9.0,27,1,53,1,45,False,28,NO,path equals all mastery<0.50 concepts
+P,100,0,10.0,9.0,27,1,53,1,45,False,28,NO,path equals all mastery<0.50 concepts

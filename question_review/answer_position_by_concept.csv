@@ -1,0 +1,29 @@
+﻿concept,concept_name,A,B,C,D,total,dominant_position,dominant_ratio,issue
+1,HTML document structure,2,2,1,0,5,A,0.4,none
+2,Semantic elements,1,3,1,0,5,B,0.6,dominant
+3,Forms & input types,1,3,1,0,5,B,0.6,dominant
+4,Accessibility basics,0,3,2,0,5,B,0.6,dominant
+5,Metadata & SEO basics,1,4,0,0,5,B,0.8,dominant
+6,HTML validation,1,1,2,1,5,C,0.4,none
+7,Box model,1,2,2,0,5,B,0.4,none
+8,Display & positioning,0,4,0,1,5,B,0.8,dominant
+9,Flexbox,3,2,1,0,6,A,0.5,none
+10,Grid layout,3,2,0,0,5,A,0.6,dominant
+11,Responsive design,4,1,0,0,5,A,0.8,dominant
+12,Specificity & cascade,2,3,0,0,5,B,0.6,dominant
+13,CSS units & sizing,3,1,1,0,5,A,0.6,dominant
+14,Variables & scope,1,3,1,0,5,B,0.6,dominant
+15,Data types & coercion,3,2,0,0,5,A,0.6,dominant
+16,Control flow,1,3,0,1,5,B,0.6,dominant
+17,Functions & closures,2,3,0,1,6,B,0.5,none
+18,Arrays & objects,1,4,0,0,5,B,0.8,dominant
+19,Error handling,2,2,1,0,5,A,0.4,none
+20,Modular JavaScript,4,1,0,0,5,A,0.8,dominant
+21,DOM tree & traversal,4,1,0,0,5,A,0.8,dominant
+22,DOM manipulation,3,2,0,0,5,A,0.6,dominant
+23,Events & propagation,4,1,0,0,5,A,0.8,dominant
+24,Browser APIs basics,5,0,0,0,5,A,1.0,all_same
+25,Call stack & event loop,6,1,0,0,7,A,0.8571428571428571,dominant
+26,Promises,6,1,0,0,7,A,0.8571428571428571,dominant
+27,async/await,7,0,0,0,7,A,1.0,all_same
+28,Fetch API,7,0,0,0,7,A,1.0,all_same
