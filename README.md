@@ -1,6 +1,6 @@
 # IJCS reproducibility materials
 
-Code, data definitions and recorded results for the manuscript "An Auditable Knowledge Diagnosis and Prerequisite-Aware Learning Path Pipeline: Predictive, Structural, and Simulation-Based Evaluation" (revision of 16 November 2026). Included: copied computation code, frozen protocols, synthetic inputs and recorded summary evidence. No full experiment was rerun when this package was assembled.
+Code, data definitions and recorded results for the manuscript "An Auditable Knowledge Diagnosis and Prerequisite-Aware Learning Path Pipeline: Predictive, Structural, and Simulation-Based Evaluation" (revised version, November 2026). Included: copied computation code, frozen protocols, synthetic inputs and recorded summary evidence. No full experiment was rerun when this package was assembled.
 
 Start with [RQ1](rq1/README.md), [RQ2](rq2/README.md), [simulation](simulation/README.md). The canonical source hierarchy stays at root to preserve imports and relative artifact lookups. The three lane directories index it without duplicating implementations.
 
@@ -14,6 +14,8 @@ python -m venv .venv
 .venv/Scripts/python -B -m simulation.smoke
 .venv/Scripts/python -B -m unittest simulation_v2.tests.test_fixture research_plan.final_experiments.test_rq1_methods research_plan.final_experiments.test_rq1_training -v
 ```
+
+Files are stored byte for byte (`.gitattributes` disables line-ending conversion), because the simulator checks the SHA-256 hash of each frozen protocol file; a checkout that converts line endings makes those checks fail.
 
 Installation was not performed during assembly. Original simulator pins are separately preserved in `simulation_v2/requirements.txt` (NumPy 2.4.6, SciPy 1.18.0). CPU and CUDA model locks are `research_audit/revision_dkt_2026_11_16/requirements.lock.txt` and `requirements_cuda.lock.txt`; the GPU run used torch 2.5.1+cu118. Use separate environments for incompatible historical locks. Optional DOCX builders need python-docx; CSV/JSON/Markdown results do not.
 
@@ -33,7 +35,7 @@ No ASSISTments response rows are distributed. Follow [RQ1 download/derivation in
 
 Decision graph SHA-256: `baa46bb6dd54ac09a28dd5ea82d4745da86167a8433969bcc6d53b3a371b7769`, as pinned in `simulation_v2/gate_p_preflight.py`. The graph and 39-file Gate F snapshot are unchanged. RQ2 profiles are synthetic (generator seed 20260901). Reviewer biography/attestation columns are omitted; decisions retain pseudonymous IDs.
 
-Summary files support inspection of every reported result without large checkpoints. Full fitting needs independently obtained ASSISTments data. Full simulation/bootstrap replay needs regenerated checkpoint archives. Original write-once launchers retain historical source/runtime/approved-launch guards: this sanitized package is **not yet a turnkey full-run replacement** for the original bound environment. Machine paths now use relative `artifacts/` paths. A new portable production binding remains owner work. Do not overwrite summaries or relabel new results as historical receipts.md` lists edits.
+Summary files support inspection of every reported result without large checkpoints. Full fitting needs independently obtained ASSISTments data. Full simulation/bootstrap replay needs regenerated checkpoint archives. Original write-once launchers retain historical source/runtime/approved-launch guards: this sanitized package is **not yet a turnkey full-run replacement** for the original bound environment. Machine paths now use relative `artifacts/` paths. A new portable production binding remains owner work. Do not overwrite summaries or relabel new results as historical receipts.
 
 LLM prompt, normalization and scoring code and paired metric summaries are included; raw responses, request caches, credentials and learner-level provider panels are excluded. Re-querying providers is not offline replay and cannot guarantee historical outputs. No provider call was made.
 
