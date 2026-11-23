@@ -1,278 +1,118 @@
-python.exe : test_graph_chain_diamond_disconnected_and_cycle 
-(test_fixture.GraphPolicyFixtureTests.test_graph_chain_diamond_disconnected_and_cycle) ... ok
-At line:2 char:1
-+ & '<local-path> ...
-+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (test_graph_chai...d_cycle) ... ok:String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
-test_graph_policies_respect_transitive_weak_ancestors 
-(test_fixture.GraphPolicyFixtureTests.test_graph_policies_respect_transitive_weak_ancestors) ... ok
-test_graph_policy_invariant_for_all_toy_weak_subsets 
-(test_fixture.GraphPolicyFixtureTests.test_graph_policy_invariant_for_all_toy_weak_subsets) ... ok
-test_policies_scores_membership_ties_and_budget 
-(test_fixture.GraphPolicyFixtureTests.test_policies_scores_membership_ties_and_budget) ... ok
-test_reverse_undo_rejected (test_fixture.GraphPolicyFixtureTests.test_reverse_undo_rejected) ... ok
-test_six_edit_counts_on_five_node_fixtures 
-(test_fixture.GraphPolicyFixtureTests.test_six_edit_counts_on_five_node_fixtures) ... ok
-test_toy_orchestration_and_execution_guard 
-(test_fixture.GraphPolicyFixtureTests.test_toy_orchestration_and_execution_guard) ... ok
-test_toy_transform_and_duplicate_retention 
-(test_fixture.GraphPolicyFixtureTests.test_toy_transform_and_duplicate_retention) ... ok
-test_bkt_known_answers_and_timing (test_fixture.MathFixtureTests.test_bkt_known_answers_and_timing) ... ok
-test_estimation_independent_concepts (test_fixture.MathFixtureTests.test_estimation_independent_concepts) ... ok
-test_fixture_generation_reproducible_and_domain_isolated 
-(test_fixture.MathFixtureTests.test_fixture_generation_reproducible_and_domain_isolated) ... ok
-test_logistic_logit_and_extremes (test_fixture.MathFixtureTests.test_logistic_logit_and_extremes) ... ok
-test_outcome_empty_sets_and_diagnostics (test_fixture.MathFixtureTests.test_outcome_empty_sets_and_diagnostics) ... ok
-test_rng_domains_match_frozen_manifest_and_vectors 
-(test_fixture.MathFixtureTests.test_rng_domains_match_frozen_manifest_and_vectors) ... ok
-test_transition_equations (test_fixture.MathFixtureTests.test_transition_equations) ... ok
-test_transition_noise_event_pairing (test_fixture.MathFixtureTests.test_transition_noise_event_pairing) ... ok
-test_all_exploratory_classes_on_toy_rows 
-(test_fixture.StatisticsFixtureTests.test_all_exploratory_classes_on_toy_rows) ... ok
-test_atomic_archive_and_checksum (test_fixture.StatisticsFixtureTests.test_atomic_archive_and_checksum) ... ok
-test_complete_h01_h16_fixture_family (test_fixture.StatisticsFixtureTests.test_complete_h01_h16_fixture_family) ... ok
-test_confirmatory_and_exploratory_reuse_same_fixture_resampling 
-(test_fixture.StatisticsFixtureTests.test_confirmatory_and_exploratory_reuse_same_fixture_resampling) ... ok
-test_confirmatory_rejects_cross_budget_learner_misalignment 
-(test_fixture.StatisticsFixtureTests.test_confirmatory_rejects_cross_budget_learner_misalignment) ... ok
-test_confirmatory_rejects_wrong_cell_identity_and_factors 
-(test_fixture.StatisticsFixtureTests.test_confirmatory_rejects_wrong_cell_identity_and_factors) ... ok
-test_exploratory_difference_pairing (test_fixture.StatisticsFixtureTests.test_exploratory_difference_pairing) ... ok
-test_four_replications_per_selected_graph_are_archived 
-(test_fixture.StatisticsFixtureTests.test_four_replications_per_selected_graph_are_archived) ... ok
-test_gv07_positive_true_weak_missing_is_condition_failure 
-(test_fixture.StatisticsFixtureTests.test_gv07_positive_true_weak_missing_is_condition_failure) ... ok
-test_gv07_valid_empty_baseline_and_asymmetric_missingness 
-(test_fixture.StatisticsFixtureTests.test_gv07_valid_empty_baseline_and_asymmetric_missingness) ... ok
-test_gv08_nonpaired_policy_row_fails_entire_condition 
-(test_fixture.StatisticsFixtureTests.test_gv08_nonpaired_policy_row_fails_entire_condition) ... ok
-test_gv08_outcome_range_counters_and_boundaries 
-(test_fixture.StatisticsFixtureTests.test_gv08_outcome_range_counters_and_boundaries) ... ok
-test_manifest_and_hypothesis_ledger (test_fixture.StatisticsFixtureTests.test_manifest_and_hypothesis_ledger) ... ok
-test_manifest_rejects_wrong_frozen_cell_even_with_same_counts 
-(test_fixture.StatisticsFixtureTests.test_manifest_rejects_wrong_frozen_cell_even_with_same_counts) ... ok
-test_paired_aggregation_no_pseudoreplication 
-(test_fixture.StatisticsFixtureTests.test_paired_aggregation_no_pseudoreplication) ... ok
-test_t_ci_bootstrap_and_holm (test_fixture.StatisticsFixtureTests.test_t_ci_bootstrap_and_holm) ... ok
-test_copy_failure_marks_partial_and_preserves_previous_backup 
-(test_fixture_backup.FixtureBackupTests.test_copy_failure_marks_partial_and_preserves_previous_backup) ... ok
-test_corrupted_file_and_incorrect_checksum_rejected 
-(test_fixture_backup.FixtureBackupTests.test_corrupted_file_and_incorrect_checksum_rejected) ... ok
-test_duplicate_backup_identifier_and_overwrite_rejected 
-(test_fixture_backup.FixtureBackupTests.test_duplicate_backup_identifier_and_overwrite_rejected) ... ok
-test_incomplete_manifest_rejected (test_fixture_backup.FixtureBackupTests.test_incomplete_manifest_rejected) ... ok
-test_incorrect_manifest_checksum_rejected 
-(test_fixture_backup.FixtureBackupTests.test_incorrect_manifest_checksum_rejected) ... ok
-test_interrupted_backup_retained_and_valid_version_unchanged 
-(test_fixture_backup.FixtureBackupTests.test_interrupted_backup_retained_and_valid_version_unchanged) ... ok
-test_invalid_restore_destination_rejected 
-(test_fixture_backup.FixtureBackupTests.test_invalid_restore_destination_rejected) ... ok
-test_missing_completion_marker_rejected 
-(test_fixture_backup.FixtureBackupTests.test_missing_completion_marker_rejected) ... ok
-test_missing_file_rejected (test_fixture_backup.FixtureBackupTests.test_missing_file_rejected) ... ok
-test_partial_restore_and_duplicate_restore_rejected 
-(test_fixture_backup.FixtureBackupTests.test_partial_restore_and_duplicate_restore_rejected) ... ok
-test_restore_failure_marks_partial_without_completion 
-(test_fixture_backup.FixtureBackupTests.test_restore_failure_marks_partial_without_completion) ... ok
-test_roundtrip_and_restart (test_fixture_backup.FixtureBackupTests.test_roundtrip_and_restart) ... ok
-test_source_binding_change_rejected (test_fixture_backup.FixtureBackupTests.test_source_binding_change_rejected) ... ok
-test_two_immutable_versions (test_fixture_backup.FixtureBackupTests.test_two_immutable_versions) ... ok
-test_altered_step03_source_hash_rejected 
-(test_gate_e_runner.GateERunnerFixtureTests.test_altered_step03_source_hash_rejected) ... ERROR
-test_backup_destination_versions_and_capacity 
-(test_gate_e_runner.GateERunnerFixtureTests.test_backup_destination_versions_and_capacity) ... FAIL
-test_corrupt_checkpoint_rejected_on_restart 
-(test_gate_e_runner.GateERunnerFixtureTests.test_corrupt_checkpoint_rejected_on_restart) ... ok
-test_frozen_schedule_and_unconditional_execution_guard 
-(test_gate_e_runner.GateERunnerFixtureTests.test_frozen_schedule_and_unconditional_execution_guard) ... ERROR
-test_manual_checkpoint_backup_is_write_once_and_verified 
-(test_gate_e_runner.GateERunnerFixtureTests.test_manual_checkpoint_backup_is_write_once_and_verified) ... ok
-test_manual_fixture_dispatch_budget_pair_graph_modes_and_restart 
-(test_gate_e_runner.GateERunnerFixtureTests.test_manual_fixture_dispatch_budget_pair_graph_modes_and_restart) ... ok
-test_missing_independent_review_fails_closed 
-(test_gate_e_runner.GateERunnerFixtureTests.test_missing_independent_review_fails_closed) ... ok
-test_duplicate_id_and_overwrite_rejected 
-(test_gate_p_archive.GatePArchiveFixtureTests.test_duplicate_id_and_overwrite_rejected) ... ok
-test_interrupted_temp_write_never_looks_complete 
-(test_gate_p_archive.GatePArchiveFixtureTests.test_interrupted_temp_write_never_looks_complete) ... ok
-test_missing_record_and_corrupt_checksum_rejected 
-(test_gate_p_archive.GatePArchiveFixtureTests.test_missing_record_and_corrupt_checksum_rejected) ... ok
-test_partial_restart_and_completion_are_explicit 
-(test_gate_p_archive.GatePArchiveFixtureTests.test_partial_restart_and_completion_are_explicit) ... ok
-test_seed_change_and_failed_draw_replacement_rejected 
-(test_gate_p_archive.GatePArchiveFixtureTests.test_seed_change_and_failed_draw_replacement_rejected) ... ok
-test_corruption_seed_change_and_failed_chunk_preserved 
-(test_gate_p_chunk_archive.StudyChunkArchiveFixtureTests.test_corruption_seed_change_and_failed_chunk_preserved) ... ok
-test_frozen_checkpoint_plan_has_no_research_data 
-(test_gate_p_chunk_archive.StudyChunkArchiveFixtureTests.test_frozen_checkpoint_plan_has_no_research_data) ... ok
-test_partial_restart_complete_and_no_overwrite 
-(test_gate_p_chunk_archive.StudyChunkArchiveFixtureTests.test_partial_restart_complete_and_no_overwrite) ... ok
-test_independent_graph_checker_rejects_cycle 
-(test_gate_p_preflight.GatePPreflightFixtureTests.test_independent_graph_checker_rejects_cycle) ... ok
-test_toy_graph_record_serialization_and_replay 
-(test_gate_p_preflight.GatePPreflightFixtureTests.test_toy_graph_record_serialization_and_replay) ... ok
-test_fixture_scalar_archive_cannot_be_promoted_to_analysis (test_preexecution_analysis_archive.AnalysisArchiveFixtureTe
-sts.test_fixture_scalar_archive_cannot_be_promoted_to_analysis) ... ok
-test_incomplete_or_invalid_ledger_fails_closed 
-(test_preexecution_analysis_archive.AnalysisArchiveFixtureTests.test_incomplete_or_invalid_ledger_fails_closed) ... ok
-test_unexecuted_study_cannot_store_analysis 
-(test_preexecution_analysis_archive.AnalysisArchiveFixtureTests.test_unexecuted_study_cannot_store_analysis) ... ok
-test_complete_vector_restart_and_immutable_checkpoint (test_preexecution_outcome_archive.FrozenOutcomeArchiveFixtureTes
-ts.test_complete_vector_restart_and_immutable_checkpoint) ... ok
-test_corrupt_checksum_and_semantically_invalid_rehash_rejected (test_preexecution_outcome_archive.FrozenOutcomeArchiveF
-ixtureTests.test_corrupt_checksum_and_semantically_invalid_rehash_rejected) ... ok
-test_cross_budget_learner_pairing_and_run_binding 
-(test_preexecution_outcome_archive.FrozenOutcomeArchiveFixtureTests.test_cross_budget_learner_pairing_and_run_binding) 
-... ok
-test_failed_checkpoint_retained_and_not_replaced 
-(test_preexecution_outcome_archive.FrozenOutcomeArchiveFixtureTests.test_failed_checkpoint_retained_and_not_replaced) 
-... ok
-test_frozen_mismatch_graph_draw_binding 
-(test_preexecution_outcome_archive.FrozenOutcomeArchiveFixtureTests.test_frozen_mismatch_graph_draw_binding) ... ok
-test_incomplete_duplicate_and_asymmetric_policy_vector (test_preexecution_outcome_archive.FrozenOutcomeArchiveFixtureTe
-sts.test_incomplete_duplicate_and_asymmetric_policy_vector) ... ok
-test_interrupted_temp_file_and_missing_committed_checkpoint (test_preexecution_outcome_archive.FrozenOutcomeArchiveFixt
-ureTests.test_interrupted_temp_file_and_missing_committed_checkpoint) ... ok
-test_invalid_primary_and_valid_empty_baseline 
-(test_preexecution_outcome_archive.FrozenOutcomeArchiveFixtureTests.test_invalid_primary_and_valid_empty_baseline) ... 
-ok
-test_mismatch_graph_identity_rejected_on_restart 
-(test_preexecution_outcome_archive.FrozenOutcomeArchiveFixtureTests.test_mismatch_graph_identity_rejected_on_restart) 
-... ok
-test_wrong_cell_graph_replication_and_factor 
-(test_preexecution_outcome_archive.FrozenOutcomeArchiveFixtureTests.test_wrong_cell_graph_replication_and_factor) ... 
-ok
-test_wrong_learner_provenance_and_budget_record_rejected (test_preexecution_outcome_archive.FrozenOutcomeArchiveFixture
-Tests.test_wrong_learner_provenance_and_budget_record_rejected) ... ok
-test_cell_sampling_adapter_uses_frozen_factors_on_toy_input 
-(test_preexecution_producer.ProducerFixtureTests.test_cell_sampling_adapter_uses_frozen_factors_on_toy_input) ... ok
-test_environment_graph_never_enters_policy_view 
-(test_preexecution_producer.ProducerFixtureTests.test_environment_graph_never_enters_policy_view) ... ok
-test_fixed_inputs_policy_truth_separation_and_budget_pair 
-(test_preexecution_producer.ProducerFixtureTests.test_fixed_inputs_policy_truth_separation_and_budget_pair) ... ok
-test_generator_known_answers_and_rng_domain_keys 
-(test_preexecution_producer.ProducerFixtureTests.test_generator_known_answers_and_rng_domain_keys) ... ok
-test_incomplete_duplicate_corrupt_and_failed_restart 
-(test_preexecution_producer.ProducerFixtureTests.test_incomplete_duplicate_corrupt_and_failed_restart) ... ok
-test_nontrivial_frozen_generator_coefficients_and_replication_domains (test_preexecution_producer.ProducerFixtureTests.
-test_nontrivial_frozen_generator_coefficients_and_replication_domains) ... ok
-test_complete_vectors_two_budgets_restart_and_empty_baseline (test_preexecution_vector_adapter.VectorAdapterFixtureTest
-s.test_complete_vectors_two_budgets_restart_and_empty_baseline) ... ok
-test_corrupt_trace_checksum_and_interrupted_write 
-(test_preexecution_vector_adapter.VectorAdapterFixtureTests.test_corrupt_trace_checksum_and_interrupted_write) ... ok
-test_detailed_trace_adversarial_readback 
-(test_preexecution_vector_adapter.VectorAdapterFixtureTests.test_detailed_trace_adversarial_readback) ... ok
-test_graph_aware_transitive_order_and_estimator_count_rejected (test_preexecution_vector_adapter.VectorAdapterFixtureTe
-sts.test_graph_aware_transitive_order_and_estimator_count_rejected) ... ok
-test_original_outside_and_extra_path_counterexamples_rejected (test_preexecution_vector_adapter.VectorAdapterFixtureTes
-ts.test_original_outside_and_extra_path_counterexamples_rejected) ... ok
-test_parameter_scope_valid_pair_and_distinct_learner_rates (test_preexecution_vector_adapter.VectorAdapterFixtureTests.
-test_parameter_scope_valid_pair_and_distinct_learner_rates) ... ok
-test_production_empty_baseline_and_failed_checkpoint_retained (test_preexecution_vector_adapter.VectorAdapterFixtureTes
-ts.test_production_empty_baseline_and_failed_checkpoint_retained) ... ok
-test_production_requires_full_domain_and_atomic_detailed_trace (test_preexecution_vector_adapter.VectorAdapterFixtureTe
-sts.test_production_requires_full_domain_and_atomic_detailed_trace) ... ok
-test_rejects_cross_budget_different_observations 
-(test_preexecution_vector_adapter.VectorAdapterFixtureTests.test_rejects_cross_budget_different_observations) ... ok
-test_rejects_mismatched_policy_baseline_and_prefix 
-(test_preexecution_vector_adapter.VectorAdapterFixtureTests.test_rejects_mismatched_policy_baseline_and_prefix) ... ok
-test_rejects_wrong_graph_type_or_identity 
-(test_preexecution_vector_adapter.VectorAdapterFixtureTests.test_rejects_wrong_graph_type_or_identity) ... ok
-test_s01_03_six_observations_required_on_save_and_readback (test_preexecution_vector_adapter.VectorAdapterFixtureTests.
-test_s01_03_six_observations_required_on_save_and_readback) ... ok
-test_s01_04_named_policy_order_and_seeded_random_replay 
-(test_preexecution_vector_adapter.VectorAdapterFixtureTests.test_s01_04_named_policy_order_and_seeded_random_replay) 
-... ok
-test_s01_05_a0_unstudied_change_rejected_and_valid_change_accepted (test_preexecution_vector_adapter.VectorAdapterFixtu
-reTests.test_s01_05_a0_unstudied_change_rejected_and_valid_change_accepted) ... ok
-test_s01_05_b_c_frozen_transition_replay_and_rehashed_tamper (test_preexecution_vector_adapter.VectorAdapterFixtureTest
-s.test_s01_05_b_c_frozen_transition_replay_and_rehashed_tamper) ... ok
-test_s01_06_cross_budget_learnability_identity 
-(test_preexecution_vector_adapter.VectorAdapterFixtureTests.test_s01_06_cross_budget_learnability_identity) ... ok
-test_s01_06_cross_budget_parameter_identity 
-(test_preexecution_vector_adapter.VectorAdapterFixtureTests.test_s01_06_cross_budget_parameter_identity) ... ok
-test_s01_06_rehashed_partner_rejected_after_restart 
-(test_preexecution_vector_adapter.VectorAdapterFixtureTests.test_s01_06_rehashed_partner_rejected_after_restart) ... ok
-test_s01_07_rehashed_replication_tamper_rejected_after_restart (test_preexecution_vector_adapter.VectorAdapterFixtureTe
-sts.test_s01_07_rehashed_replication_tamper_rejected_after_restart) ... ok
-test_s01_07_replication_shared_learnability 
-(test_preexecution_vector_adapter.VectorAdapterFixtureTests.test_s01_07_replication_shared_learnability) ... ok
-test_both_complete_versions_are_required_and_verified 
-(test_production_orchestration.PO01CompletionContractTests.test_both_complete_versions_are_required_and_verified) ... 
-ok
-test_corrupt_receipt_and_checkpoint_rejected 
-(test_production_orchestration.PO01CompletionContractTests.test_corrupt_receipt_and_checkpoint_rejected) ... ok
-test_failed_second_completion_copy_then_restart_without_recomputation (test_production_orchestration.PO01CompletionCont
-ractTests.test_failed_second_completion_copy_then_restart_without_recomputation) ... ok
-test_local_complete_without_either_backup_marker_is_not_handoff (test_production_orchestration.PO01CompletionContractTe
-sts.test_local_complete_without_either_backup_marker_is_not_handoff) ... ok
-test_missing_v1_or_v2_completion_marker_is_rejected 
-(test_production_orchestration.PO01CompletionContractTests.test_missing_v1_or_v2_completion_marker_is_rejected) ... ok
-test_committed_checkpoint_backup_failure_recovers_without_recalculation (test_production_orchestration.ProductionOrches
-trationFixtureTests.test_committed_checkpoint_backup_failure_recovers_without_recalculation) ... ok
-test_corrupt_backup_and_failed_producer_fail_closed (test_production_orchestration.ProductionOrchestrationFixtureTests.
-test_corrupt_backup_and_failed_producer_fail_closed) ... ok
-test_interrupted_staging_and_cross_budget_input_mismatch (test_production_orchestration.ProductionOrchestrationFixtureT
-ests.test_interrupted_staging_and_cross_budget_input_mismatch) ... ok
-test_multi_checkpoint_pair_restart_and_two_research_versions (test_production_orchestration.ProductionOrchestrationFixt
-ureTests.test_multi_checkpoint_pair_restart_and_two_research_versions) ... ok
-
-======================================================================
-ERROR: test_altered_step03_source_hash_rejected 
-(test_gate_e_runner.GateERunnerFixtureTests.test_altered_step03_source_hash_rejected)
-----------------------------------------------------------------------
-Traceback (most recent call last):
-  File "<local-path>", line 49, in 
-test_altered_step03_source_hash_rejected
-    runner.verify_reviewed_sources()
-  File "<local-path>", line 128, in verify_reviewed_sources
-    scientific = source_checks()
-                 ^^^^^^^^^^^^^^^
-  File "<local-path>", line 50, in source_checks
-    if sha(reviewed_zip) != ZIP_SHA:
-       ^^^^^^^^^^^^^^^^^
-  File "<local-path>", line 42, in sha
-    return hashlib.sha256(path.read_bytes()).hexdigest()
-                          ^^^^^^^^^^^^^^^^^
-  File "<local-path>", line 1019, in read_bytes
-    with self.open(mode='rb') as f:
-         ^^^^^^^^^^^^^^^^^^^^
-  File "<local-path>", line 1013, in open
-    return io.open(self, mode, buffering, encoding, errors, newline)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-FileNotFoundError: [Errno 2] No such file or directory: 
-'<local-path>'
-
-======================================================================
-ERROR: test_frozen_schedule_and_unconditional_execution_guard 
-(test_gate_e_runner.GateERunnerFixtureTests.test_frozen_schedule_and_unconditional_execution_guard)
-----------------------------------------------------------------------
-Traceback (most recent call last):
-  File "<local-path>", line 26, in 
-test_frozen_schedule_and_unconditional_execution_guard
-    runner.run_production()
-  File "<local-path>", line 317, in run_production
-    raise GateEPreparationError("archive parent is required")
-simulation_v2.gate_e_runner.GateEPreparationError: archive parent is required
-
-======================================================================
-FAIL: test_backup_destination_versions_and_capacity 
-(test_gate_e_runner.GateERunnerFixtureTests.test_backup_destination_versions_and_capacity)
-----------------------------------------------------------------------
-simulation_v2.gate_e_runner.GateEPreparationError: insufficient archive or backup disk capacity
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "<local-path>", line 62, in 
-test_backup_destination_versions_and_capacity
-    with self.assertRaisesRegex(runner.GateEPreparationError, "fewer than two"):
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AssertionError: "fewer than two" does not match "insufficient archive or backup disk capacity"
-
-----------------------------------------------------------------------
-Ran 112 tests in 188.556s
-
-FAILED (failures=1, errors=2)
+# python -B -m unittest discover -s simulation_v2/tests -v  (23 November 2026; Windows 10, Python 3.12.10, NumPy 2.4.6, SciPy 1.18.0)
+test_graph_chain_diamond_disconnected_and_cycle (test_fixture.GraphPolicyFixtureTests.test_graph_chain_diamond_disconnected_and_cycle) ... ok
+test_graph_policies_respect_transitive_weak_ancestors (test_fixture.GraphPolicyFixtureTests.test_graph_policies_respect_transitive_weak_ancestors) ... ok
+test_graph_policy_invariant_for_all_toy_weak_subsets (test_fixture.GraphPolicyFixtureTests.test_graph_policy_invariant_for_all_toy_weak_subsets) ... ok
+test_policies_scores_membership_ties_and_budget (test_fixture.GraphPolicyFixtureTests.test_policies_scores_membership_ties_and_budget) ... ok
+test_reverse_undo_rejected (test_fixture.GraphPolicyFixtureTests.test_reverse_undo_rejected) ... ok
+test_six_edit_counts_on_five_node_fixtures (test_fixture.GraphPolicyFixtureTests.test_six_edit_counts_on_five_node_fixtures) ... ok
+test_toy_orchestration_and_execution_guard (test_fixture.GraphPolicyFixtureTests.test_toy_orchestration_and_execution_guard) ... ok
+test_toy_transform_and_duplicate_retention (test_fixture.GraphPolicyFixtureTests.test_toy_transform_and_duplicate_retention) ... ok
+test_bkt_known_answers_and_timing (test_fixture.MathFixtureTests.test_bkt_known_answers_and_timing) ... ok
+test_estimation_independent_concepts (test_fixture.MathFixtureTests.test_estimation_independent_concepts) ... ok
+test_fixture_generation_reproducible_and_domain_isolated (test_fixture.MathFixtureTests.test_fixture_generation_reproducible_and_domain_isolated) ... ok
+test_logistic_logit_and_extremes (test_fixture.MathFixtureTests.test_logistic_logit_and_extremes) ... ok
+test_outcome_empty_sets_and_diagnostics (test_fixture.MathFixtureTests.test_outcome_empty_sets_and_diagnostics) ... ok
+test_rng_domains_match_frozen_manifest_and_vectors (test_fixture.MathFixtureTests.test_rng_domains_match_frozen_manifest_and_vectors) ... ok
+test_transition_equations (test_fixture.MathFixtureTests.test_transition_equations) ... ok
+test_transition_noise_event_pairing (test_fixture.MathFixtureTests.test_transition_noise_event_pairing) ... ok
+test_all_exploratory_classes_on_toy_rows (test_fixture.StatisticsFixtureTests.test_all_exploratory_classes_on_toy_rows) ... ok
+test_atomic_archive_and_checksum (test_fixture.StatisticsFixtureTests.test_atomic_archive_and_checksum) ... ok
+test_complete_h01_h16_fixture_family (test_fixture.StatisticsFixtureTests.test_complete_h01_h16_fixture_family) ... ok
+test_confirmatory_and_exploratory_reuse_same_fixture_resampling (test_fixture.StatisticsFixtureTests.test_confirmatory_and_exploratory_reuse_same_fixture_resampling) ... ok
+test_confirmatory_rejects_cross_budget_learner_misalignment (test_fixture.StatisticsFixtureTests.test_confirmatory_rejects_cross_budget_learner_misalignment) ... ok
+test_confirmatory_rejects_wrong_cell_identity_and_factors (test_fixture.StatisticsFixtureTests.test_confirmatory_rejects_wrong_cell_identity_and_factors) ... ok
+test_exploratory_difference_pairing (test_fixture.StatisticsFixtureTests.test_exploratory_difference_pairing) ... ok
+test_four_replications_per_selected_graph_are_archived (test_fixture.StatisticsFixtureTests.test_four_replications_per_selected_graph_are_archived) ... ok
+test_gv07_positive_true_weak_missing_is_condition_failure (test_fixture.StatisticsFixtureTests.test_gv07_positive_true_weak_missing_is_condition_failure) ... ok
+test_gv07_valid_empty_baseline_and_asymmetric_missingness (test_fixture.StatisticsFixtureTests.test_gv07_valid_empty_baseline_and_asymmetric_missingness) ... ok
+test_gv08_nonpaired_policy_row_fails_entire_condition (test_fixture.StatisticsFixtureTests.test_gv08_nonpaired_policy_row_fails_entire_condition) ... ok
+test_gv08_outcome_range_counters_and_boundaries (test_fixture.StatisticsFixtureTests.test_gv08_outcome_range_counters_and_boundaries) ... ok
+test_manifest_and_hypothesis_ledger (test_fixture.StatisticsFixtureTests.test_manifest_and_hypothesis_ledger) ... ok
+test_manifest_rejects_wrong_frozen_cell_even_with_same_counts (test_fixture.StatisticsFixtureTests.test_manifest_rejects_wrong_frozen_cell_even_with_same_counts) ... ok
+test_paired_aggregation_no_pseudoreplication (test_fixture.StatisticsFixtureTests.test_paired_aggregation_no_pseudoreplication) ... ok
+test_t_ci_bootstrap_and_holm (test_fixture.StatisticsFixtureTests.test_t_ci_bootstrap_and_holm) ... ok
+test_copy_failure_marks_partial_and_preserves_previous_backup (test_fixture_backup.FixtureBackupTests.test_copy_failure_marks_partial_and_preserves_previous_backup) ... ok
+test_corrupted_file_and_incorrect_checksum_rejected (test_fixture_backup.FixtureBackupTests.test_corrupted_file_and_incorrect_checksum_rejected) ... ok
+test_duplicate_backup_identifier_and_overwrite_rejected (test_fixture_backup.FixtureBackupTests.test_duplicate_backup_identifier_and_overwrite_rejected) ... ok
+test_incomplete_manifest_rejected (test_fixture_backup.FixtureBackupTests.test_incomplete_manifest_rejected) ... ok
+test_incorrect_manifest_checksum_rejected (test_fixture_backup.FixtureBackupTests.test_incorrect_manifest_checksum_rejected) ... ok
+test_interrupted_backup_retained_and_valid_version_unchanged (test_fixture_backup.FixtureBackupTests.test_interrupted_backup_retained_and_valid_version_unchanged) ... ok
+test_invalid_restore_destination_rejected (test_fixture_backup.FixtureBackupTests.test_invalid_restore_destination_rejected) ... ok
+test_missing_completion_marker_rejected (test_fixture_backup.FixtureBackupTests.test_missing_completion_marker_rejected) ... ok
+test_missing_file_rejected (test_fixture_backup.FixtureBackupTests.test_missing_file_rejected) ... ok
+test_partial_restore_and_duplicate_restore_rejected (test_fixture_backup.FixtureBackupTests.test_partial_restore_and_duplicate_restore_rejected) ... ok
+test_restore_failure_marks_partial_without_completion (test_fixture_backup.FixtureBackupTests.test_restore_failure_marks_partial_without_completion) ... ok
+test_roundtrip_and_restart (test_fixture_backup.FixtureBackupTests.test_roundtrip_and_restart) ... ok
+test_source_binding_change_rejected (test_fixture_backup.FixtureBackupTests.test_source_binding_change_rejected) ... ok
+test_two_immutable_versions (test_fixture_backup.FixtureBackupTests.test_two_immutable_versions) ... ok
+test_altered_step03_source_hash_rejected (test_gate_e_runner.GateERunnerFixtureTests.test_altered_step03_source_hash_rejected) ... ok
+test_backup_destination_versions_and_capacity (test_gate_e_runner.GateERunnerFixtureTests.test_backup_destination_versions_and_capacity) ... ok
+test_corrupt_checkpoint_rejected_on_restart (test_gate_e_runner.GateERunnerFixtureTests.test_corrupt_checkpoint_rejected_on_restart) ... ok
+test_frozen_schedule_and_unconditional_execution_guard (test_gate_e_runner.GateERunnerFixtureTests.test_frozen_schedule_and_unconditional_execution_guard) ... ok
+test_manual_checkpoint_backup_is_write_once_and_verified (test_gate_e_runner.GateERunnerFixtureTests.test_manual_checkpoint_backup_is_write_once_and_verified) ... ok
+test_manual_fixture_dispatch_budget_pair_graph_modes_and_restart (test_gate_e_runner.GateERunnerFixtureTests.test_manual_fixture_dispatch_budget_pair_graph_modes_and_restart) ... ok
+test_missing_independent_review_fails_closed (test_gate_e_runner.GateERunnerFixtureTests.test_missing_independent_review_fails_closed) ... ok
+test_duplicate_id_and_overwrite_rejected (test_gate_p_archive.GatePArchiveFixtureTests.test_duplicate_id_and_overwrite_rejected) ... ok
+test_interrupted_temp_write_never_looks_complete (test_gate_p_archive.GatePArchiveFixtureTests.test_interrupted_temp_write_never_looks_complete) ... ok
+test_missing_record_and_corrupt_checksum_rejected (test_gate_p_archive.GatePArchiveFixtureTests.test_missing_record_and_corrupt_checksum_rejected) ... ok
+test_partial_restart_and_completion_are_explicit (test_gate_p_archive.GatePArchiveFixtureTests.test_partial_restart_and_completion_are_explicit) ... ok
+test_seed_change_and_failed_draw_replacement_rejected (test_gate_p_archive.GatePArchiveFixtureTests.test_seed_change_and_failed_draw_replacement_rejected) ... ok
+test_corruption_seed_change_and_failed_chunk_preserved (test_gate_p_chunk_archive.StudyChunkArchiveFixtureTests.test_corruption_seed_change_and_failed_chunk_preserved) ... ok
+test_frozen_checkpoint_plan_has_no_research_data (test_gate_p_chunk_archive.StudyChunkArchiveFixtureTests.test_frozen_checkpoint_plan_has_no_research_data) ... ok
+test_partial_restart_complete_and_no_overwrite (test_gate_p_chunk_archive.StudyChunkArchiveFixtureTests.test_partial_restart_complete_and_no_overwrite) ... ok
+test_independent_graph_checker_rejects_cycle (test_gate_p_preflight.GatePPreflightFixtureTests.test_independent_graph_checker_rejects_cycle) ... ok
+test_toy_graph_record_serialization_and_replay (test_gate_p_preflight.GatePPreflightFixtureTests.test_toy_graph_record_serialization_and_replay) ... ok
+test_fixture_scalar_archive_cannot_be_promoted_to_analysis (test_preexecution_analysis_archive.AnalysisArchiveFixtureTests.test_fixture_scalar_archive_cannot_be_promoted_to_analysis) ... ok
+test_incomplete_or_invalid_ledger_fails_closed (test_preexecution_analysis_archive.AnalysisArchiveFixtureTests.test_incomplete_or_invalid_ledger_fails_closed) ... ok
+test_unexecuted_study_cannot_store_analysis (test_preexecution_analysis_archive.AnalysisArchiveFixtureTests.test_unexecuted_study_cannot_store_analysis) ... ok
+test_complete_vector_restart_and_immutable_checkpoint (test_preexecution_outcome_archive.FrozenOutcomeArchiveFixtureTests.test_complete_vector_restart_and_immutable_checkpoint) ... ok
+test_corrupt_checksum_and_semantically_invalid_rehash_rejected (test_preexecution_outcome_archive.FrozenOutcomeArchiveFixtureTests.test_corrupt_checksum_and_semantically_invalid_rehash_rejected) ... ok
+test_cross_budget_learner_pairing_and_run_binding (test_preexecution_outcome_archive.FrozenOutcomeArchiveFixtureTests.test_cross_budget_learner_pairing_and_run_binding) ... ok
+test_failed_checkpoint_retained_and_not_replaced (test_preexecution_outcome_archive.FrozenOutcomeArchiveFixtureTests.test_failed_checkpoint_retained_and_not_replaced) ... ok
+test_frozen_mismatch_graph_draw_binding (test_preexecution_outcome_archive.FrozenOutcomeArchiveFixtureTests.test_frozen_mismatch_graph_draw_binding) ... ok
+test_incomplete_duplicate_and_asymmetric_policy_vector (test_preexecution_outcome_archive.FrozenOutcomeArchiveFixtureTests.test_incomplete_duplicate_and_asymmetric_policy_vector) ... ok
+test_interrupted_temp_file_and_missing_committed_checkpoint (test_preexecution_outcome_archive.FrozenOutcomeArchiveFixtureTests.test_interrupted_temp_file_and_missing_committed_checkpoint) ... ok
+test_invalid_primary_and_valid_empty_baseline (test_preexecution_outcome_archive.FrozenOutcomeArchiveFixtureTests.test_invalid_primary_and_valid_empty_baseline) ... ok
+test_mismatch_graph_identity_rejected_on_restart (test_preexecution_outcome_archive.FrozenOutcomeArchiveFixtureTests.test_mismatch_graph_identity_rejected_on_restart) ... ok
+test_wrong_cell_graph_replication_and_factor (test_preexecution_outcome_archive.FrozenOutcomeArchiveFixtureTests.test_wrong_cell_graph_replication_and_factor) ... ok
+test_wrong_learner_provenance_and_budget_record_rejected (test_preexecution_outcome_archive.FrozenOutcomeArchiveFixtureTests.test_wrong_learner_provenance_and_budget_record_rejected) ... ok
+test_cell_sampling_adapter_uses_frozen_factors_on_toy_input (test_preexecution_producer.ProducerFixtureTests.test_cell_sampling_adapter_uses_frozen_factors_on_toy_input) ... ok
+test_environment_graph_never_enters_policy_view (test_preexecution_producer.ProducerFixtureTests.test_environment_graph_never_enters_policy_view) ... ok
+test_fixed_inputs_policy_truth_separation_and_budget_pair (test_preexecution_producer.ProducerFixtureTests.test_fixed_inputs_policy_truth_separation_and_budget_pair) ... ok
+test_generator_known_answers_and_rng_domain_keys (test_preexecution_producer.ProducerFixtureTests.test_generator_known_answers_and_rng_domain_keys) ... ok
+test_incomplete_duplicate_corrupt_and_failed_restart (test_preexecution_producer.ProducerFixtureTests.test_incomplete_duplicate_corrupt_and_failed_restart) ... ok
+test_nontrivial_frozen_generator_coefficients_and_replication_domains (test_preexecution_producer.ProducerFixtureTests.test_nontrivial_frozen_generator_coefficients_and_replication_domains) ... ok
+test_complete_vectors_two_budgets_restart_and_empty_baseline (test_preexecution_vector_adapter.VectorAdapterFixtureTests.test_complete_vectors_two_budgets_restart_and_empty_baseline) ... ok
+test_corrupt_trace_checksum_and_interrupted_write (test_preexecution_vector_adapter.VectorAdapterFixtureTests.test_corrupt_trace_checksum_and_interrupted_write) ... ok
+test_detailed_trace_adversarial_readback (test_preexecution_vector_adapter.VectorAdapterFixtureTests.test_detailed_trace_adversarial_readback) ... ok
+test_graph_aware_transitive_order_and_estimator_count_rejected (test_preexecution_vector_adapter.VectorAdapterFixtureTests.test_graph_aware_transitive_order_and_estimator_count_rejected) ... ok
+test_original_outside_and_extra_path_counterexamples_rejected (test_preexecution_vector_adapter.VectorAdapterFixtureTests.test_original_outside_and_extra_path_counterexamples_rejected) ... ok
+test_parameter_scope_valid_pair_and_distinct_learner_rates (test_preexecution_vector_adapter.VectorAdapterFixtureTests.test_parameter_scope_valid_pair_and_distinct_learner_rates) ... ok
+test_production_empty_baseline_and_failed_checkpoint_retained (test_preexecution_vector_adapter.VectorAdapterFixtureTests.test_production_empty_baseline_and_failed_checkpoint_retained) ... ok
+test_production_requires_full_domain_and_atomic_detailed_trace (test_preexecution_vector_adapter.VectorAdapterFixtureTests.test_production_requires_full_domain_and_atomic_detailed_trace) ... ok
+test_rejects_cross_budget_different_observations (test_preexecution_vector_adapter.VectorAdapterFixtureTests.test_rejects_cross_budget_different_observations) ... ok
+test_rejects_mismatched_policy_baseline_and_prefix (test_preexecution_vector_adapter.VectorAdapterFixtureTests.test_rejects_mismatched_policy_baseline_and_prefix) ... ok
+test_rejects_wrong_graph_type_or_identity (test_preexecution_vector_adapter.VectorAdapterFixtureTests.test_rejects_wrong_graph_type_or_identity) ... ok
+test_s01_03_six_observations_required_on_save_and_readback (test_preexecution_vector_adapter.VectorAdapterFixtureTests.test_s01_03_six_observations_required_on_save_and_readback) ... ok
+test_s01_04_named_policy_order_and_seeded_random_replay (test_preexecution_vector_adapter.VectorAdapterFixtureTests.test_s01_04_named_policy_order_and_seeded_random_replay) ... ok
+test_s01_05_a0_unstudied_change_rejected_and_valid_change_accepted (test_preexecution_vector_adapter.VectorAdapterFixtureTests.test_s01_05_a0_unstudied_change_rejected_and_valid_change_accepted) ... ok
+test_s01_05_b_c_frozen_transition_replay_and_rehashed_tamper (test_preexecution_vector_adapter.VectorAdapterFixtureTests.test_s01_05_b_c_frozen_transition_replay_and_rehashed_tamper) ... ok
+test_s01_06_cross_budget_learnability_identity (test_preexecution_vector_adapter.VectorAdapterFixtureTests.test_s01_06_cross_budget_learnability_identity) ... ok
+test_s01_06_cross_budget_parameter_identity (test_preexecution_vector_adapter.VectorAdapterFixtureTests.test_s01_06_cross_budget_parameter_identity) ... ok
+test_s01_06_rehashed_partner_rejected_after_restart (test_preexecution_vector_adapter.VectorAdapterFixtureTests.test_s01_06_rehashed_partner_rejected_after_restart) ... ok
+test_s01_07_rehashed_replication_tamper_rejected_after_restart (test_preexecution_vector_adapter.VectorAdapterFixtureTests.test_s01_07_rehashed_replication_tamper_rejected_after_restart) ... ok
+test_s01_07_replication_shared_learnability (test_preexecution_vector_adapter.VectorAdapterFixtureTests.test_s01_07_replication_shared_learnability) ... ok
+test_both_complete_versions_are_required_and_verified (test_production_orchestration.PO01CompletionContractTests.test_both_complete_versions_are_required_and_verified) ... ok
+test_corrupt_receipt_and_checkpoint_rejected (test_production_orchestration.PO01CompletionContractTests.test_corrupt_receipt_and_checkpoint_rejected) ... ok
+test_failed_second_completion_copy_then_restart_without_recomputation (test_production_orchestration.PO01CompletionContractTests.test_failed_second_completion_copy_then_restart_without_recomputation) ... ok
+test_local_complete_without_either_backup_marker_is_not_handoff (test_production_orchestration.PO01CompletionContractTests.test_local_complete_without_either_backup_marker_is_not_handoff) ... ok
+test_missing_v1_or_v2_completion_marker_is_rejected (test_production_orchestration.PO01CompletionContractTests.test_missing_v1_or_v2_completion_marker_is_rejected) ... ok
+test_committed_checkpoint_backup_failure_recovers_without_recalculation (test_production_orchestration.ProductionOrchestrationFixtureTests.test_committed_checkpoint_backup_failure_recovers_without_recalculation) ... ok
+test_corrupt_backup_and_failed_producer_fail_closed (test_production_orchestration.ProductionOrchestrationFixtureTests.test_corrupt_backup_and_failed_producer_fail_closed) ... ok
+test_interrupted_staging_and_cross_budget_input_mismatch (test_production_orchestration.ProductionOrchestrationFixtureTests.test_interrupted_staging_and_cross_budget_input_mismatch) ... ok
+test_multi_checkpoint_pair_restart_and_two_research_versions (test_production_orchestration.ProductionOrchestrationFixtureTests.test_multi_checkpoint_pair_restart_and_two_research_versions) ... ok
+
+----------------------------------------------------------------------
+Ran 112 tests in 227.029s
+
+OK

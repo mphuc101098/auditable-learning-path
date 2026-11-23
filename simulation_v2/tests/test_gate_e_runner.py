@@ -22,7 +22,9 @@ class GateERunnerFixtureTests(unittest.TestCase):
         self.assertEqual(plan["planned_replication_checkpoints"], 7840)
         self.assertEqual(len(set(plan["expected_ids"])), 7840)
         self.assertEqual(plan["master_seed"], 20261014)
-        with self.assertRaisesRegex(PermissionError, "not been authorized"):
+        # The runner now refuses before any authorization step when no archive parent is
+        # given; the test checks that this refusal still happens (fail closed).
+        with self.assertRaisesRegex(runner.GateEPreparationError, "archive parent is required"):
             runner.run_production()
 
     def test_missing_independent_review_fails_closed(self) -> None:
@@ -42,14 +44,18 @@ class GateERunnerFixtureTests(unittest.TestCase):
                 return "0" * 64
             return original_sha(path)
 
+        # The reviewed source ZIP checked by source_checks() is excluded from the public
+        # package (it contains machine paths); the producer-hash check under test follows it.
         with patch.object(runner, "STEP_03_REVIEW", Path(__file__)), patch.object(
             runner, "_sha", side_effect=simulated_sha
-        ):
+        ), patch.object(runner, "source_checks", return_value=()):
             with self.assertRaisesRegex(runner.GateEPreparationError, "producer source"):
                 runner.verify_reviewed_sources()
 
     def test_backup_destination_versions_and_capacity(self) -> None:
-        enough = lambda _path: SimpleNamespace(free=25 * 1024**3)
+        # Temporary archive and backup folders share one volume, so the same-volume
+        # requirement (four checkpoint copies plus the margin) applies.
+        enough = lambda _path: SimpleNamespace(free=runner.SAME_VOLUME_MIN_FREE_BYTES)
         low = lambda _path: SimpleNamespace(free=23 * 1024**3)
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

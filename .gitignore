@@ -1,3 +1,5 @@
 __pycache__/
 *.pyc
 .venv/
+# ASSISTments-derived data must not be redistributed (see rq1/README.md)
+research_plan/assistments/derived/
