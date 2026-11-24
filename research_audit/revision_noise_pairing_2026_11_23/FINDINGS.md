@@ -36,5 +36,5 @@ Validation deviation from the protocol text: the ORIGINAL key was checked by `ru
 - The twelve exploratory effects change by less than 0.000004.
 
 Interpretation: comparisons with differences well above about 0.0002 keep their direction. Smaller
-per-condition differences, and the Holm decisions for H11, H13 and H15, depend on how the transition
-noise is paired across policies.
+per-condition differences, the Holm decisions for H11 and H13, and the sign of H15 depend on how the
+transition noise is paired across policies.
