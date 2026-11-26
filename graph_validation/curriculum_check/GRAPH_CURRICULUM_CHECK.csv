@@ -1,0 +1,30 @@
+﻿edge,parent,child,mdn_parent,mdn_child,mdn,jsinfo_parent,jsinfo_child,jsinfo
+P001,C01 HTML document structure,C02 Semantic elements,Basic HTML syntax,Structuring documents,follows,,,not in scope
+P002,C01 HTML document structure,C03 Forms & input types,Basic HTML syntax,Forms and buttons,follows,,,not in scope
+P003,C01 HTML document structure,C05 Metadata & SEO basics,Basic HTML syntax,Web page metadata,follows,,,not in scope
+P004,C01 HTML document structure,C06 HTML validation,Basic HTML syntax,Debugging HTML,follows,,,not in scope
+P005,C02 Semantic elements,C04 Accessibility basics,Structuring documents,Table accessibility,follows,,,not in scope
+P006,C03 Forms & input types,C04 Accessibility basics,Forms and buttons,Table accessibility,against,,,not in scope
+P007,C07 Box model,C08 Display & positioning,Box model,Positioning,follows,,,not in scope
+P008,C07 Box model,C09 Flexbox,Box model,Flexbox,follows,,,not in scope
+P009,C07 Box model,C10 Grid layout,Box model,CSS grid layout,follows,,,not in scope
+P010,C07 Box model,C13 CSS units & sizing,Box model,Values and units,follows,,,not in scope
+P011,C08 Display & positioning,C09 Flexbox,Positioning,Flexbox,follows,,,not in scope
+P012,C08 Display & positioning,C10 Grid layout,Positioning,CSS grid layout,follows,,,not in scope
+P013,C09 Flexbox,C11 Responsive design,Flexbox,Responsive web design,follows,,,not in scope
+P014,C10 Grid layout,C11 Responsive design,CSS grid layout,Responsive web design,follows,,,not in scope
+P017,C14 Variables & scope,C16 Control flow,Variables,Conditionals,follows,Variables,"Conditional branching: if, '?'",follows
+P018,C14 Variables & scope,C18 Arrays & objects,Variables,Arrays,follows,Variables,Objects,follows
+P019,C15 Data types & coercion,C16 Control flow,Numbers and operators,Conditionals,follows,Data types,"Conditional branching: if, '?'",follows
+P020,C16 Control flow,C17 Functions & closures,Conditionals,Functions,follows,"Conditional branching: if, '?'",Functions,follows
+P021,C16 Control flow,C19 Error handling,Conditionals,Debugging and error handling,follows,"Conditional branching: if, '?'","Error handling, ""try...catch""",follows
+P022,C17 Functions & closures,C20 Modular JavaScript,Functions,none,not covered,Functions,"Modules, introduction",follows
+P023,C18 Arrays & objects,C22 DOM manipulation,Arrays,DOM scripting,follows,Objects,Modifying the document,follows
+P024,C21 DOM tree & traversal,C22 DOM manipulation,DOM scripting,DOM scripting,same lesson,DOM tree,Modifying the document,follows
+P025,C22 DOM manipulation,C23 Events & propagation,DOM scripting,Events,against,Modifying the document,Introduction to browser events,follows
+P026,C22 DOM manipulation,C24 Browser APIs basics,DOM scripting,Client-side web APIs: Introduction,follows,Modifying the document,"Browser environment, specs",against
+P028,C25 Call stack & event loop,C26 Promises,Asynchronous JavaScript: Introduction,Using promises,follows,Event loop: microtasks and macrotasks,Promise,against
+P029,C17 Functions & closures,C25 Call stack & event loop,Functions,Asynchronous JavaScript: Introduction,follows,Functions,Event loop: microtasks and macrotasks,follows
+P030,C26 Promises,C27 async/await,Using promises,Using promises,same lesson,Promise,Async/await,follows
+P031,C27 async/await,C28 Fetch API,Using promises,Network requests,against,Async/await,,not covered
+P032,C19 Error handling,C28 Fetch API,Debugging and error handling,Network requests,against,"Error handling, ""try...catch""",,not covered

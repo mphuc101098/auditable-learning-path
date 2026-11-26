@@ -1,0 +1,780 @@
+{
+ "note": "Model prediction probabilities published without ASSISTments-derived content. Each file keeps the row index and the model probability columns; student, skill and order identifiers and observed responses are dropped. key_sha256 is a SHA-256 fingerprint of the dropped key columns in row order, so a user who regenerates the test set from ASSISTments can check the alignment before joining the observed responses. Language-model case files keep the case_id and the parsed probability; learner and skill fields and responses are dropped.",
+ "files": [
+  {
+   "file": "final_research/rq1/final_run/test_predictions_probabilities.csv.gz",
+   "source": "final_research/rq1/final_run/test_predictions.csv.gz",
+   "rows": 47921,
+   "kept": [
+    "row",
+    "global_prior",
+    "skill_prior",
+    "pfa_probability",
+    "bkt_probability"
+   ],
+   "dropped": [
+    "student_id",
+    "skill_id",
+    "interaction_order",
+    "actual"
+   ],
+   "key_columns_for_fingerprint": [
+    "student_id",
+    "skill_id",
+    "interaction_order"
+   ],
+   "key_sha256": "bda8077a7e9f037004d14da70293e20815cdb381ce05b8d7426fc2515855c622",
+   "output_sha256": "c077c1907d0f314ebba20ad637c6dd899969f9d0f323dee4dbcb8ebee7494060"
+  },
+  {
+   "file": "research_audit/revision_dkt_2026_11_16/test_predictions_probabilities.csv.gz",
+   "source": "research_audit/revision_dkt_2026_11_16/test_predictions.csv.gz",
+   "rows": 47921,
+   "kept": [
+    "row",
+    "bkt",
+    "dkt"
+   ],
+   "dropped": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order",
+    "correct"
+   ],
+   "key_columns_for_fingerprint": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order"
+   ],
+   "key_sha256": "35319b64c8e3af792ea7f2788d25c2840b125e1c6449ef62cd4784299188ddc9",
+   "output_sha256": "6088abeb835de6ca9f926f867a621e563008f1921584a85d6f4c7d23869a19fa"
+  },
+  {
+   "file": "research_audit/revision_dkt_2026_11_16/gpu_2/akt/akt_test_predictions_probabilities.csv.gz",
+   "source": "research_audit/revision_dkt_2026_11_16/gpu_2/akt/akt_test_predictions.csv.gz",
+   "rows": 47921,
+   "kept": [
+    "row",
+    "akt"
+   ],
+   "dropped": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order",
+    "correct"
+   ],
+   "key_columns_for_fingerprint": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order"
+   ],
+   "key_sha256": "35319b64c8e3af792ea7f2788d25c2840b125e1c6449ef62cd4784299188ddc9",
+   "output_sha256": "a3984c1bf01868e8dba3e13c4fc5249694fce3ea998d89e64ad945aa1de07006"
+  },
+  {
+   "file": "research_audit/revision_dkt_2026_11_16/seeds/akt_20260819/akt_test_predictions_probabilities.csv.gz",
+   "source": "research_audit/revision_dkt_2026_11_16/seeds/akt_20260819/akt_test_predictions.csv.gz",
+   "rows": 47921,
+   "kept": [
+    "row",
+    "akt"
+   ],
+   "dropped": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order",
+    "correct"
+   ],
+   "key_columns_for_fingerprint": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order"
+   ],
+   "key_sha256": "35319b64c8e3af792ea7f2788d25c2840b125e1c6449ef62cd4784299188ddc9",
+   "output_sha256": "9d3888415ba79a586f32e9869c9d0ae8ac78b51ebb64651d5363e5830e403d90"
+  },
+  {
+   "file": "research_audit/revision_dkt_2026_11_16/seeds/akt_20260820/akt_test_predictions_probabilities.csv.gz",
+   "source": "research_audit/revision_dkt_2026_11_16/seeds/akt_20260820/akt_test_predictions.csv.gz",
+   "rows": 47921,
+   "kept": [
+    "row",
+    "akt"
+   ],
+   "dropped": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order",
+    "correct"
+   ],
+   "key_columns_for_fingerprint": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order"
+   ],
+   "key_sha256": "35319b64c8e3af792ea7f2788d25c2840b125e1c6449ef62cd4784299188ddc9",
+   "output_sha256": "6b249edd19419d51e8289ef749aca637b5ec86b0f79ceaa8e82dfa30457ad019"
+  },
+  {
+   "file": "research_audit/revision_dkt_2026_11_16/seeds/akt_20260821/akt_test_predictions_probabilities.csv.gz",
+   "source": "research_audit/revision_dkt_2026_11_16/seeds/akt_20260821/akt_test_predictions.csv.gz",
+   "rows": 47921,
+   "kept": [
+    "row",
+    "akt"
+   ],
+   "dropped": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order",
+    "correct"
+   ],
+   "key_columns_for_fingerprint": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order"
+   ],
+   "key_sha256": "35319b64c8e3af792ea7f2788d25c2840b125e1c6449ef62cd4784299188ddc9",
+   "output_sha256": "3d14f3ab9045a31c896aa601bda99d170f6735acc83864a5768751e81a2e180c"
+  },
+  {
+   "file": "research_audit/revision_dkt_2026_11_16/seeds/akt_20260822/akt_test_predictions_probabilities.csv.gz",
+   "source": "research_audit/revision_dkt_2026_11_16/seeds/akt_20260822/akt_test_predictions.csv.gz",
+   "rows": 47921,
+   "kept": [
+    "row",
+    "akt"
+   ],
+   "dropped": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order",
+    "correct"
+   ],
+   "key_columns_for_fingerprint": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order"
+   ],
+   "key_sha256": "35319b64c8e3af792ea7f2788d25c2840b125e1c6449ef62cd4784299188ddc9",
+   "output_sha256": "6d7b9b8b6dd3478380530561419d3857e9fe7b08e1d431330bec155203a50638"
+  },
+  {
+   "file": "research_audit/revision_dkt_2026_11_16/seeds/akt_20260823/akt_test_predictions_probabilities.csv.gz",
+   "source": "research_audit/revision_dkt_2026_11_16/seeds/akt_20260823/akt_test_predictions.csv.gz",
+   "rows": 47921,
+   "kept": [
+    "row",
+    "akt"
+   ],
+   "dropped": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order",
+    "correct"
+   ],
+   "key_columns_for_fingerprint": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order"
+   ],
+   "key_sha256": "35319b64c8e3af792ea7f2788d25c2840b125e1c6449ef62cd4784299188ddc9",
+   "output_sha256": "27361f41c7f9a71e399df66305cbb45e9a6392013b84ded7c500efaddfdabf39"
+  },
+  {
+   "file": "research_audit/revision_dkt_2026_11_16/seeds/dkt_20260819/dkt_test_predictions_probabilities.csv.gz",
+   "source": "research_audit/revision_dkt_2026_11_16/seeds/dkt_20260819/dkt_test_predictions.csv.gz",
+   "rows": 47921,
+   "kept": [
+    "row",
+    "dkt"
+   ],
+   "dropped": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order",
+    "correct"
+   ],
+   "key_columns_for_fingerprint": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order"
+   ],
+   "key_sha256": "35319b64c8e3af792ea7f2788d25c2840b125e1c6449ef62cd4784299188ddc9",
+   "output_sha256": "6620376b0b70b45e16a2a6d9ce70f0c1405e85f50449b99754089c0e1a12fe40"
+  },
+  {
+   "file": "research_audit/revision_dkt_2026_11_16/seeds/dkt_20260820/dkt_test_predictions_probabilities.csv.gz",
+   "source": "research_audit/revision_dkt_2026_11_16/seeds/dkt_20260820/dkt_test_predictions.csv.gz",
+   "rows": 47921,
+   "kept": [
+    "row",
+    "dkt"
+   ],
+   "dropped": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order",
+    "correct"
+   ],
+   "key_columns_for_fingerprint": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order"
+   ],
+   "key_sha256": "35319b64c8e3af792ea7f2788d25c2840b125e1c6449ef62cd4784299188ddc9",
+   "output_sha256": "aaf3c0d918c11e7771e663990182798c59c2ba290f1f4e74668fac1b59955caf"
+  },
+  {
+   "file": "research_audit/revision_dkt_2026_11_16/seeds/dkt_20260821/dkt_test_predictions_probabilities.csv.gz",
+   "source": "research_audit/revision_dkt_2026_11_16/seeds/dkt_20260821/dkt_test_predictions.csv.gz",
+   "rows": 47921,
+   "kept": [
+    "row",
+    "dkt"
+   ],
+   "dropped": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order",
+    "correct"
+   ],
+   "key_columns_for_fingerprint": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order"
+   ],
+   "key_sha256": "35319b64c8e3af792ea7f2788d25c2840b125e1c6449ef62cd4784299188ddc9",
+   "output_sha256": "7f086acb332acdf5985cb777eb241ba2e3400feaeafb8679a857552cd5906d46"
+  },
+  {
+   "file": "research_audit/revision_dkt_2026_11_16/seeds/dkt_20260822/dkt_test_predictions_probabilities.csv.gz",
+   "source": "research_audit/revision_dkt_2026_11_16/seeds/dkt_20260822/dkt_test_predictions.csv.gz",
+   "rows": 47921,
+   "kept": [
+    "row",
+    "dkt"
+   ],
+   "dropped": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order",
+    "correct"
+   ],
+   "key_columns_for_fingerprint": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order"
+   ],
+   "key_sha256": "35319b64c8e3af792ea7f2788d25c2840b125e1c6449ef62cd4784299188ddc9",
+   "output_sha256": "bfd73e10b1c464db225f3b7e3ef2bf8a5562d74618ca70ef6efe90689c0838d0"
+  },
+  {
+   "file": "research_audit/revision_dkt_2026_11_16/seeds/dkt_20260823/dkt_test_predictions_probabilities.csv.gz",
+   "source": "research_audit/revision_dkt_2026_11_16/seeds/dkt_20260823/dkt_test_predictions.csv.gz",
+   "rows": 47921,
+   "kept": [
+    "row",
+    "dkt"
+   ],
+   "dropped": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order",
+    "correct"
+   ],
+   "key_columns_for_fingerprint": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order"
+   ],
+   "key_sha256": "35319b64c8e3af792ea7f2788d25c2840b125e1c6449ef62cd4784299188ddc9",
+   "output_sha256": "0625b4cc56d57ccdb4f2bc874162782e2aa6f9105e263e310eaebd94c8a85c3d"
+  },
+  {
+   "file": "research_audit/revision_splits_2026_11_16/splits/akt_20260819/akt_test_predictions_probabilities.csv.gz",
+   "source": "research_audit/revision_splits_2026_11_16/splits/akt_20260819/akt_test_predictions.csv.gz",
+   "rows": 54811,
+   "kept": [
+    "row",
+    "akt"
+   ],
+   "dropped": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order",
+    "correct"
+   ],
+   "key_columns_for_fingerprint": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order"
+   ],
+   "key_sha256": "47c38bfcf59cdcb6f0a9773d3cae3164406991ac96443a53e0d48bce34f27f68",
+   "output_sha256": "9feeaf9dd5318acf37246a03ee7bcfc0c402d73bf28df9926661e17cda8c5f53"
+  },
+  {
+   "file": "research_audit/revision_splits_2026_11_16/splits/akt_20260820/akt_test_predictions_probabilities.csv.gz",
+   "source": "research_audit/revision_splits_2026_11_16/splits/akt_20260820/akt_test_predictions.csv.gz",
+   "rows": 57972,
+   "kept": [
+    "row",
+    "akt"
+   ],
+   "dropped": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order",
+    "correct"
+   ],
+   "key_columns_for_fingerprint": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order"
+   ],
+   "key_sha256": "30230f6ab5af8794e925a1fbda0ad2ba43c416cad18b765f5dd7a16b7485eaf4",
+   "output_sha256": "834e3d9346a18f54c27e44d7db3df94611c06e5015bed7a6aaaead0640d7dc13"
+  },
+  {
+   "file": "research_audit/revision_splits_2026_11_16/splits/akt_20260821/akt_test_predictions_probabilities.csv.gz",
+   "source": "research_audit/revision_splits_2026_11_16/splits/akt_20260821/akt_test_predictions.csv.gz",
+   "rows": 53079,
+   "kept": [
+    "row",
+    "akt"
+   ],
+   "dropped": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order",
+    "correct"
+   ],
+   "key_columns_for_fingerprint": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order"
+   ],
+   "key_sha256": "4c5f142aeaad01da1e98144cb9577f92717bb99b412888f4a34fc5b77672419c",
+   "output_sha256": "461ffc2e372bd003914d12b6c5b965683caa2b724b49871402109d027e68999a"
+  },
+  {
+   "file": "research_audit/revision_splits_2026_11_16/splits/akt_20260822/akt_test_predictions_probabilities.csv.gz",
+   "source": "research_audit/revision_splits_2026_11_16/splits/akt_20260822/akt_test_predictions.csv.gz",
+   "rows": 47190,
+   "kept": [
+    "row",
+    "akt"
+   ],
+   "dropped": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order",
+    "correct"
+   ],
+   "key_columns_for_fingerprint": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order"
+   ],
+   "key_sha256": "2d5292d8b7de406eda6be2677c3fe937e2752694cd2630ec2ecd32163610bd07",
+   "output_sha256": "47a31b7f31f9bbdc11046c7f9eb17c09dc5e5bb656f411a38b04be0a51f35ccd"
+  },
+  {
+   "file": "research_audit/revision_splits_2026_11_16/splits/akt_20260823/akt_test_predictions_probabilities.csv.gz",
+   "source": "research_audit/revision_splits_2026_11_16/splits/akt_20260823/akt_test_predictions.csv.gz",
+   "rows": 41369,
+   "kept": [
+    "row",
+    "akt"
+   ],
+   "dropped": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order",
+    "correct"
+   ],
+   "key_columns_for_fingerprint": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order"
+   ],
+   "key_sha256": "1900bb69dd36f843805890fa0c038b03afc0ab1297d15adec9754f9c80aae821",
+   "output_sha256": "45933fdadb84b442b446be06af1e829ad1d1a67dea1ee14eda7b0995907fe473"
+  },
+  {
+   "file": "research_audit/revision_splits_2026_11_16/splits/classical_20260819/classical_test_predictions_probabilities.csv.gz",
+   "source": "research_audit/revision_splits_2026_11_16/splits/classical_20260819/classical_test_predictions.csv.gz",
+   "rows": 54811,
+   "kept": [
+    "row",
+    "global_prior",
+    "skill_prior",
+    "pfa",
+    "bkt"
+   ],
+   "dropped": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order",
+    "correct"
+   ],
+   "key_columns_for_fingerprint": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order"
+   ],
+   "key_sha256": "47c38bfcf59cdcb6f0a9773d3cae3164406991ac96443a53e0d48bce34f27f68",
+   "output_sha256": "51196cb7778313452250bb1493c92c9e8454e8eab45d2d9769c1f2cc498a255f"
+  },
+  {
+   "file": "research_audit/revision_splits_2026_11_16/splits/classical_20260820/classical_test_predictions_probabilities.csv.gz",
+   "source": "research_audit/revision_splits_2026_11_16/splits/classical_20260820/classical_test_predictions.csv.gz",
+   "rows": 57972,
+   "kept": [
+    "row",
+    "global_prior",
+    "skill_prior",
+    "pfa",
+    "bkt"
+   ],
+   "dropped": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order",
+    "correct"
+   ],
+   "key_columns_for_fingerprint": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order"
+   ],
+   "key_sha256": "30230f6ab5af8794e925a1fbda0ad2ba43c416cad18b765f5dd7a16b7485eaf4",
+   "output_sha256": "c36c5eaa47c8fbb21c65a4ff5d1fedd85faf0872d7b25f005d051be2e016262c"
+  },
+  {
+   "file": "research_audit/revision_splits_2026_11_16/splits/classical_20260821/classical_test_predictions_probabilities.csv.gz",
+   "source": "research_audit/revision_splits_2026_11_16/splits/classical_20260821/classical_test_predictions.csv.gz",
+   "rows": 53079,
+   "kept": [
+    "row",
+    "global_prior",
+    "skill_prior",
+    "pfa",
+    "bkt"
+   ],
+   "dropped": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order",
+    "correct"
+   ],
+   "key_columns_for_fingerprint": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order"
+   ],
+   "key_sha256": "4c5f142aeaad01da1e98144cb9577f92717bb99b412888f4a34fc5b77672419c",
+   "output_sha256": "81651d5c084b64a169e0ded8d961d0e5f52fb03beb2e0e3ea745b36e9549b3ee"
+  },
+  {
+   "file": "research_audit/revision_splits_2026_11_16/splits/classical_20260822/classical_test_predictions_probabilities.csv.gz",
+   "source": "research_audit/revision_splits_2026_11_16/splits/classical_20260822/classical_test_predictions.csv.gz",
+   "rows": 47190,
+   "kept": [
+    "row",
+    "global_prior",
+    "skill_prior",
+    "pfa",
+    "bkt"
+   ],
+   "dropped": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order",
+    "correct"
+   ],
+   "key_columns_for_fingerprint": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order"
+   ],
+   "key_sha256": "2d5292d8b7de406eda6be2677c3fe937e2752694cd2630ec2ecd32163610bd07",
+   "output_sha256": "ae81499c63674315fad0b31c78fd0c52140f674bc80c78258542c5ad713655d2"
+  },
+  {
+   "file": "research_audit/revision_splits_2026_11_16/splits/classical_20260823/classical_test_predictions_probabilities.csv.gz",
+   "source": "research_audit/revision_splits_2026_11_16/splits/classical_20260823/classical_test_predictions.csv.gz",
+   "rows": 41369,
+   "kept": [
+    "row",
+    "global_prior",
+    "skill_prior",
+    "pfa",
+    "bkt"
+   ],
+   "dropped": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order",
+    "correct"
+   ],
+   "key_columns_for_fingerprint": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order"
+   ],
+   "key_sha256": "1900bb69dd36f843805890fa0c038b03afc0ab1297d15adec9754f9c80aae821",
+   "output_sha256": "b168c765e9d78626dbb915e210f6808b3cc1e19a755a80d8e19e9c17ac8802e6"
+  },
+  {
+   "file": "research_audit/revision_splits_2026_11_16/splits/dkt_20260819/dkt_test_predictions_probabilities.csv.gz",
+   "source": "research_audit/revision_splits_2026_11_16/splits/dkt_20260819/dkt_test_predictions.csv.gz",
+   "rows": 54811,
+   "kept": [
+    "row",
+    "dkt"
+   ],
+   "dropped": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order",
+    "correct"
+   ],
+   "key_columns_for_fingerprint": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order"
+   ],
+   "key_sha256": "47c38bfcf59cdcb6f0a9773d3cae3164406991ac96443a53e0d48bce34f27f68",
+   "output_sha256": "4814b6b085b2a72921fc54de45b6e911d253c6c13d6f284582529b7b5efd9f53"
+  },
+  {
+   "file": "research_audit/revision_splits_2026_11_16/splits/dkt_20260820/dkt_test_predictions_probabilities.csv.gz",
+   "source": "research_audit/revision_splits_2026_11_16/splits/dkt_20260820/dkt_test_predictions.csv.gz",
+   "rows": 57972,
+   "kept": [
+    "row",
+    "dkt"
+   ],
+   "dropped": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order",
+    "correct"
+   ],
+   "key_columns_for_fingerprint": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order"
+   ],
+   "key_sha256": "30230f6ab5af8794e925a1fbda0ad2ba43c416cad18b765f5dd7a16b7485eaf4",
+   "output_sha256": "e34a3182e97dfa3d2ae6968410d90583e09ca911e4aef9245612a781a375a6cc"
+  },
+  {
+   "file": "research_audit/revision_splits_2026_11_16/splits/dkt_20260821/dkt_test_predictions_probabilities.csv.gz",
+   "source": "research_audit/revision_splits_2026_11_16/splits/dkt_20260821/dkt_test_predictions.csv.gz",
+   "rows": 53079,
+   "kept": [
+    "row",
+    "dkt"
+   ],
+   "dropped": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order",
+    "correct"
+   ],
+   "key_columns_for_fingerprint": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order"
+   ],
+   "key_sha256": "4c5f142aeaad01da1e98144cb9577f92717bb99b412888f4a34fc5b77672419c",
+   "output_sha256": "29691462dc7b49009c23e7b2a4ea78ad6d3fb289958083167a6161b0182bcafe"
+  },
+  {
+   "file": "research_audit/revision_splits_2026_11_16/splits/dkt_20260822/dkt_test_predictions_probabilities.csv.gz",
+   "source": "research_audit/revision_splits_2026_11_16/splits/dkt_20260822/dkt_test_predictions.csv.gz",
+   "rows": 47190,
+   "kept": [
+    "row",
+    "dkt"
+   ],
+   "dropped": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order",
+    "correct"
+   ],
+   "key_columns_for_fingerprint": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order"
+   ],
+   "key_sha256": "2d5292d8b7de406eda6be2677c3fe937e2752694cd2630ec2ecd32163610bd07",
+   "output_sha256": "43fce5cb3d648ba0ba9cad2a0b75d0fd2cfe3baf93993dfee1ffec2c6abdfecb"
+  },
+  {
+   "file": "research_audit/revision_splits_2026_11_16/splits/dkt_20260823/dkt_test_predictions_probabilities.csv.gz",
+   "source": "research_audit/revision_splits_2026_11_16/splits/dkt_20260823/dkt_test_predictions.csv.gz",
+   "rows": 41369,
+   "kept": [
+    "row",
+    "dkt"
+   ],
+   "dropped": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order",
+    "correct"
+   ],
+   "key_columns_for_fingerprint": [
+    "student_id",
+    "skill_id",
+    "event_sequence_index",
+    "interaction_order"
+   ],
+   "key_sha256": "1900bb69dd36f843805890fa0c038b03afc0ab1297d15adec9754f9c80aae821",
+   "output_sha256": "4355972cced5d20d6124705fb9992d93cd7bc0f836805e1a3aa8ba36b21d62ad"
+  },
+  {
+   "file": "final_research/rq1_llm_baseline/heldout_balanced_5000/claude-sonnet-4-6_predictions_probabilities.csv.gz",
+   "source": "final_research/rq1_llm_baseline/heldout_balanced_5000/claude-sonnet-4-6_predictions.csv",
+   "rows": 5000,
+   "kept": [
+    "row",
+    "case_id",
+    "subset_order",
+    "category",
+    "probability_correct",
+    "frozen_bkt_probability",
+    "reported_model",
+    "normalization"
+   ],
+   "dropped": [
+    "local_learner_id",
+    "canonical_target_index",
+    "target_skill_id",
+    "history_length",
+    "actual",
+    "request_sha256"
+   ],
+   "key_columns_for_fingerprint": [
+    "local_learner_id",
+    "canonical_target_index",
+    "target_skill_id"
+   ],
+   "key_sha256": "c156be5a97a8b66555b32bcb82900db592e3c29794ed09c248f2923573324718",
+   "output_sha256": "05d02a00eceb7f8cb86cab078f4fd73cfae7165537b33baac0b50b45ccc58049"
+  },
+  {
+   "file": "final_research/rq1_llm_baseline/heldout_balanced_5000/gemini-3.7-flash_predictions_probabilities.csv.gz",
+   "source": "final_research/rq1_llm_baseline/heldout_balanced_5000/gemini-3.7-flash_predictions.csv",
+   "rows": 5000,
+   "kept": [
+    "row",
+    "case_id",
+    "subset_order",
+    "category",
+    "probability_correct",
+    "frozen_bkt_probability",
+    "reported_model",
+    "normalization"
+   ],
+   "dropped": [
+    "local_learner_id",
+    "canonical_target_index",
+    "target_skill_id",
+    "history_length",
+    "actual",
+    "request_sha256"
+   ],
+   "key_columns_for_fingerprint": [
+    "local_learner_id",
+    "canonical_target_index",
+    "target_skill_id"
+   ],
+   "key_sha256": "c156be5a97a8b66555b32bcb82900db592e3c29794ed09c248f2923573324718",
+   "output_sha256": "f0b7c9ebe570eaa6013b1ae491f8dea172ccd95552952132aaee6769011eb51c"
+  },
+  {
+   "file": "final_research/rq1_llm_baseline/gemini_transport_recovery/GEMINI_EVENTUAL_AVAILABLE_PREDICTIONS_FINAL_probabilities.csv.gz",
+   "source": "final_research/rq1_llm_baseline/gemini_transport_recovery/GEMINI_EVENTUAL_AVAILABLE_PREDICTIONS_FINAL.csv",
+   "rows": 5000,
+   "kept": [
+    "row",
+    "case_id",
+    "subset_order",
+    "original_category",
+    "prediction_source",
+    "recovery_phase",
+    "recovery_category",
+    "probability"
+   ],
+   "dropped": [
+    "local_learner_id",
+    "target_skill_id",
+    "history_length"
+   ],
+   "key_columns_for_fingerprint": [
+    "local_learner_id",
+    "target_skill_id"
+   ],
+   "key_sha256": "712281efe89130155e21c579906298fb95cde803ab25a8532af24da4726216a4",
+   "output_sha256": "2aecd8ba605c191f20af3082d8556738cc1ef0f57c50a356277fa7097a3dc659"
+  }
+ ]
+}

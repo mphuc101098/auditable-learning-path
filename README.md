@@ -29,7 +29,70 @@ python -B -m unittest discover -s simulation_v2/tests -v
 
 **Full-suite result: 112/112 passed.** Three tests in `simulation_v2/tests/test_gate_e_runner.py` failed in the first release (109/112) because they had been written for an earlier version of the production run guards, not because of a scientific error: one expected an older refusal message from `run_production()` when no archive folder is given (the runner still refuses); one used a disk-space value below the later same-volume requirement, so the capacity check failed before the check under test; and one needed a reviewed source archive that is excluded from this package because it contains machine paths. Each test now states the reason in a comment and still checks that the guard refuses. See `test-results.txt`.
 
-## Reproduce the main results
+## Offline reproduction (25 November 2026 numbering)
+
+Supply the legally obtained ASSISTments derived file at
+`research_plan/assistments/derived/candidate_kt_dataset.csv`, matching the dataset
+hash and learner split recorded by the original producers. It is not distributed.
+Keep this file and reconstructed joins private. `public_predictions/MANIFEST.json`
+contains probability-only exports and ordered key fingerprints; the runner refuses
+a panel before joining responses if its fingerprint differs. No training, network,
+GPU, API calls or package installation is needed for probability recomputation.
+The existing Python environment must provide the repository dependencies.
+
+From a clone of this repository, run `python -B reproduce_all.py --list`, then
+`python -B reproduce_all.py --stage all --workers 5 -o REPRODUCTION_REPORT.md`.
+The default run executes short stages and smoke-projects stages above 30 minutes.
+Use `--full` to run the long comparisons. A run overwrites regenerated output files
+in the working clone, so recorded values are read from a second, unmodified clone:
+`--reference PATH` (default: a sibling folder named `ijcs-reproducibility-public`).
+Restore the working clone with `git checkout -- .` afterwards if needed.
+`--reports-only` rebuilds both matrix formats from
+saved per-stage comparison evidence. `TABLE_MAP.csv` records new and old numbers.
+
+| Stage (new table numbers) | Comparison |
+|---|---|
+| 6-classical | Refitted classical pooled and macro metrics, tolerance 1e-4 |
+| 6-deep | Fingerprinted DKT/AKT probability metrics, seed runs, paired learner intervals, tolerance 1e-9 |
+| 7-llm | Rebuilt balanced cases, Claude and Gemini paired metrics and intervals, including the Gemini transport-recovery rows |
+| 8 | H01-H16 estimates, tests and intervals |
+| S6 | Four-cell exploratory policy summaries (same computation as stage 8; its 1,342 values are the same comparison) |
+| S8 | Nine-profile factorial summaries and hierarchical intervals |
+| 9+S11+S2+S3 | Dependence, heterogeneity, profile and factorial contrasts; requires S8 |
+| 10+S1 | Full-grid descriptive contrasts and Priority differences |
+| 11+S9+S4 | Privileged shares, gap decomposition, and Appendix A equal-action audit |
+| 12 | Every scientific learner-case cell from regenerated ext3 checkpoints and verified probabilities; requires 11+S9+S4 |
+| S10 | Validation/held-out weight selection and development replays |
+| S5 | All five split panels, pooled/macro metrics, aggregates and descriptive rules |
+| noise-pairing | Original paired-noise extension outputs |
+
+Simulation outputs require exact numeric equality. Metadata receipts and historical
+runtime are distinguished from scientific values. Only a completed passing
+comparison is marked REPRODUCED. Tables 1-5, 13 and S7 are editorial, design or
+analytic mappings in TABLE_MAP rather than separate replay stages.
+
+For an unattended sequential run, use
+`powershell -NoProfile -ExecutionPolicy Bypass -File run_long_stages.ps1`.
+It runs long stages and their dependent case table with five workers, continues
+on failure, and saves individual logs under ignored `reproduction_all/logs/`.
+`-DryRun` prints arguments without launching stages. On the authors' five-core
+CPU machine the whole reproduction took about three hours (26 November 2026;
+`REPRODUCTION_MATRIX.md` gives each stage's measured time and result). Full-run
+checkpoints require substantial local disk space.
+
+Result of that run: every stage REPRODUCED (simulations exactly; probability-based
+metrics within 1.7e-16) except 6-classical, where four per-skill macro metrics of
+PFA differ from the recorded values by at most 3.8e-4 after refitting, without
+changing any ordering; the paper reports this difference.
+
+`graph_validation/curriculum_check/` compares the 29 final prerequisite edges with
+the lesson order of MDN Learn web development and javascript.info (a coarse
+consistency check, not independent validation; the concept-to-lesson mapping is
+the authors').
+
+
+## Earlier main-results runner
+
 
 ```powershell
 python -B reproduce_main_results.py                # RQ2 + RQ1 (if data present) + the 10 conditions behind H01-H16
@@ -40,7 +103,7 @@ The script regenerates results from source and compares each value with the reco
 
 - **Controlled path study (RQ2, Section 4.4.2).** Reruns the 100-profile execution and requires the path, profile-path, paired-comparison and summary files to be byte-identical to `final_research/rq2_synthetic_v2/execution/` (5.37 reversed pairs for B1, 0 for B3 and P, Priority changes the order in 86 of 100 profiles). A few seconds.
 - **Classical prediction (RQ1, Table 6).** If `research_plan/assistments/derived/candidate_kt_dataset.csv` exists with the expected SHA-256 ([RQ1](rq1/README.md)), the four classical models are refitted on train and validation with the frozen settings and scored once on the test split; AUC, log loss, Brier score, RMSE and accuracy are compared with `final_research/rq1/final_run/model_metrics.csv` (tolerance 1e-4). The deep models (GPU) and the language-model baselines (paid provider calls) are not rerun.
-- **Simulation (Tables 8-10 and 12).** Each condition is regenerated at master seed 20261014 with the frozen producer functions: 20 graph draws x 4 replications x 20 learners x 7 policies. The per-condition policy means are compared with `DESCRIPTIVE_98_CELL_POLICY_SUMMARY.csv`, H01-H16 (effect, 95% interval, Holm p) and the exploratory classes are recomputed with `simulation_v2/statistics.py` and compared with `FROZEN_ANALYSIS_EVIDENCE.json` (relative tolerance 1e-12), and with `--cells all` the number of conditions in which P - G-M is negative must be 97.
+- **Simulation (Tables 8, 10, S6 and S1).** Each condition is regenerated at master seed 20261014 with the frozen producer functions: 20 graph draws x 4 replications x 20 learners x 7 policies. The per-condition policy means are compared with `DESCRIPTIVE_98_CELL_POLICY_SUMMARY.csv`, H01-H16 (effect, 95% interval, Holm p) and the exploratory classes are recomputed with `simulation_v2/statistics.py` and compared with `FROZEN_ANALYSIS_EVIDENCE.json` (relative tolerance 1e-12), and with `--cells all` the number of conditions in which P - G-M is negative must be 97.
 
 **Recorded run of this script (23 November 2026).** Windows 10, six-core CPU, five worker processes, Python 3.12.10, NumPy 2.4.6, SciPy 1.18.0, pandas 3.0.3, scikit-learn 1.9.0. `--cells all` took 52 minutes and all 885 compared values agreed: the 860 simulation values (686 policy means, 98 P - G-M differences, H01-H16 effects, intervals and Holm p, 12 exploratory effects) were bit-identical to the recorded ones; P - G-M was negative in 97 of 98 conditions; the four RQ2 files were byte-identical; and the RQ1 metrics of the global prior, skill prior and BKT were identical, while PFA differed by at most 6.3e-5 (accuracy), as expected from the SciPy version noted below. The default run (10 conditions, including the RQ1 refit) took 10 minutes, and its 171 compared values all agreed. The RQ2 runner checks the SHA-256 of the original question-concept mapping file; the public copy differs from it only in one redacted machine path (`packPath`), so the script supplies the hash of the public copy, and the regenerated outputs otherwise match.
 
@@ -72,39 +135,38 @@ LLM prompt, normalization and scoring code and paired metric summaries are inclu
 
 GPU training-parity deviation: the registered 1e-5 absolute tolerance failed (DKT validation log-loss difference 0.000505950069). Later fixed-weight inference agreement was below 1e-6; continuation is a recorded deviation, not a passed training-parity check. See the deep preregistrations, `dkt_gpu_parity.json`, `diag_dkt_inference_parity.json` and `RESULTS_GPU_2.json`.
 
-The newer SciPy classical refit changes PFA metrics by at most **6.3e-5**; global prior, skill prior and BKT reproduce to six decimals. See `research_audit/revision_splits_2026_11_16/RESULTS_SPLITS.json` and `reproduction/classical_20260818/`. Both recorded sets of values remain unchanged.
+The earlier pooled-only SciPy refit check changed PFA metrics by at most **6.3e-5**; global prior, skill prior and BKT reproduce to six decimals. See `research_audit/revision_splits_2026_11_16/RESULTS_SPLITS.json` and `reproduction/classical_20260818/`. The full reproduction script `reproduce_all.py` also compares the per-learner and per-skill macro metrics: four PFA macro-skill values differ by at most 0.000383 (macro skill RMSE 0.451713 against 0.451556), without changing any ordering; see `REPRODUCTION_REPORT.md`.
 
 ## Manuscript tables
 
-Definitions and computed results are distinguished below. Tables 1–2 are narrative synthesis, Table 17 an analytic power illustration. Supplementary S1–S4 Markdown snapshots are under `outputs/ijcs_reviewer12_r3_2026_11_13/`; S5 is under `outputs/ijcs_v2_2026_11_16/`. Machine-readable index: [TABLE_MAP.csv](TABLE_MAP.csv).
+Definitions and computed results are distinguished below. Tables 1–2 are narrative synthesis, Table 13 an analytic power illustration. Supplementary S1–S4 Markdown snapshots are under `outputs/ijcs_reviewer12_r3_2026_11_13/`; S5 is under `outputs/ijcs_v2_2026_11_16/`. Machine-readable index: [TABLE_MAP.csv](TABLE_MAP.csv).
 
-| Table | Content | Producer or definition | Recorded result |
-| --- | --- | --- | --- |
-| 1 | Component/contribution inventory | Editorial synthesis<br>no computation | RQ1, RQ2 and simulation protocols indexed in README |
-| 2 | Prior-approach comparison | Literature synthesis<br>no numerical benchmark | Manuscript references<br>not a computed table |
-| 3 | Data and units | research_plan/final_experiments/rq1_orchestrator.py<br>research_plan/final_experiments/rq2_synthetic_v2_execution.py<br>simulation_v2/experiment.py | final_research/rq1/data_validation.json<br>final_research/rq2_synthetic_v2/execution/execution_summary.json<br>research_audit/phase_02_frozen/EXPERIMENT_MANIFEST.json |
-| 4 | Seven policies | simulation_v2/policies.py | research_audit/phase_02_frozen/PARAMETER_AND_SEED_MANIFEST.json |
-| 5 | Simulation parameters | simulation_v2/learner.py<br>simulation_v2/transition.py<br>simulation_v2/estimation.py | research_audit/phase_02_frozen/PARAMETER_AND_SEED_MANIFEST.json |
-| 6 | Predictive models | research_plan/final_experiments/rq1_orchestrator.py<br>research_audit/revision_dkt_2026_11_16/assemble_results.py<br>research_audit/revision_dkt_2026_11_16/finalize_gpu_2.py | final_research/rq1/final_run/model_metrics.csv<br>research_audit/revision_dkt_2026_11_16/RESULTS.json<br>research_audit/revision_dkt_2026_11_16/RESULTS_GPU_2.json |
-| 7 | Provider-valid paired prediction | research_plan/final_experiments/rq1_llm_paper_closure.py | final_research/rq1_llm_baseline/paper_ready_step12n/RQ1_LLM_FINAL_PREDICTIVE_TABLE.csv |
-| 8 | H01-H16 | simulation_v2/statistics.py<br>research_audit/simulation_v2_final/run_frozen_analysis.py | research_audit/simulation_v2_secondary_analysis/H01_H16_REPRODUCTION.csv<br>research_audit/simulation_v2_final/FROZEN_ANALYSIS_EVIDENCE.json |
-| 9 | H01-H16 bootstrap intervals | research_audit/simulation_v2_final/run_frozen_analysis.py | research_audit/simulation_v2_final/FROZEN_ANALYSIS_EVIDENCE.json |
-| 10 | Four-cell exploratory policies | research_audit/simulation_v2_final/summarize_verified_outcomes.py | research_audit/simulation_v2_final/DESCRIPTIVE_98_CELL_POLICY_SUMMARY.csv |
-| 11 | Dependence sweep | research_audit/reviewer12_ext2_2026_11_13/runner.py | research_audit/reviewer12_ext2_2026_11_13/CELL_RESULTS.csv |
-| 12 | Full-grid Priority contrast | research_audit/simulation_v2_secondary_analysis/audit_and_contrasts.py | research_audit/simulation_v2_secondary_analysis/FROZEN_GRID_DESCRIPTIVE_CONTRASTS.csv |
-| 13 | Nine-profile factorial | research_audit/reviewer12_robustness_2026_11_12/summarize_factorial.py<br>research_audit/reviewer12_robustness_2026_11_12/hierarchical_bootstrap.py | research_audit/reviewer12_robustness_2026_11_12/results/PROFILE_SUMMARY.csv<br>research_audit/reviewer12_robustness_2026_11_12/results/BOOTSTRAP_PROFILE_CI.csv |
-| 14 | Privileged reference attained shares | research_audit/reviewer12_ext3_2026_11_13/analysis.py | research_audit/reviewer12_ext3_2026_11_13/FAMILY_SUMMARY.csv<br>research_audit/reviewer12_ext3_2026_11_13/SHARE_RESULTS.csv |
-| 15 | Reference gap decomposition | research_audit/reviewer12_ext3_2026_11_13/analysis.py | research_audit/reviewer12_ext3_2026_11_13/FAMILY_SUMMARY.csv<br>research_audit/reviewer12_ext3_2026_11_13/DESCRIPTIVE_SUMMARY.json |
-| 16 | Selected learner illustrations | outputs/ijcs_reviewer12_r3_2026_11_13/pass12_cases.py<br>research_plan/final_experiments/rq2_case_study_evidence.py | outputs/ijcs_reviewer12_r3_2026_11_13/PASS12_CASES.json<br>final_research/rq2_synthetic_v2/execution/detailed_cases/ |
-| 17 | Readiness multiplier | simulation_v2/transition.py (readiness raised to gamma<br>analytic illustration) | research_audit/phase_02_frozen/source_snapshot/phase_02a/03_TRANSITION_FAMILIES.md |
-| 18 | Validation weight sweep | research_audit/pds_weight_extension_2026_11_11/selection.py<br>research_audit/pds_fine_grid_2026_11_12/offline_development.py | research_audit/pds_weight_extension_2026_11_11/results/selection.json<br>research_audit/pds_fine_grid_2026_11_12/DEVELOPMENT_RESULT.json |
-| 19 | Sensitivity coverage | Design synthesis: simulation_v2/experiment.py and extension design functions | research_audit/phase_02_frozen/EXPERIMENT_MANIFEST.json<br>research_audit/reviewer12_ext2_2026_11_13/DESIGN.json<br>research_audit/reviewer12_ext3_2026_11_13/DESIGN.json |
-| 20 | Heterogeneity half-fraction | research_audit/reviewer12_ext2_2026_11_13/runner.py | research_audit/reviewer12_ext2_2026_11_13/PROFILE_RESULTS.csv<br>research_audit/reviewer12_ext2_2026_11_13/CELL_RESULTS.csv |
-| S1 | Complete supplementary results | research_audit/simulation_v2_secondary_analysis/audit_and_contrasts.py | research_audit/simulation_v2_secondary_analysis/FROZEN_GRID_DESCRIPTIVE_CONTRASTS.csv |
-| S2 | Complete supplementary results | research_audit/reviewer12_ext2_2026_11_13/runner.py | research_audit/reviewer12_ext2_2026_11_13/CELL_RESULTS.csv (Part A) |
-| S3 | Complete supplementary results | research_audit/reviewer12_ext2_2026_11_13/runner.py | research_audit/reviewer12_ext2_2026_11_13/CELL_RESULTS.csv (Part B)<br>PROFILE_RESULTS.csv<br>FACTORIAL_EFFECTS.csv |
-| S4 | Complete supplementary results | research_audit/reviewer12_ext3_2026_11_13/analysis.py | research_audit/reviewer12_ext3_2026_11_13/CELL_RESULTS.csv<br>SHARE_RESULTS.csv<br>FAMILY_SUMMARY.csv |
-| S5 | Complete supplementary results | research_audit/revision_splits_2026_11_16/finalize_splits.py<br>outputs/ijcs_v2_2026_11_16/build_supplement_s5.py | research_audit/revision_splits_2026_11_16/RESULTS_SPLITS.json |
+| Table | Old table | Content | Producer or definition | Recorded result |
+|---|---|---|---|---|
+| 1 | 1 | Component/contribution inventory | Editorial synthesis<br>no computation | RQ1, RQ2 and simulation protocols indexed in README |
+| 2 | 2 | Prior-approach comparison | Literature synthesis<br>no numerical benchmark | Manuscript references<br>not a computed table |
+| 3 | 3 | Data and units | research_plan/final_experiments/rq1_orchestrator.py<br>research_plan/final_experiments/rq2_synthetic_v2_execution.py<br>simulation_v2/experiment.py | final_research/rq1/data_validation.json<br>final_research/rq2_synthetic_v2/execution/execution_summary.json<br>research_audit/phase_02_frozen/EXPERIMENT_MANIFEST.json |
+| 4 | 4 | Seven policies | simulation_v2/policies.py | research_audit/phase_02_frozen/PARAMETER_AND_SEED_MANIFEST.json |
+| 5 | 5 | Simulation parameters | simulation_v2/learner.py<br>simulation_v2/transition.py<br>simulation_v2/estimation.py | research_audit/phase_02_frozen/PARAMETER_AND_SEED_MANIFEST.json |
+| 6 | 6 | Predictive models | research_plan/final_experiments/rq1_orchestrator.py<br>research_audit/revision_dkt_2026_11_16/assemble_results.py<br>research_audit/revision_dkt_2026_11_16/finalize_gpu_2.py | final_research/rq1/final_run/model_metrics.csv<br>research_audit/revision_dkt_2026_11_16/RESULTS.json<br>research_audit/revision_dkt_2026_11_16/RESULTS_GPU_2.json |
+| 7 | 7 | Provider-valid paired prediction | research_plan/final_experiments/rq1_llm_paper_closure.py | final_research/rq1_llm_baseline/paper_ready_step12n/RQ1_LLM_FINAL_PREDICTIVE_TABLE.csv |
+| 8 | 8;9 | H01-H16 estimates, tests and bootstrap intervals | simulation_v2/statistics.py<br>research_audit/simulation_v2_final/run_frozen_analysis.py | research_audit/simulation_v2_secondary_analysis/H01_H16_REPRODUCTION.csv<br>research_audit/simulation_v2_final/FROZEN_ANALYSIS_EVIDENCE.json |
+| 9 | 11 | Dependence sweep | research_audit/reviewer12_ext2_2026_11_13/runner.py | research_audit/reviewer12_ext2_2026_11_13/CELL_RESULTS.csv |
+| 10 | 12 | Full-grid Priority contrast | research_audit/simulation_v2_secondary_analysis/audit_and_contrasts.py | research_audit/simulation_v2_secondary_analysis/FROZEN_GRID_DESCRIPTIVE_CONTRASTS.csv |
+| 11 | 14 | Privileged reference attained shares | research_audit/reviewer12_ext3_2026_11_13/analysis.py | research_audit/reviewer12_ext3_2026_11_13/FAMILY_SUMMARY.csv<br>research_audit/reviewer12_ext3_2026_11_13/SHARE_RESULTS.csv |
+| 12 | 16 | Selected learner illustrations | outputs/ijcs_reviewer12_r3_2026_11_13/pass12_cases.py<br>research_plan/final_experiments/rq2_case_study_evidence.py | outputs/ijcs_reviewer12_r3_2026_11_13/PASS12_CASES.json<br>final_research/rq2_synthetic_v2/execution/detailed_cases/ |
+| 13 | 17 | Readiness multiplier | simulation_v2/transition.py (readiness raised to gamma<br>analytic illustration) | research_audit/phase_02_frozen/source_snapshot/phase_02a/03_TRANSITION_FAMILIES.md |
+| S1 | S1 | Complete supplementary results | research_audit/simulation_v2_secondary_analysis/audit_and_contrasts.py | research_audit/simulation_v2_secondary_analysis/FROZEN_GRID_DESCRIPTIVE_CONTRASTS.csv |
+| S2 | S2 | Complete supplementary results | research_audit/reviewer12_ext2_2026_11_13/runner.py | research_audit/reviewer12_ext2_2026_11_13/CELL_RESULTS.csv (Part A) |
+| S3 | S3 | Complete supplementary results | research_audit/reviewer12_ext2_2026_11_13/runner.py | research_audit/reviewer12_ext2_2026_11_13/CELL_RESULTS.csv (Part B)<br>PROFILE_RESULTS.csv<br>FACTORIAL_EFFECTS.csv |
+| S4 | S4 | Complete supplementary results | research_audit/reviewer12_ext3_2026_11_13/analysis.py | research_audit/reviewer12_ext3_2026_11_13/CELL_RESULTS.csv<br>SHARE_RESULTS.csv<br>FAMILY_SUMMARY.csv |
+| S5 | S5 | Complete supplementary results | research_audit/revision_splits_2026_11_16/finalize_splits.py<br>outputs/ijcs_v2_2026_11_16/build_supplement_s5.py | research_audit/revision_splits_2026_11_16/RESULTS_SPLITS.json |
+| S6 | 10 | Four-cell exploratory policies | research_audit/simulation_v2_final/summarize_verified_outcomes.py | research_audit/simulation_v2_final/DESCRIPTIVE_98_CELL_POLICY_SUMMARY.csv |
+| S7 | 19 | Sensitivity coverage | Design synthesis: simulation_v2/experiment.py and extension design functions | research_audit/phase_02_frozen/EXPERIMENT_MANIFEST.json<br>research_audit/reviewer12_ext2_2026_11_13/DESIGN.json<br>research_audit/reviewer12_ext3_2026_11_13/DESIGN.json |
+| S8 | 13 | Nine-profile factorial | research_audit/reviewer12_robustness_2026_11_12/summarize_factorial.py<br>research_audit/reviewer12_robustness_2026_11_12/hierarchical_bootstrap.py | research_audit/reviewer12_robustness_2026_11_12/results/PROFILE_SUMMARY.csv<br>research_audit/reviewer12_robustness_2026_11_12/results/BOOTSTRAP_PROFILE_CI.csv |
+| S9 | 15 | Reference gap decomposition | research_audit/reviewer12_ext3_2026_11_13/analysis.py | research_audit/reviewer12_ext3_2026_11_13/FAMILY_SUMMARY.csv<br>research_audit/reviewer12_ext3_2026_11_13/DESCRIPTIVE_SUMMARY.json |
+| S10 | 18 | Validation weight sweep | research_audit/pds_weight_extension_2026_11_11/selection.py<br>research_audit/pds_fine_grid_2026_11_12/offline_development.py | research_audit/pds_weight_extension_2026_11_11/results/selection.json<br>research_audit/pds_fine_grid_2026_11_12/DEVELOPMENT_RESULT.json |
+| S11 | 20 | Heterogeneity half-fraction | research_audit/reviewer12_ext2_2026_11_13/runner.py | research_audit/reviewer12_ext2_2026_11_13/PROFILE_RESULTS.csv<br>research_audit/reviewer12_ext2_2026_11_13/CELL_RESULTS.csv |
 
 ## Numeric claim groups
 
