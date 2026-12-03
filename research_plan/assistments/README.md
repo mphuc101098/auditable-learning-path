@@ -19,7 +19,7 @@ From the repository root:
 
 ```powershell
 python research_plan/assistments/analyze_dataset.py `
-  --input "artifacts/local"
+  --input "path\to\skill_builder_data.csv"
 ```
 
 Optional output overrides:

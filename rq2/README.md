@@ -11,4 +11,4 @@ The canonical files retain the source hierarchy:
 - Path execution: `research_plan/final_experiments/rq2_synthetic_v2_execution.py`; structural analysis: `rq2_path_semantics_audit.py`; path functions: `rq2_methods.py`.
 - Recorded paths, selected cases, summaries, audits and weight sensitivity: `final_research/rq2_synthetic_v2/{execution,audit,sensitivity}/`.
 
-The candidate graph review is not an independent review of the final adjudicated graph. This study has 100 artificial profiles and no intervention outcomes.
+The candidate graph review is not an independent review of the final adjudicated graph. This study has 100 artificial profiles and no intervention outcomes. Earlier Moodle-cohort records in `final_research/rq2/` are superseded; see [its README](../final_research/rq2/README.md).

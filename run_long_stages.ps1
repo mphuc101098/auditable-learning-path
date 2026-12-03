@@ -1,5 +1,5 @@
 ﻿[CmdletBinding()]
-param([switch]$DryRun)
+param([switch]$DryRun, [string]$Reference = '..\auditable-learning-path-reference')
 $ErrorActionPreference = 'Stop'
 Set-Location -LiteralPath $PSScriptRoot
 # Keep the PC from sleeping while this script runs (released automatically when the process exits).
@@ -13,7 +13,7 @@ $logRoot = Join-Path $PSScriptRoot 'reproduction_all/logs'
 if (-not $DryRun) { New-Item -ItemType Directory -Force -Path $logRoot | Out-Null }
 $failed = @()
 foreach ($stage in $stages) {
-    $arguments = @('-B', 'reproduce_all.py', '--stage', $stage, '--workers', '5', '--full', '-o', 'REPRODUCTION_REPORT.md')
+    $arguments = @('-B', 'reproduce_all.py', '--stage', $stage, '--workers', '5', '--full', '--reference', $Reference, '-o', 'REPRODUCTION_REPORT.md')
     if ($DryRun) { Write-Output ($python + ' ' + ($arguments -join ' ')); continue }
     $log = Join-Path $logRoot ($stage + '.log')
     try {
@@ -21,8 +21,8 @@ foreach ($stage in $stages) {
         if ($LASTEXITCODE -ne 0) { $failed += $stage }
     } catch { $_ | Out-File -Append -FilePath $log; $failed += $stage }
 }
-if ($DryRun) { Write-Output 'python -B reproduce_all.py --reports-only -o REPRODUCTION_REPORT.md'; exit 0 }
-& $python -B reproduce_all.py --reports-only -o REPRODUCTION_REPORT.md *> (Join-Path $logRoot 'matrix.log')
+if ($DryRun) { Write-Output ('python -B reproduce_all.py --reports-only --reference ' + $Reference + ' -o REPRODUCTION_REPORT.md'); exit 0 }
+& $python -B reproduce_all.py --reports-only --reference $Reference -o REPRODUCTION_REPORT.md *> (Join-Path $logRoot 'matrix.log')
 if ($LASTEXITCODE -ne 0) { $failed += 'matrix' }
 Write-Output ('Failed stages: ' + ($failed -join ', '))
 if ($failed.Count -gt 0) { exit 1 }

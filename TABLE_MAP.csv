@@ -11,7 +11,7 @@ table,old_table,content,producer,recorded_result
 10,12,Full-grid Priority contrast,research_audit/simulation_v2_secondary_analysis/audit_and_contrasts.py,research_audit/simulation_v2_secondary_analysis/FROZEN_GRID_DESCRIPTIVE_CONTRASTS.csv
 11,14,Privileged reference attained shares,research_audit/reviewer12_ext3_2026_11_13/analysis.py,research_audit/reviewer12_ext3_2026_11_13/FAMILY_SUMMARY.csv; research_audit/reviewer12_ext3_2026_11_13/SHARE_RESULTS.csv
 12,16,Selected learner illustrations,outputs/ijcs_reviewer12_r3_2026_11_13/pass12_cases.py; research_plan/final_experiments/rq2_case_study_evidence.py,outputs/ijcs_reviewer12_r3_2026_11_13/PASS12_CASES.json; final_research/rq2_synthetic_v2/execution/detailed_cases/
-13,17,Readiness multiplier,simulation_v2/transition.py (readiness raised to gamma; analytic illustration),research_audit/phase_02_frozen/source_snapshot/phase_02a/03_TRANSITION_FAMILIES.md
+A1,17,Readiness multiplier,simulation_v2/transition.py (readiness raised to gamma; analytic illustration),research_audit/phase_02_frozen/source_snapshot/phase_02a/03_TRANSITION_FAMILIES.md
 S1,S1,Complete supplementary results,research_audit/simulation_v2_secondary_analysis/audit_and_contrasts.py,research_audit/simulation_v2_secondary_analysis/FROZEN_GRID_DESCRIPTIVE_CONTRASTS.csv
 S2,S2,Complete supplementary results,research_audit/reviewer12_ext2_2026_11_13/runner.py,research_audit/reviewer12_ext2_2026_11_13/CELL_RESULTS.csv (Part A)
 S3,S3,Complete supplementary results,research_audit/reviewer12_ext2_2026_11_13/runner.py,research_audit/reviewer12_ext2_2026_11_13/CELL_RESULTS.csv (Part B); PROFILE_RESULTS.csv; FACTORIAL_EFFECTS.csv

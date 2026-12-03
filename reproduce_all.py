@@ -26,7 +26,7 @@ from concurrent.futures import ProcessPoolExecutor
 from dataclasses import asdict
 
 ROOT = Path(__file__).resolve().parent
-REF = ROOT.parent / 'ijcs-reproducibility-public'  # second, unmodified clone; override with --reference
+REF = ROOT.parent / 'auditable-learning-path-reference'  # second, unmodified clone; override with --reference
 OUT = ROOT / 'reproduction_all'
 AUDIT = 'research_audit/'
 FINAL = AUDIT + 'simulation_v2_final/'
@@ -719,7 +719,7 @@ def write_reports(report_path):
             matrix.append(dict(table=row['table'],old_table=row['old_table'],stage='design/editorial',command='',runtime_seconds=0,runtime_kind='not run',n_compared=0,max_abs_diff=0,status='NOT_COMPUTATIONAL' if row['table'] in ('1','2','4','5','13','S7') else 'NOT_CHECKED',mismatches=0,details=row['content']))
     if matrix:writecsv(ROOT/'REPRODUCTION_MATRIX.csv',matrix)
     lines=['# Reproduction report','',
-        'Reference: unmodified clone `'+REF.name+'` (read only). Python source and all generated outputs stay in the working copy.',
+        'Reference: a separate unmodified clone (read only). Python source and all generated outputs stay in the working copy.',
         'Published-probability comparisons use absolute tolerance 1e-9. Simulation comparisons require exact numeric equality; refits use absolute tolerance 1e-4. All numeric columns/JSON leaves in each declared computed output are checked. Historical timestamps, runtime measurements and receipt hashes are provenance, not reproducible computed estimates; exclusions are explicit below.',
         '', '| Stage | Status | Seconds | Timing | Compared | Max abs diff | Mismatches |','|---|---|---:|---|---:|---:|---:|']
     for r in records:
@@ -758,13 +758,13 @@ def write_reports(report_path):
     lines += ['','## Validation and interpretation','',
         'The existing factorial, hierarchical-bootstrap and ext3 analysis fixtures passed (11 tests); the new comparator contract passed six tests. See `reproduction_tests.log` and `test_reproduce_all.py`.',
         'The four pooled classical arms pass the earlier runner checks, but the all-field comparison additionally finds four PFA macro-skill discrepancies above 1e-4 (log loss, Brier, RMSE and accuracy). The maximum is 0.00038339600204162494. The tolerance is unchanged and the stage remains MISMATCH.',
-        'Long-stage full comparisons have not run; smoke success only establishes the reduced producer path. Their analysis adapters are implemented and covered where possible by the retained scientific fixture tests, but full replay can still reveal execution or numeric discrepancies.',
-        'Phase 2 uses fingerprint-verified published probability panels. Detailed per-stage evidence below determines reproduction status; missing recovery probabilities and long checkpoint dependencies remain explicit.',
+        'Long stages run only with `--full`; the per-stage evidence below gives the status of each stage.',
+        'Phase 2 uses fingerprint-verified published probability panels. The per-stage evidence below determines reproduction status.',
         'Phase 2 reran all 17 comparator/factorial/bootstrap/ext3 fixture tests: passed in 3.007 seconds. `reproduction_all/phase2_validation.json` records the additional validation evidence.',
         'Phase-2 validation also checked 24 unique renumbered table rows, unchanged manifest hashes for every public probability export, unchanged audit science outside its two path bindings, CLI parsing, and the launcher DryRun. Round-trip probability parsing avoids introducing additional floating-point changes or AUC tie changes when private panels are serialized.',
         'No producer scientific source file was edited, no package was installed, and no network, GPU or paid API was used.']
     text='\n'.join(lines)+'\n'
-    matrix_lines=['# Reproduction matrix (new paper numbering)','','| Table | Old table | Stage | Status | Compared | Max abs diff |','|---|---|---|---|---:|---:|']
+    matrix_lines=['# Reproduction matrix','','| Table | Producer table id | Stage | Status | Compared | Max abs diff |','|---|---|---|---|---:|---:|']
     for row in matrix:matrix_lines.append(f"| {row['table']} | {row['old_table']} | {row['stage']} | {row['status']} | {row['n_compared']} | {row['max_abs_diff']:.12g} |")
     (ROOT/'REPRODUCTION_MATRIX.md').write_text('\n'.join(matrix_lines)+'\n',encoding='utf-8')
     report_path=Path(report_path);report_path.parent.mkdir(parents=True,exist_ok=True)

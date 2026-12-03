@@ -1,6 +1,6 @@
-# Reproduction matrix (new paper numbering)
+# Reproduction matrix
 
-| Table | Old table | Stage | Status | Compared | Max abs diff |
+| Table | Producer table id | Stage | Status | Compared | Max abs diff |
 |---|---|---|---|---:|---:|
 | S8 | 13 | S8 | REPRODUCED | 1329 | 0 |
 | 9 | 11 | 9+S11+S2+S3 | REPRODUCED | 5714 | 0 |
@@ -26,5 +26,5 @@
 | 3 | 3 | design/editorial | NOT_CHECKED | 0 | 0 |
 | 4 | 4 | design/editorial | NOT_COMPUTATIONAL | 0 | 0 |
 | 5 | 5 | design/editorial | NOT_COMPUTATIONAL | 0 | 0 |
-| 13 | 17 | design/editorial | NOT_COMPUTATIONAL | 0 | 0 |
+| A1 | 17 | design/editorial | NOT_COMPUTATIONAL | 0 | 0 |
 | S7 | 19 | design/editorial | NOT_COMPUTATIONAL | 0 | 0 |

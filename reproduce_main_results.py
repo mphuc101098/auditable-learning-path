@@ -7,8 +7,8 @@ the learners, paths and transitions are produced by the unchanged frozen functio
 reported 98-condition run. Nothing is read from the excluded checkpoint archives, and no
 recorded file is written.
 
-    python -B reproduce_main_results.py                 # 10 conditions behind H01-H16 (Tables 8-10)
-    python -B reproduce_main_results.py --cells all     # all 98 conditions, adds the 97/98 count (Table 12)
+    python -B reproduce_main_results.py                 # 8 conditions behind H01-H16 and 2 exploratory conditions (Tables 8 and S6)
+    python -B reproduce_main_results.py --cells all     # all 98 conditions, adds the 97/98 count (Table 10)
     python -B reproduce_main_results.py --cells V2-001  # any comma-separated condition IDs
 
 Exit status 0 means every compared value agrees within the tolerance.
@@ -199,7 +199,7 @@ def main() -> int:
         for policy, value in sorted(values.items()):
             check(f"mean {cell_id} {policy}", value, recorded_means[(cell_id, policy)])
 
-    # H01-H16 and the exploratory classes (FROZEN_ANALYSIS_EVIDENCE.json; manuscript Tables 8-10).
+    # H01-H16 and the exploratory classes (FROZEN_ANALYSIS_EVIDENCE.json; manuscript Tables 8 and S6).
     if set(by_key.values()) <= set(rows):
         evidence = json.loads((FINAL / "FROZEN_ANALYSIS_EVIDENCE.json").read_bytes())
         by_condition = {key: rows[cell_id] for key, cell_id in by_key.items()}
